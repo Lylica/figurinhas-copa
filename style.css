@@ -1,0 +1,631 @@
+:root {
+    color-scheme: dark;
+    --bg: #07140d;
+    --bg-2: #0f2418;
+    --panel: rgba(8, 22, 14, 0.78);
+    --panel-strong: rgba(12, 34, 22, 0.92);
+    --line: rgba(255, 255, 255, 0.12);
+    --text: #f4f7f2;
+    --muted: rgba(244, 247, 242, 0.72);
+    --accent: #f7c948;
+    --accent-2: #52d273;
+    --danger: #ff6b6b;
+    --shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+    --radius-xl: 30px;
+    --radius-lg: 22px;
+    --radius-md: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Manrope", "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at top left, rgba(247, 201, 72, 0.16), transparent 24%),
+        radial-gradient(circle at 85% 20%, rgba(82, 210, 115, 0.12), transparent 25%),
+        linear-gradient(160deg, #06110b 0%, #0a1b11 48%, #07130d 100%);
+    color: var(--text);
+}
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    inset: auto;
+    width: 28rem;
+    height: 28rem;
+    border-radius: 50%;
+    filter: blur(30px);
+    opacity: 0.16;
+    pointer-events: none;
+}
+
+body::before {
+    top: -8rem;
+    right: -8rem;
+    background: #f7c948;
+}
+
+body::after {
+    left: -9rem;
+    bottom: -9rem;
+    background: #52d273;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.shell {
+    width: min(1400px, calc(100vw - 32px));
+    margin: 0 auto;
+    padding: 24px 0 36px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(320px, 0.9fr);
+    gap: 20px;
+    align-items: stretch;
+    margin-bottom: 18px;
+}
+
+.hero-main,
+.hero-panel,
+.toolbar,
+.collection,
+.empty-state {
+    border: 1px solid var(--line);
+    background: var(--panel);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(18px);
+}
+
+.hero-main {
+    border-radius: var(--radius-xl);
+    padding: 28px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-main::after {
+    content: "";
+    position: absolute;
+    inset: auto -60px -90px auto;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(247, 201, 72, 0.34), transparent 68%);
+    pointer-events: none;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 14px 0 12px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(3.1rem, 7vw, 6rem);
+    line-height: 0.9;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.hero-copy {
+    max-width: 64ch;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.03rem;
+    line-height: 1.7;
+}
+
+.status-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    font-size: 0.92rem;
+}
+
+.status-pill strong {
+    font-size: 1.02rem;
+}
+
+.hero-panel {
+    border-radius: var(--radius-xl);
+    padding: 22px;
+    display: grid;
+    gap: 14px;
+    align-content: space-between;
+}
+
+.hero-panel h2 {
+    margin: 0;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.stat-card {
+    border-radius: 20px;
+    padding: 16px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stat-label {
+    margin: 0 0 8px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.stat-value {
+    margin: 0;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 800;
+    line-height: 1;
+}
+
+.stat-note {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.toolbar {
+    margin-bottom: 18px;
+    border-radius: var(--radius-xl);
+    padding: 16px;
+    display: grid;
+    gap: 14px;
+}
+
+.toolbar-top,
+.toolbar-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search-wrap {
+    flex: 1 1 340px;
+    position: relative;
+}
+
+.search-wrap input {
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    border-radius: 18px;
+    padding: 15px 18px 15px 48px;
+    outline: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.search-wrap input:focus {
+    border-color: rgba(247, 201, 72, 0.6);
+    transform: translateY(-1px);
+}
+
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 1rem;
+}
+
+.filter-group,
+.action-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn,
+.ghost-btn,
+.icon-btn,
+.step-btn {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.05);
+    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.filter-btn,
+.ghost-btn {
+    padding: 11px 14px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.filter-btn:hover,
+.ghost-btn:hover,
+.icon-btn:hover,
+.step-btn:hover {
+    transform: translateY(-1px);
+}
+
+.filter-btn.is-active {
+    background: linear-gradient(135deg, rgba(247, 201, 72, 0.9), rgba(245, 177, 36, 0.92));
+    color: #08140c;
+    border-color: transparent;
+}
+
+.ghost-btn {
+    background: rgba(82, 210, 115, 0.14);
+}
+
+.ghost-btn.danger {
+    background: rgba(255, 107, 107, 0.12);
+}
+
+.meta-line {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.collection {
+    border-radius: var(--radius-xl);
+    padding: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.sticker {
+    position: relative;
+    min-height: 240px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    overflow: hidden;
+    padding: 14px;
+    text-align: left;
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+    color: var(--text);
+    isolation: isolate;
+}
+
+.sticker::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(135deg, color-mix(in srgb, var(--card-accent) 26%, transparent), transparent 55%),
+        radial-gradient(circle at top right, color-mix(in srgb, var(--card-accent) 38%, transparent), transparent 48%);
+    opacity: 0.95;
+    z-index: -2;
+}
+
+.sticker::after {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    border-radius: 23px;
+    background: linear-gradient(180deg, rgba(5, 12, 8, 0.14), rgba(5, 12, 8, 0.4));
+    z-index: -1;
+}
+
+.sticker-media {
+    width: 100%;
+    height: 140px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06));
+}
+
+/* Centered text when not showing a large photo */
+.sticker-media .media-text {
+    text-align: center;
+    padding: 6px 10px;
+}
+.sticker-media .media-title {
+    font-weight: 900;
+    font-size: 1.05rem;
+    line-height: 1.1;
+}
+.sticker-media .media-team {
+    margin-top: 6px;
+    color: rgba(255,255,255,0.78);
+    font-size: 0.9rem;
+}
+
+/* badge flag in top-right of the card */
+.sticker-badge {
+    position: relative;
+    padding: 0;
+    background: transparent;
+    color: inherit;
+}
+.sticker-badge-flag {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.92);
+    background: white;
+    display: block;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+.badge-text {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: linear-gradient(135deg, rgba(247, 201, 72, 0.95), rgba(245, 177, 36, 0.95));
+    color: #08140c;
+    font-size: 0.62rem;
+    padding: 4px 6px;
+    border-radius: 999px;
+    font-weight: 800;
+}
+
+/* On wide screens, prefer exactly 5 columns so items are spacious */
+@media (min-width: 1200px) {
+    .grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+.sticker-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: filter .18s ease, transform .18s ease;
+}
+
+.sticker-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    color: rgba(2,12,6,0.95);
+    background: linear-gradient(135deg, color-mix(in srgb, var(--card-accent) 32%, #000000), color-mix(in srgb, var(--card-accent) 18%, #000000));
+}
+
+.sticker.is-missing .sticker-image {
+    filter: grayscale(1) contrast(0.85) brightness(0.8);
+    opacity: 0.95;
+}
+
+.sticker.is-missing {
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.sticker.is-missing::before {
+    filter: grayscale(1) saturate(0.2) brightness(0.7);
+    opacity: 0.48;
+}
+
+.sticker.is-missing::after {
+    background: linear-gradient(180deg, rgba(12, 12, 12, 0.2), rgba(12, 12, 12, 0.62));
+}
+
+.sticker.is-owned {
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.sticker.is-repeated {
+    border-color: rgba(247, 201, 72, 0.55);
+}
+
+.sticker-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.sticker-number,
+.sticker-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sticker-number {
+    min-width: 3.4rem;
+    padding: 7px 10px;
+    background: rgba(0, 0, 0, 0.38);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sticker-badge {
+    padding: 0;
+    background: transparent;
+    color: inherit;
+}
+
+.sticker-title {
+    margin: 0;
+    font-size: 1.02rem;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.sticker-team {
+    margin: 6px 0 0;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 0.92rem;
+}
+
+.sticker-qty {
+    /* centered horizontally, moved slightly up and added bottom spacing */
+    margin: 6px 0 18px;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 6px;
+    font-weight: 800;
+    width: 100%;
+    text-align: center;
+}
+
+.sticker-qty strong {
+    font-size: 1.9rem;
+    line-height: 1;
+}
+
+.sticker-qty span {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.9rem;
+}
+
+.sticker-actions {
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+}
+
+.stepper {
+    display: inline-flex;
+    gap: 8px;
+}
+
+.step-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step-btn.plus {
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+}
+
+.step-btn.minus {
+    background: rgba(0,0,0,0.18);
+}
+
+/* team filter styles */
+.team-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.team-select {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.team-dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 220px;
+    max-height: 260px;
+    overflow: auto;
+    padding: 8px;
+    background: var(--panel-strong);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Ensure the native [hidden] attribute actually hides the dropdown
+   even if we define display in the author stylesheet. */
+.team-dropdown[hidden] {
+    display: none !important;
+}
+
+.team-item {
+    text-align: left;
+    padding: 8px 10px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    color: var(--text);
+}
+
+.team-item:hover {
+    background: rgba(255,255,255,0.04);
+}
+
+@media (max-width: 880px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .toolbar-top {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-group {
+        justify-content: flex-start;
+    }
+}

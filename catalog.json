@@ -1,0 +1,6691 @@
+{
+  "source": "user-list",
+  "count": 958,
+  "stickers": [
+    {
+      "id": 1,
+      "team": "México",
+      "title": "México",
+      "code": "MEX 1",
+      "image": "imagens/teams/mexico-flag.svg"
+    },
+    {
+      "id": 2,
+      "title": "Luis Malagón",
+      "team": "México",
+      "code": "MEX 2",
+      "image": "imagens/teams/mexico-player-02.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Johan Vásquez",
+      "team": "México",
+      "code": "MEX 3",
+      "image": "imagens/teams/mexico-player-03.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Jorge Sánchez",
+      "team": "México",
+      "code": "MEX 4",
+      "image": "imagens/teams/mexico-player-04.jpg"
+    },
+    {
+      "id": 5,
+      "title": "César Montes",
+      "team": "México",
+      "code": "MEX 5",
+      "image": "imagens/teams/mexico-player-05.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Jesús Gallardo",
+      "team": "México",
+      "code": "MEX 6",
+      "image": "imagens/teams/mexico-player-06.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Israel Reyes",
+      "team": "México",
+      "code": "MEX 7",
+      "image": "imagens/teams/mexico-player-07.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Diego Lainez",
+      "team": "México",
+      "code": "MEX 8",
+      "image": "imagens/teams/mexico-player-08.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Carlos Rodríguez",
+      "team": "México",
+      "code": "MEX 9",
+      "image": "imagens/teams/mexico-player-09.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Edson Álvarez",
+      "team": "México",
+      "code": "MEX 10",
+      "image": "imagens/teams/mexico-player-10.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Orbelín Pineda",
+      "team": "México",
+      "code": "MEX 11",
+      "image": "imagens/teams/mexico-player-11.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Marcel Ruiz",
+      "team": "México",
+      "code": "MEX 12",
+      "image": "imagens/teams/mexico-player-12.jpg"
+    },
+    {
+      "id": 13,
+      "team": "México",
+      "title": "Foto oficial",
+      "code": "MEX 13",
+      "image": "imagens/teams/mexico-photo.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Érick Sánchez",
+      "team": "México",
+      "code": "MEX 14",
+      "image": "imagens/teams/mexico-player-14.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Hirving Lozano",
+      "team": "México",
+      "code": "MEX 15",
+      "image": "imagens/teams/mexico-player-15.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Santiago Giménez",
+      "team": "México",
+      "code": "MEX 16",
+      "image": "imagens/teams/mexico-player-16.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Raúl Jiménez",
+      "team": "México",
+      "code": "MEX 17",
+      "image": "imagens/teams/mexico-player-17.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Alexis Vega",
+      "team": "México",
+      "code": "MEX 18",
+      "image": "imagens/teams/mexico-player-18.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Roberto Alvarado",
+      "team": "México",
+      "code": "MEX 19",
+      "image": "imagens/teams/mexico-player-35.jpg"
+    },
+    {
+      "id": 20,
+      "title": "César Huerta",
+      "team": "México",
+      "code": "MEX 20",
+      "image": "imagens/teams/mexico-player-36.jpg"
+    },
+    {
+      "id": 21,
+      "team": "África do Sul",
+      "title": "África do Sul",
+      "code": "RSA 1",
+      "image": "imagens/teams/africa-do-sul-flag.svg"
+    },
+    {
+      "id": 22,
+      "title": "Ronwen Williams",
+      "team": "África do Sul",
+      "code": "RSA 2",
+      "image": "imagens/teams/africa-do-sul-player-02.jpg"
+    },
+    {
+      "id": 23,
+      "title": "Sipho Chaine",
+      "team": "África do Sul",
+      "code": "RSA 3",
+      "image": "imagens/teams/africa-do-sul-player-03.jpg"
+    },
+    {
+      "id": 24,
+      "title": "Aubrey Modiba",
+      "team": "África do Sul",
+      "code": "RSA 4",
+      "image": "imagens/teams/africa-do-sul-player-04.jpg"
+    },
+    {
+      "id": 25,
+      "title": "Samukele Kabini",
+      "team": "África do Sul",
+      "code": "RSA 5",
+      "image": "imagens/teams/africa-do-sul-player-05.jpg"
+    },
+    {
+      "id": 26,
+      "title": "Mbekezeli Mbokazi",
+      "team": "África do Sul",
+      "code": "RSA 6",
+      "image": "imagens/teams/africa-do-sul-player-06.jpg"
+    },
+    {
+      "id": 27,
+      "title": "Khulumani Ndamane",
+      "team": "África do Sul",
+      "code": "RSA 7",
+      "image": "imagens/teams/africa-do-sul-player-07.jpg"
+    },
+    {
+      "id": 28,
+      "title": "Siyabonga Ngezana",
+      "team": "África do Sul",
+      "code": "RSA 8",
+      "image": "imagens/teams/africa-do-sul-player-08.jpg"
+    },
+    {
+      "id": 29,
+      "title": "Khuliso Mudau",
+      "team": "África do Sul",
+      "code": "RSA 9",
+      "image": "imagens/teams/africa-do-sul-player-09.jpg"
+    },
+    {
+      "id": 30,
+      "title": "Nkosinathi Sibisi",
+      "team": "África do Sul",
+      "code": "RSA 10",
+      "image": "imagens/teams/africa-do-sul-player-10.jpg"
+    },
+    {
+      "id": 31,
+      "title": "Teboho Mokoena",
+      "team": "África do Sul",
+      "code": "RSA 11",
+      "image": "imagens/teams/africa-do-sul-player-11.jpg"
+    },
+    {
+      "id": 32,
+      "title": "Thalente Mbatha",
+      "team": "África do Sul",
+      "code": "RSA 12",
+      "image": "imagens/teams/africa-do-sul-player-12.jpg"
+    },
+    {
+      "id": 33,
+      "team": "África do Sul",
+      "title": "Foto oficial",
+      "code": "RSA 13",
+      "image": "imagens/teams/africa-do-sul-photo.jpg"
+    },
+    {
+      "id": 34,
+      "title": "Bathuisi Aubaas",
+      "team": "África do Sul",
+      "code": "RSA 14",
+      "image": "imagens/teams/africa-do-sul-player-14.jpg"
+    },
+    {
+      "id": 35,
+      "title": "Yaya Sithole",
+      "team": "África do Sul",
+      "code": "RSA 15",
+      "image": "imagens/teams/africa-do-sul-player-15.jpg"
+    },
+    {
+      "id": 36,
+      "title": "Sipho Mbule",
+      "team": "África do Sul",
+      "code": "RSA 16",
+      "image": "imagens/teams/africa-do-sul-player-16.jpg"
+    },
+    {
+      "id": 37,
+      "title": "Lyle Foster",
+      "team": "África do Sul",
+      "code": "RSA 17",
+      "image": "imagens/teams/africa-do-sul-player-17.jpg"
+    },
+    {
+      "id": 38,
+      "title": "Ioraam Rayners",
+      "team": "África do Sul",
+      "code": "RSA 18",
+      "image": "imagens/teams/africa-do-sul-player-18.jpg"
+    },
+    {
+      "id": 39,
+      "title": "Mohau Nkota",
+      "team": "África do Sul",
+      "code": "RSA 19",
+      "image": "imagens/teams/africa-do-sul-player-35.jpg"
+    },
+    {
+      "id": 40,
+      "title": "Oswin Appolis",
+      "team": "África do Sul",
+      "code": "RSA 20",
+      "image": "imagens/teams/africa-do-sul-player-36.jpg"
+    },
+    {
+      "id": 41,
+      "team": "Coreia do Sul",
+      "title": "Coreia do Sul",
+      "code": "KOR 1",
+      "image": "imagens/teams/coreia-do-sul-flag.svg"
+    },
+    {
+      "id": 42,
+      "title": "Hyeon-woo Jo",
+      "team": "Coreia do Sul",
+      "code": "KOR 2",
+      "image": "imagens/teams/coreia-do-sul-player-02.jpg"
+    },
+    {
+      "id": 43,
+      "title": "Seung-Gyu Kim",
+      "team": "Coreia do Sul",
+      "code": "KOR 3",
+      "image": "imagens/teams/coreia-do-sul-player-03.jpg"
+    },
+    {
+      "id": 44,
+      "title": "Min-jae Kim",
+      "team": "Coreia do Sul",
+      "code": "KOR 4",
+      "image": "imagens/teams/coreia-do-sul-player-04.jpg"
+    },
+    {
+      "id": 45,
+      "title": "Yu-min Cho",
+      "team": "Coreia do Sul",
+      "code": "KOR 5",
+      "image": "imagens/teams/coreia-do-sul-player-05.jpg"
+    },
+    {
+      "id": 46,
+      "title": "Young-woo Seol",
+      "team": "Coreia do Sul",
+      "code": "KOR 6",
+      "image": "imagens/teams/coreia-do-sul-player-06.jpg"
+    },
+    {
+      "id": 47,
+      "title": "Han-beom Lee",
+      "team": "Coreia do Sul",
+      "code": "KOR 7",
+      "image": "imagens/teams/coreia-do-sul-player-07.jpg"
+    },
+    {
+      "id": 48,
+      "title": "Tae-seok Lee",
+      "team": "Coreia do Sul",
+      "code": "KOR 8",
+      "image": "imagens/teams/coreia-do-sul-player-08.jpg"
+    },
+    {
+      "id": 49,
+      "title": "Myung-jae Lee",
+      "team": "Coreia do Sul",
+      "code": "KOR 9",
+      "image": "imagens/teams/coreia-do-sul-player-09.jpg"
+    },
+    {
+      "id": 50,
+      "title": "Jae-sung Lee",
+      "team": "Coreia do Sul",
+      "code": "KOR 10",
+      "image": "imagens/teams/coreia-do-sul-player-10.jpg"
+    },
+    {
+      "id": 51,
+      "title": "In-beom Hwang",
+      "team": "Coreia do Sul",
+      "code": "KOR 11",
+      "image": "imagens/teams/coreia-do-sul-player-11.jpg"
+    },
+    {
+      "id": 52,
+      "title": "Kang-in Lee",
+      "team": "Coreia do Sul",
+      "code": "KOR 12",
+      "image": "imagens/teams/coreia-do-sul-player-12.jpg"
+    },
+    {
+      "id": 53,
+      "team": "Coreia do Sul",
+      "title": "Foto oficial",
+      "code": "KOR 13",
+      "image": "imagens/teams/coreia-do-sul-photo.jpg"
+    },
+    {
+      "id": 54,
+      "title": "Seung-ho Paik",
+      "team": "Coreia do Sul",
+      "code": "KOR 14",
+      "image": "imagens/teams/coreia-do-sul-player-14.jpg"
+    },
+    {
+      "id": 55,
+      "title": "Jens Castrop",
+      "team": "Coreia do Sul",
+      "code": "KOR 15",
+      "image": "imagens/teams/coreia-do-sul-player-15.jpg"
+    },
+    {
+      "id": 56,
+      "title": "Dong-gyeong Lee",
+      "team": "Coreia do Sul",
+      "code": "KOR 16",
+      "image": "imagens/teams/coreia-do-sul-player-16.jpg"
+    },
+    {
+      "id": 57,
+      "title": "Gue-sung Cho",
+      "team": "Coreia do Sul",
+      "code": "KOR 17",
+      "image": "imagens/teams/coreia-do-sul-player-17.jpg"
+    },
+    {
+      "id": 58,
+      "title": "Heung-min Son",
+      "team": "Coreia do Sul",
+      "code": "KOR 18",
+      "image": "imagens/teams/coreia-do-sul-player-18.jpg"
+    },
+    {
+      "id": 59,
+      "title": "Hee-chan Hwang",
+      "team": "Coreia do Sul",
+      "code": "KOR 19",
+      "image": "imagens/teams/coreia-do-sul-player-35.jpg"
+    },
+    {
+      "id": 60,
+      "title": "Hyeon-Gyu Oh",
+      "team": "Coreia do Sul",
+      "code": "KOR 20",
+      "image": "imagens/teams/coreia-do-sul-player-36.jpg"
+    },
+    {
+      "id": 61,
+      "team": "República Tcheca",
+      "title": "República Tcheca",
+      "code": "CZE 1",
+      "image": "imagens/teams/republica-tcheca-flag.svg"
+    },
+    {
+      "id": 62,
+      "title": "Matěj Kovář",
+      "team": "República Tcheca",
+      "code": "CZE 2",
+      "image": "imagens/teams/republica-tcheca-player-02.jpg"
+    },
+    {
+      "id": 63,
+      "title": "Jindřich Staněk",
+      "team": "República Tcheca",
+      "code": "CZE 3",
+      "image": "imagens/teams/republica-tcheca-player-03.jpg"
+    },
+    {
+      "id": 64,
+      "title": "Ladislav Krejčí",
+      "team": "República Tcheca",
+      "code": "CZE 4",
+      "image": "imagens/teams/republica-tcheca-player-04.jpg"
+    },
+    {
+      "id": 65,
+      "title": "Vladimír Coufal",
+      "team": "República Tcheca",
+      "code": "CZE 5",
+      "image": "imagens/teams/republica-tcheca-player-05.jpg"
+    },
+    {
+      "id": 66,
+      "title": "Jaroslav Zelený",
+      "team": "República Tcheca",
+      "code": "CZE 6",
+      "image": "imagens/teams/republica-tcheca-player-06.jpg"
+    },
+    {
+      "id": 67,
+      "title": "Tomáš Holeš",
+      "team": "República Tcheca",
+      "code": "CZE 7",
+      "image": "imagens/teams/republica-tcheca-player-07.jpg"
+    },
+    {
+      "id": 68,
+      "title": "David Zima",
+      "team": "República Tcheca",
+      "code": "CZE 8",
+      "image": "imagens/teams/republica-tcheca-player-08.jpg"
+    },
+    {
+      "id": 69,
+      "title": "Michal Sadílek",
+      "team": "República Tcheca",
+      "code": "CZE 9",
+      "image": "imagens/teams/republica-tcheca-player-09.jpg"
+    },
+    {
+      "id": 70,
+      "title": "Lukáš Provod",
+      "team": "República Tcheca",
+      "code": "CZE 10",
+      "image": "imagens/teams/republica-tcheca-player-10.jpg"
+    },
+    {
+      "id": 71,
+      "title": "Lukáš Červ",
+      "team": "República Tcheca",
+      "code": "CZE 11",
+      "image": "imagens/teams/republica-tcheca-player-11.jpg"
+    },
+    {
+      "id": 72,
+      "title": "Tomáš Souček",
+      "team": "República Tcheca",
+      "code": "CZE 12",
+      "image": "imagens/teams/republica-tcheca-player-12.jpg"
+    },
+    {
+      "id": 73,
+      "team": "República Tcheca",
+      "title": "Foto oficial",
+      "code": "CZE 13",
+      "image": "imagens/teams/republica-tcheca-photo.jpg"
+    },
+    {
+      "id": 74,
+      "title": "Pavel Šulc",
+      "team": "República Tcheca",
+      "code": "CZE 14",
+      "image": "imagens/teams/republica-tcheca-player-14.jpg"
+    },
+    {
+      "id": 75,
+      "title": "Matěj Vydra",
+      "team": "República Tcheca",
+      "code": "CZE 15",
+      "image": "imagens/teams/republica-tcheca-player-15.jpg"
+    },
+    {
+      "id": 76,
+      "title": "Vasil Kušej",
+      "team": "República Tcheca",
+      "code": "CZE 16",
+      "image": "imagens/teams/republica-tcheca-player-16.jpg"
+    },
+    {
+      "id": 77,
+      "title": "Tomáš Chorý",
+      "team": "República Tcheca",
+      "code": "CZE 17",
+      "image": "imagens/teams/republica-tcheca-player-17.jpg"
+    },
+    {
+      "id": 78,
+      "title": "Václav Černý",
+      "team": "República Tcheca",
+      "code": "CZE 18",
+      "image": "imagens/teams/republica-tcheca-player-18.jpg"
+    },
+    {
+      "id": 79,
+      "title": "Adam Hložek",
+      "team": "República Tcheca",
+      "code": "CZE 19",
+      "image": "imagens/teams/republica-tcheca-player-35.jpg"
+    },
+    {
+      "id": 80,
+      "title": "Patrik Schick",
+      "team": "República Tcheca",
+      "code": "CZE 20",
+      "image": "imagens/teams/republica-tcheca-player-36.jpg"
+    },
+    {
+      "id": 81,
+      "team": "Canadá",
+      "title": "Canadá",
+      "code": "CAN 1",
+      "image": "imagens/teams/canada-flag.svg"
+    },
+    {
+      "id": 82,
+      "title": "Dayne St. Clair",
+      "team": "Canadá",
+      "code": "CAN 2",
+      "image": "imagens/teams/canada-player-02.jpg"
+    },
+    {
+      "id": 83,
+      "title": "Alphonso Davies",
+      "team": "Canadá",
+      "code": "CAN 3",
+      "image": "imagens/teams/canada-player-03.jpg"
+    },
+    {
+      "id": 84,
+      "title": "Alistair Johnston",
+      "team": "Canadá",
+      "code": "CAN 4",
+      "image": "imagens/teams/canada-player-04.jpg"
+    },
+    {
+      "id": 85,
+      "title": "Samuel Adekugbe",
+      "team": "Canadá",
+      "code": "CAN 5",
+      "image": "imagens/teams/canada-player-05.jpg"
+    },
+    {
+      "id": 86,
+      "title": "Richie Laryea",
+      "team": "Canadá",
+      "code": "CAN 6",
+      "image": "imagens/teams/canada-player-06.jpg"
+    },
+    {
+      "id": 87,
+      "title": "Derek Cornelius",
+      "team": "Canadá",
+      "code": "CAN 7",
+      "image": "imagens/teams/canada-player-07.jpg"
+    },
+    {
+      "id": 88,
+      "title": "Moïse Bombito",
+      "team": "Canadá",
+      "code": "CAN 8",
+      "image": "imagens/teams/canada-player-08.jpg"
+    },
+    {
+      "id": 89,
+      "title": "Kamal Miller",
+      "team": "Canadá",
+      "code": "CAN 9",
+      "image": "imagens/teams/canada-player-09.jpg"
+    },
+    {
+      "id": 90,
+      "title": "Stephen Eustáquio",
+      "team": "Canadá",
+      "code": "CAN 10",
+      "image": "imagens/teams/canada-player-10.jpg"
+    },
+    {
+      "id": 91,
+      "title": "Ismaël Koné",
+      "team": "Canadá",
+      "code": "CAN 11",
+      "image": "imagens/teams/canada-player-11.jpg"
+    },
+    {
+      "id": 92,
+      "title": "Jonathan Osorio",
+      "team": "Canadá",
+      "code": "CAN 12",
+      "image": "imagens/teams/canada-player-12.jpg"
+    },
+    {
+      "id": 93,
+      "team": "Canadá",
+      "title": "Foto oficial",
+      "code": "CAN 13",
+      "image": "imagens/teams/canada-photo.jpg"
+    },
+    {
+      "id": 94,
+      "title": "Jacob Shaffelburg",
+      "team": "Canadá",
+      "code": "CAN 14",
+      "image": "imagens/teams/canada-player-14.jpg"
+    },
+    {
+      "id": 95,
+      "title": "Mathieu Choinière",
+      "team": "Canadá",
+      "code": "CAN 15",
+      "image": "imagens/teams/canada-player-15.jpg"
+    },
+    {
+      "id": 96,
+      "title": "Niko Sigur",
+      "team": "Canadá",
+      "code": "CAN 16",
+      "image": "imagens/teams/canada-player-16.jpg"
+    },
+    {
+      "id": 97,
+      "title": "Tajon Buchanan",
+      "team": "Canadá",
+      "code": "CAN 17",
+      "image": "imagens/teams/canada-player-17.jpg"
+    },
+    {
+      "id": 98,
+      "title": "Liam Millar",
+      "team": "Canadá",
+      "code": "CAN 18",
+      "image": "imagens/teams/canada-player-18.jpg"
+    },
+    {
+      "id": 99,
+      "title": "Cyle Larin",
+      "team": "Canadá",
+      "code": "CAN 19",
+      "image": "imagens/teams/canada-player-35.jpg"
+    },
+    {
+      "id": 100,
+      "title": "Jonathan David",
+      "team": "Canadá",
+      "code": "CAN 20",
+      "image": "imagens/teams/canada-player-36.jpg"
+    },
+    {
+      "id": 101,
+      "team": "Bósnia e Herzegovina",
+      "title": "Bósnia e Herzegovina",
+      "code": "BIH 1",
+      "image": "imagens/teams/bosnia-e-herzegovina-flag.svg"
+    },
+    {
+      "id": 102,
+      "title": "Nikola Vasilj",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 2",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-02.jpg"
+    },
+    {
+      "id": 103,
+      "title": "Amar Dedić",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 3",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-03.jpg"
+    },
+    {
+      "id": 104,
+      "title": "Sead Kolašinac",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 4",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-04.jpg"
+    },
+    {
+      "id": 105,
+      "title": "Tarik Muharemović",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 5",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-05.jpg"
+    },
+    {
+      "id": 106,
+      "title": "Nihad Mujakić",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 6",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-06.jpg"
+    },
+    {
+      "id": 107,
+      "title": "Nikola Katić",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 7",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-07.jpg"
+    },
+    {
+      "id": 108,
+      "title": "Amir Hadžiahmetović",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 8",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-08.jpg"
+    },
+    {
+      "id": 109,
+      "title": "Benjamin Tahirović",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 9",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-09.jpg"
+    },
+    {
+      "id": 110,
+      "title": "Armin Gigović",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 10",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-10.jpg"
+    },
+    {
+      "id": 111,
+      "title": "Ivan Šunjić",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 11",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-11.jpg"
+    },
+    {
+      "id": 112,
+      "title": "Ivan Bašić",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 12",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-12.jpg"
+    },
+    {
+      "id": 113,
+      "team": "Bósnia e Herzegovina",
+      "title": "Foto oficial",
+      "code": "BIH 13",
+      "image": "imagens/teams/bosnia-e-herzegovina-photo.jpg"
+    },
+    {
+      "id": 114,
+      "title": "Dženis Burnić",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 14",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-14.jpg"
+    },
+    {
+      "id": 115,
+      "title": "Esmir Bajraktarević",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 15",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-15.jpg"
+    },
+    {
+      "id": 116,
+      "title": "Amar Memić",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 16",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-16.jpg"
+    },
+    {
+      "id": 117,
+      "title": "Ermedin Demirović",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 17",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-17.jpg"
+    },
+    {
+      "id": 118,
+      "title": "Edin Džeko",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 18",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-18.jpg"
+    },
+    {
+      "id": 119,
+      "title": "Samed Baždar",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 19",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-35.jpg"
+    },
+    {
+      "id": 120,
+      "title": "Haris Tabaković",
+      "team": "Bósnia e Herzegovina",
+      "code": "BIH 20",
+      "image": "imagens/teams/bosnia-e-herzegovina-player-36.jpg"
+    },
+    {
+      "id": 121,
+      "team": "Catar",
+      "title": "Catar",
+      "code": "QAT 1",
+      "image": "imagens/teams/catar-flag.svg"
+    },
+    {
+      "id": 122,
+      "title": "Meshaal Barsham",
+      "team": "Catar",
+      "code": "QAT 2",
+      "image": "imagens/teams/catar-player-02.jpg"
+    },
+    {
+      "id": 123,
+      "title": "Sultan Albrake",
+      "team": "Catar",
+      "code": "QAT 3",
+      "image": "imagens/teams/catar-player-03.jpg"
+    },
+    {
+      "id": 124,
+      "title": "Lucas Mendes",
+      "team": "Catar",
+      "code": "QAT 4",
+      "image": "imagens/teams/catar-player-04.jpg"
+    },
+    {
+      "id": 125,
+      "title": "Homam Ahmed",
+      "team": "Catar",
+      "code": "QAT 5",
+      "image": "imagens/teams/catar-player-05.jpg"
+    },
+    {
+      "id": 126,
+      "title": "Boualem Khoukhi",
+      "team": "Catar",
+      "code": "QAT 6",
+      "image": "imagens/teams/catar-player-06.jpg"
+    },
+    {
+      "id": 127,
+      "title": "Pedro Miguel",
+      "team": "Catar",
+      "code": "QAT 7",
+      "image": "imagens/teams/catar-player-07.jpg"
+    },
+    {
+      "id": 128,
+      "title": "Tarek Salman",
+      "team": "Catar",
+      "code": "QAT 8",
+      "image": "imagens/teams/catar-player-08.jpg"
+    },
+    {
+      "id": 129,
+      "title": "Mohamed Al-Mannai",
+      "team": "Catar",
+      "code": "QAT 9",
+      "image": "imagens/teams/catar-player-09.jpg"
+    },
+    {
+      "id": 130,
+      "title": "Karim Boudiaf",
+      "team": "Catar",
+      "code": "QAT 10",
+      "image": "imagens/teams/catar-player-10.jpg"
+    },
+    {
+      "id": 131,
+      "title": "Assim Madibo",
+      "team": "Catar",
+      "code": "QAT 11",
+      "image": "imagens/teams/catar-player-11.jpg"
+    },
+    {
+      "id": 132,
+      "title": "Ahmed Fatehi",
+      "team": "Catar",
+      "code": "QAT 12",
+      "image": "imagens/teams/catar-player-12.jpg"
+    },
+    {
+      "id": 133,
+      "team": "Catar",
+      "title": "Foto oficial",
+      "code": "QAT 13",
+      "image": "imagens/teams/catar-photo.jpg"
+    },
+    {
+      "id": 134,
+      "title": "Mohammed Waad",
+      "team": "Catar",
+      "code": "QAT 14",
+      "image": "imagens/teams/catar-player-14.jpg"
+    },
+    {
+      "id": 135,
+      "title": "Abdulaziz Hatem",
+      "team": "Catar",
+      "code": "QAT 15",
+      "image": "imagens/teams/catar-player-15.jpg"
+    },
+    {
+      "id": 136,
+      "title": "Hassan Al-Haydos",
+      "team": "Catar",
+      "code": "QAT 16",
+      "image": "imagens/teams/catar-player-16.jpg"
+    },
+    {
+      "id": 137,
+      "title": "Edmilson Junior",
+      "team": "Catar",
+      "code": "QAT 17",
+      "image": "imagens/teams/catar-player-17.jpg"
+    },
+    {
+      "id": 138,
+      "title": "Akram Hassan Afif",
+      "team": "Catar",
+      "code": "QAT 18"
+    },
+    {
+      "id": 139,
+      "title": "Ahmed Al Ganehi",
+      "team": "Catar",
+      "code": "QAT 19"
+    },
+    {
+      "id": 140,
+      "title": "Almoez Ali",
+      "team": "Catar",
+      "code": "QAT 20"
+    },
+    {
+      "id": 141,
+      "team": "Suíça",
+      "title": "Suíça",
+      "code": "SUI 1",
+      "image": "imagens/teams/suica-flag.svg"
+    },
+    {
+      "id": 142,
+      "title": "Gregor Kobel",
+      "team": "Suíça",
+      "code": "SUI 2",
+      "image": "imagens/teams/suica-player-02.jpg"
+    },
+    {
+      "id": 143,
+      "title": "Yvon Mvogo",
+      "team": "Suíça",
+      "code": "SUI 3",
+      "image": "imagens/teams/suica-player-03.jpg"
+    },
+    {
+      "id": 144,
+      "title": "Manuel Akanji",
+      "team": "Suíça",
+      "code": "SUI 4",
+      "image": "imagens/teams/suica-player-04.jpg"
+    },
+    {
+      "id": 145,
+      "title": "Ricardo Rodriguez",
+      "team": "Suíça",
+      "code": "SUI 5",
+      "image": "imagens/teams/suica-player-05.jpg"
+    },
+    {
+      "id": 146,
+      "title": "Nico Elvedi",
+      "team": "Suíça",
+      "code": "SUI 6",
+      "image": "imagens/teams/suica-player-06.jpg"
+    },
+    {
+      "id": 147,
+      "title": "Aurèle Amenda",
+      "team": "Suíça",
+      "code": "SUI 7",
+      "image": "imagens/teams/suica-player-07.jpg"
+    },
+    {
+      "id": 148,
+      "title": "Silvan Widmer",
+      "team": "Suíça",
+      "code": "SUI 8",
+      "image": "imagens/teams/suica-player-08.jpg"
+    },
+    {
+      "id": 149,
+      "title": "Granit Xhaka",
+      "team": "Suíça",
+      "code": "SUI 9",
+      "image": "imagens/teams/suica-player-09.jpg"
+    },
+    {
+      "id": 150,
+      "title": "Denis Zakaria",
+      "team": "Suíça",
+      "code": "SUI 10",
+      "image": "imagens/teams/suica-player-10.jpg"
+    },
+    {
+      "id": 151,
+      "title": "Remo Freuler",
+      "team": "Suíça",
+      "code": "SUI 11",
+      "image": "imagens/teams/suica-player-11.jpg"
+    },
+    {
+      "id": 152,
+      "title": "Fabian Rieder",
+      "team": "Suíça",
+      "code": "SUI 12",
+      "image": "imagens/teams/suica-player-12.jpg"
+    },
+    {
+      "id": 153,
+      "team": "Suíça",
+      "title": "Foto oficial",
+      "code": "SUI 13",
+      "image": "imagens/teams/suica-photo.jpg"
+    },
+    {
+      "id": 154,
+      "title": "Ardon Jashari",
+      "team": "Suíça",
+      "code": "SUI 14",
+      "image": "imagens/teams/suica-player-14.jpg"
+    },
+    {
+      "id": 155,
+      "title": "Johan Manzambi",
+      "team": "Suíça",
+      "code": "SUI 15",
+      "image": "imagens/teams/suica-player-15.jpg"
+    },
+    {
+      "id": 156,
+      "title": "Michel Aebischer",
+      "team": "Suíça",
+      "code": "SUI 16",
+      "image": "imagens/teams/suica-player-16.jpg"
+    },
+    {
+      "id": 157,
+      "title": "Breel Embolo",
+      "team": "Suíça",
+      "code": "SUI 17",
+      "image": "imagens/teams/suica-player-17.jpg"
+    },
+    {
+      "id": 158,
+      "title": "Ruben Vargas",
+      "team": "Suíça",
+      "code": "SUI 18",
+      "image": "imagens/teams/suica-player-18.jpg"
+    },
+    {
+      "id": 159,
+      "title": "Dan Ndoye",
+      "team": "Suíça",
+      "code": "SUI 19",
+      "image": "imagens/teams/suica-player-35.jpg"
+    },
+    {
+      "id": 160,
+      "title": "Zeki Amdouni",
+      "team": "Suíça",
+      "code": "SUI 20",
+      "image": "imagens/teams/suica-player-36.jpg"
+    },
+    {
+      "id": 161,
+      "team": "Brasil",
+      "title": "Brasil",
+      "code": "BRA 1",
+      "image": "imagens/teams/brasil-flag.svg"
+    },
+    {
+      "id": 162,
+      "title": "Alisson",
+      "team": "Brasil",
+      "code": "BRA 2",
+      "image": "imagens/teams/brasil-player-02.jpg"
+    },
+    {
+      "id": 163,
+      "title": "Bento",
+      "team": "Brasil",
+      "code": "BRA 3",
+      "image": "imagens/teams/brasil-player-03.jpg"
+    },
+    {
+      "id": 164,
+      "title": "Marquinhos",
+      "team": "Brasil",
+      "code": "BRA 4",
+      "image": "imagens/teams/brasil-player-04.jpg"
+    },
+    {
+      "id": 165,
+      "title": "Éder Militão",
+      "team": "Brasil",
+      "code": "BRA 5",
+      "image": "imagens/teams/brasil-player-05.jpg"
+    },
+    {
+      "id": 166,
+      "title": "Gabriel Magalhães",
+      "team": "Brasil",
+      "code": "BRA 6",
+      "image": "imagens/teams/brasil-player-06.jpg"
+    },
+    {
+      "id": 167,
+      "title": "Danilo",
+      "team": "Brasil",
+      "code": "BRA 7",
+      "image": "imagens/teams/brasil-player-07.jpg"
+    },
+    {
+      "id": 168,
+      "title": "Wesley",
+      "team": "Brasil",
+      "code": "BRA 8",
+      "image": "imagens/teams/brasil-player-08.jpg"
+    },
+    {
+      "id": 169,
+      "title": "Lucas Paquetá",
+      "team": "Brasil",
+      "code": "BRA 9",
+      "image": "imagens/teams/brasil-player-09.jpg"
+    },
+    {
+      "id": 170,
+      "title": "Casemiro",
+      "team": "Brasil",
+      "code": "BRA 10",
+      "image": "imagens/teams/brasil-player-10.jpg"
+    },
+    {
+      "id": 171,
+      "title": "Bruno Guimarães",
+      "team": "Brasil",
+      "code": "BRA 11",
+      "image": "imagens/teams/brasil-player-11.jpg"
+    },
+    {
+      "id": 172,
+      "title": "Luiz Henrique",
+      "team": "Brasil",
+      "code": "BRA 12",
+      "image": "imagens/teams/brasil-player-12.jpg"
+    },
+    {
+      "id": 173,
+      "team": "Brasil",
+      "title": "Foto oficial",
+      "code": "BRA 13",
+      "image": "imagens/teams/brasil-photo.jpg"
+    },
+    {
+      "id": 174,
+      "title": "Vinícius Júnior",
+      "team": "Brasil",
+      "code": "BRA 14",
+      "image": "imagens/teams/brasil-player-14.jpg"
+    },
+    {
+      "id": 175,
+      "title": "Rodrygo",
+      "team": "Brasil",
+      "code": "BRA 15",
+      "image": "imagens/teams/brasil-player-15.jpg"
+    },
+    {
+      "id": 176,
+      "title": "João Pedro",
+      "team": "Brasil",
+      "code": "BRA 16",
+      "image": "imagens/teams/brasil-player-16.jpg"
+    },
+    {
+      "id": 177,
+      "title": "Matheus Cunha",
+      "team": "Brasil",
+      "code": "BRA 17",
+      "image": "imagens/teams/brasil-player-17.jpg"
+    },
+    {
+      "id": 178,
+      "title": "Gabriel Martinelli",
+      "team": "Brasil",
+      "code": "BRA 18",
+      "image": "imagens/teams/brasil-player-18.jpg"
+    },
+    {
+      "id": 179,
+      "title": "Raphinha",
+      "team": "Brasil",
+      "code": "BRA 19",
+      "image": "imagens/teams/brasil-player-35.jpg"
+    },
+    {
+      "id": 180,
+      "title": "Estêvão",
+      "team": "Brasil",
+      "code": "BRA 20",
+      "image": "imagens/teams/brasil-player-36.jpg"
+    },
+    {
+      "id": 181,
+      "team": "Marrocos",
+      "title": "Marrocos",
+      "code": "MAR 1",
+      "image": "imagens/teams/marrocos-flag.svg"
+    },
+    {
+      "id": 182,
+      "title": "Yassine Bounou",
+      "team": "Marrocos",
+      "code": "MAR 2",
+      "image": "imagens/teams/marrocos-player-02.jpg"
+    },
+    {
+      "id": 183,
+      "title": "Munir El Kajoui",
+      "team": "Marrocos",
+      "code": "MAR 3",
+      "image": "imagens/teams/marrocos-player-03.jpg"
+    },
+    {
+      "id": 184,
+      "title": "Achraf Hakimi",
+      "team": "Marrocos",
+      "code": "MAR 4",
+      "image": "imagens/teams/marrocos-player-04.jpg"
+    },
+    {
+      "id": 185,
+      "title": "Noussair Mazraoui",
+      "team": "Marrocos",
+      "code": "MAR 5",
+      "image": "imagens/teams/marrocos-player-05.jpg"
+    },
+    {
+      "id": 186,
+      "title": "Nayef Aguerd",
+      "team": "Marrocos",
+      "code": "MAR 6",
+      "image": "imagens/teams/marrocos-player-06.jpg"
+    },
+    {
+      "id": 187,
+      "title": "Romain Saïss",
+      "team": "Marrocos",
+      "code": "MAR 7",
+      "image": "imagens/teams/marrocos-player-07.jpg"
+    },
+    {
+      "id": 188,
+      "title": "Jawad El Yamiq",
+      "team": "Marrocos",
+      "code": "MAR 8",
+      "image": "imagens/teams/marrocos-player-08.jpg"
+    },
+    {
+      "id": 189,
+      "title": "Adam Masina",
+      "team": "Marrocos",
+      "code": "MAR 9",
+      "image": "imagens/teams/marrocos-player-09.jpg"
+    },
+    {
+      "id": 190,
+      "title": "Sofyan Amrabat",
+      "team": "Marrocos",
+      "code": "MAR 10",
+      "image": "imagens/teams/marrocos-player-10.jpg"
+    },
+    {
+      "id": 191,
+      "title": "Azzedine Ounahi",
+      "team": "Marrocos",
+      "code": "MAR 11",
+      "image": "imagens/teams/marrocos-player-11.jpg"
+    },
+    {
+      "id": 192,
+      "title": "Eliesse Ben Seghir",
+      "team": "Marrocos",
+      "code": "MAR 12",
+      "image": "imagens/teams/marrocos-player-12.jpg"
+    },
+    {
+      "id": 193,
+      "team": "Marrocos",
+      "title": "Foto oficial",
+      "code": "MAR 13",
+      "image": "imagens/teams/marrocos-photo.jpg"
+    },
+    {
+      "id": 194,
+      "title": "Bilal El Khannouss",
+      "team": "Marrocos",
+      "code": "MAR 14",
+      "image": "imagens/teams/marrocos-player-14.jpg"
+    },
+    {
+      "id": 195,
+      "title": "Ismael Saibari",
+      "team": "Marrocos",
+      "code": "MAR 15",
+      "image": "imagens/teams/marrocos-player-15.jpg"
+    },
+    {
+      "id": 196,
+      "title": "Youssef En-Nesyri",
+      "team": "Marrocos",
+      "code": "MAR 16",
+      "image": "imagens/teams/marrocos-player-16.jpg"
+    },
+    {
+      "id": 197,
+      "title": "Abde Ezzalzouli",
+      "team": "Marrocos",
+      "code": "MAR 17",
+      "image": "imagens/teams/marrocos-player-17.jpg"
+    },
+    {
+      "id": 198,
+      "title": "Soufiane Rahimi",
+      "team": "Marrocos",
+      "code": "MAR 18",
+      "image": "imagens/teams/marrocos-player-18.jpg"
+    },
+    {
+      "id": 199,
+      "title": "Brahim Díaz",
+      "team": "Marrocos",
+      "code": "MAR 19",
+      "image": "imagens/teams/marrocos-player-35.jpg"
+    },
+    {
+      "id": 200,
+      "title": "Ayoub El Kaabi",
+      "team": "Marrocos",
+      "code": "MAR 20",
+      "image": "imagens/teams/marrocos-player-36.jpg"
+    },
+    {
+      "id": 201,
+      "team": "Haiti",
+      "title": "Haiti",
+      "code": "HAI 1",
+      "image": "imagens/teams/haiti-flag.svg"
+    },
+    {
+      "id": 202,
+      "title": "Johny Placide",
+      "team": "Haiti",
+      "code": "HAI 2",
+      "image": "imagens/teams/haiti-player-02.jpg"
+    },
+    {
+      "id": 203,
+      "title": "Carlens Arcus",
+      "team": "Haiti",
+      "code": "HAI 3",
+      "image": "imagens/teams/haiti-player-03.jpg"
+    },
+    {
+      "id": 204,
+      "title": "Martin Expérience",
+      "team": "Haiti",
+      "code": "HAI 4",
+      "image": "imagens/teams/haiti-player-04.jpg"
+    },
+    {
+      "id": 205,
+      "title": "Jean-Kevin Duverne",
+      "team": "Haiti",
+      "code": "HAI 5",
+      "image": "imagens/teams/haiti-player-05.jpg"
+    },
+    {
+      "id": 206,
+      "title": "Ricardo Adé",
+      "team": "Haiti",
+      "code": "HAI 6",
+      "image": "imagens/teams/haiti-player-06.jpg"
+    },
+    {
+      "id": 207,
+      "title": "Duke Lacroix",
+      "team": "Haiti",
+      "code": "HAI 7",
+      "image": "imagens/teams/haiti-player-07.jpg"
+    },
+    {
+      "id": 208,
+      "title": "Garven Metusala",
+      "team": "Haiti",
+      "code": "HAI 8",
+      "image": "imagens/teams/haiti-player-08.jpg"
+    },
+    {
+      "id": 209,
+      "title": "Hannes Delcroix",
+      "team": "Haiti",
+      "code": "HAI 9",
+      "image": "imagens/teams/haiti-player-09.jpg"
+    },
+    {
+      "id": 210,
+      "title": "Leverton Pierre",
+      "team": "Haiti",
+      "code": "HAI 10",
+      "image": "imagens/teams/haiti-player-10.jpg"
+    },
+    {
+      "id": 211,
+      "title": "Danley Jean Jacques",
+      "team": "Haiti",
+      "code": "HAI 11",
+      "image": "imagens/teams/haiti-player-11.jpg"
+    },
+    {
+      "id": 212,
+      "title": "Jean-Ricner Bellegarde",
+      "team": "Haiti",
+      "code": "HAI 12",
+      "image": "imagens/teams/haiti-player-12.jpg"
+    },
+    {
+      "id": 213,
+      "team": "Haiti",
+      "title": "Foto oficial",
+      "code": "HAI 13",
+      "image": "imagens/teams/haiti-photo.jpg"
+    },
+    {
+      "id": 214,
+      "title": "Christopher Attys",
+      "team": "Haiti",
+      "code": "HAI 14",
+      "image": "imagens/teams/haiti-player-14.jpg"
+    },
+    {
+      "id": 215,
+      "title": "Derrick Etienne Jr.",
+      "team": "Haiti",
+      "code": "HAI 15",
+      "image": "imagens/teams/haiti-player-15.jpg"
+    },
+    {
+      "id": 216,
+      "title": "Josué Casimir",
+      "team": "Haiti",
+      "code": "HAI 16",
+      "image": "imagens/teams/haiti-player-16.jpg"
+    },
+    {
+      "id": 217,
+      "title": "Ruben Providence",
+      "team": "Haiti",
+      "code": "HAI 17",
+      "image": "imagens/teams/haiti-player-17.jpg"
+    },
+    {
+      "id": 218,
+      "title": "Duckens Nazon",
+      "team": "Haiti",
+      "code": "HAI 18",
+      "image": "imagens/teams/haiti-player-18.jpg"
+    },
+    {
+      "id": 219,
+      "title": "Louicius Deedson",
+      "team": "Haiti",
+      "code": "HAI 19",
+      "image": "imagens/teams/haiti-player-35.jpg"
+    },
+    {
+      "id": 220,
+      "title": "Frantzdy Pierrot",
+      "team": "Haiti",
+      "code": "HAI 20",
+      "image": "imagens/teams/haiti-player-36.jpg"
+    },
+    {
+      "id": 221,
+      "team": "Escócia",
+      "title": "Escócia",
+      "code": "SCO 1",
+      "image": "imagens/teams/escocia-flag.svg"
+    },
+    {
+      "id": 222,
+      "title": "Angus Gunn",
+      "team": "Escócia",
+      "code": "SCO 2",
+      "image": "imagens/teams/escocia-player-02.jpg"
+    },
+    {
+      "id": 223,
+      "title": "Jack Hendry",
+      "team": "Escócia",
+      "code": "SCO 3",
+      "image": "imagens/teams/escocia-player-03.jpg"
+    },
+    {
+      "id": 224,
+      "title": "Kieran Tierney",
+      "team": "Escócia",
+      "code": "SCO 4",
+      "image": "imagens/teams/escocia-player-04.jpg"
+    },
+    {
+      "id": 225,
+      "title": "Aaron Hickey",
+      "team": "Escócia",
+      "code": "SCO 5",
+      "image": "imagens/teams/escocia-player-05.jpg"
+    },
+    {
+      "id": 226,
+      "title": "Andrew Robertson",
+      "team": "Escócia",
+      "code": "SCO 6",
+      "image": "imagens/teams/escocia-player-06.jpg"
+    },
+    {
+      "id": 227,
+      "title": "Scott McKenna",
+      "team": "Escócia",
+      "code": "SCO 7",
+      "image": "imagens/teams/escocia-player-07.jpg"
+    },
+    {
+      "id": 228,
+      "title": "John Souttar",
+      "team": "Escócia",
+      "code": "SCO 8",
+      "image": "imagens/teams/escocia-player-08.jpg"
+    },
+    {
+      "id": 229,
+      "title": "Anthony Ralston",
+      "team": "Escócia",
+      "code": "SCO 9",
+      "image": "imagens/teams/escocia-player-09.jpg"
+    },
+    {
+      "id": 230,
+      "title": "Grant Hanley",
+      "team": "Escócia",
+      "code": "SCO 10",
+      "image": "imagens/teams/escocia-player-10.jpg"
+    },
+    {
+      "id": 231,
+      "title": "Scott McTominay",
+      "team": "Escócia",
+      "code": "SCO 11",
+      "image": "imagens/teams/escocia-player-11.jpg"
+    },
+    {
+      "id": 232,
+      "title": "Billy Gilmour",
+      "team": "Escócia",
+      "code": "SCO 12",
+      "image": "imagens/teams/escocia-player-12.jpg"
+    },
+    {
+      "id": 233,
+      "team": "Escócia",
+      "title": "Foto oficial",
+      "code": "SCO 13",
+      "image": "imagens/teams/escocia-photo.jpg"
+    },
+    {
+      "id": 234,
+      "title": "Lewis Ferguson",
+      "team": "Escócia",
+      "code": "SCO 14",
+      "image": "imagens/teams/escocia-player-14.jpg"
+    },
+    {
+      "id": 235,
+      "title": "Ryan Christie",
+      "team": "Escócia",
+      "code": "SCO 15",
+      "image": "imagens/teams/escocia-player-15.jpg"
+    },
+    {
+      "id": 236,
+      "title": "Kenny McLean",
+      "team": "Escócia",
+      "code": "SCO 16",
+      "image": "imagens/teams/escocia-player-16.jpg"
+    },
+    {
+      "id": 237,
+      "title": "John McGinn",
+      "team": "Escócia",
+      "code": "SCO 17",
+      "image": "imagens/teams/escocia-player-17.jpg"
+    },
+    {
+      "id": 238,
+      "title": "Lyndon Dykes",
+      "team": "Escócia",
+      "code": "SCO 18",
+      "image": "imagens/teams/escocia-player-18.jpg"
+    },
+    {
+      "id": 239,
+      "title": "Che Adams",
+      "team": "Escócia",
+      "code": "SCO 19",
+      "image": "imagens/teams/escocia-player-35.jpg"
+    },
+    {
+      "id": 240,
+      "title": "Ben Gannon-Doak",
+      "team": "Escócia",
+      "code": "SCO 20",
+      "image": "imagens/teams/escocia-player-36.jpg"
+    },
+    {
+      "id": 241,
+      "team": "Estados Unidos",
+      "title": "Estados Unidos",
+      "code": "USA 1",
+      "image": "imagens/teams/estados-unidos-flag.svg"
+    },
+    {
+      "id": 242,
+      "title": "Math Freese",
+      "team": "Estados Unidos",
+      "code": "USA 2",
+      "image": "imagens/teams/estados-unidos-player-02.jpg"
+    },
+    {
+      "id": 243,
+      "title": "Chris Richards",
+      "team": "Estados Unidos",
+      "code": "USA 3",
+      "image": "imagens/teams/estados-unidos-player-03.jpg"
+    },
+    {
+      "id": 244,
+      "title": "Tim Ream",
+      "team": "Estados Unidos",
+      "code": "USA 4",
+      "image": "imagens/teams/estados-unidos-player-04.jpg"
+    },
+    {
+      "id": 245,
+      "title": "Mark McKenzie",
+      "team": "Estados Unidos",
+      "code": "USA 5",
+      "image": "imagens/teams/estados-unidos-player-05.jpg"
+    },
+    {
+      "id": 246,
+      "title": "Alex Freeman",
+      "team": "Estados Unidos",
+      "code": "USA 6",
+      "image": "imagens/teams/estados-unidos-player-06.jpg"
+    },
+    {
+      "id": 247,
+      "title": "Antonee Robinson",
+      "team": "Estados Unidos",
+      "code": "USA 7",
+      "image": "imagens/teams/estados-unidos-player-07.jpg"
+    },
+    {
+      "id": 248,
+      "title": "Tyler Adams",
+      "team": "Estados Unidos",
+      "code": "USA 8",
+      "image": "imagens/teams/estados-unidos-player-08.jpg"
+    },
+    {
+      "id": 249,
+      "title": "Tanner Tessmann",
+      "team": "Estados Unidos",
+      "code": "USA 9",
+      "image": "imagens/teams/estados-unidos-player-09.jpg"
+    },
+    {
+      "id": 250,
+      "title": "Weston McKenny",
+      "team": "Estados Unidos",
+      "code": "USA 10",
+      "image": "imagens/teams/estados-unidos-player-10.jpg"
+    },
+    {
+      "id": 251,
+      "title": "Christian Roldan",
+      "team": "Estados Unidos",
+      "code": "USA 11",
+      "image": "imagens/teams/estados-unidos-player-11.jpg"
+    },
+    {
+      "id": 252,
+      "title": "Timothy Weah",
+      "team": "Estados Unidos",
+      "code": "USA 12",
+      "image": "imagens/teams/estados-unidos-player-12.jpg"
+    },
+    {
+      "id": 253,
+      "team": "Estados Unidos",
+      "title": "Foto oficial",
+      "code": "USA 13",
+      "image": "imagens/teams/estados-unidos-photo.jpg"
+    },
+    {
+      "id": 254,
+      "title": "Diego Luna",
+      "team": "Estados Unidos",
+      "code": "USA 14",
+      "image": "imagens/teams/estados-unidos-player-14.jpg"
+    },
+    {
+      "id": 255,
+      "title": "Malim Tillman",
+      "team": "Estados Unidos",
+      "code": "USA 15",
+      "image": "imagens/teams/estados-unidos-player-15.jpg"
+    },
+    {
+      "id": 256,
+      "title": "Christian Pulisic",
+      "team": "Estados Unidos",
+      "code": "USA 16",
+      "image": "imagens/teams/estados-unidos-player-16.jpg"
+    },
+    {
+      "id": 257,
+      "title": "Brenden Aaronson",
+      "team": "Estados Unidos",
+      "code": "USA 17",
+      "image": "imagens/teams/estados-unidos-player-17.jpg"
+    },
+    {
+      "id": 258,
+      "title": "Ricardo Pepi",
+      "team": "Estados Unidos",
+      "code": "USA 18",
+      "image": "imagens/teams/estados-unidos-player-18.jpg"
+    },
+    {
+      "id": 259,
+      "title": "Haji Wright",
+      "team": "Estados Unidos",
+      "code": "USA 19",
+      "image": "imagens/teams/estados-unidos-player-35.jpg"
+    },
+    {
+      "id": 260,
+      "title": "Folarin Balogun",
+      "team": "Estados Unidos",
+      "code": "USA 20",
+      "image": "imagens/teams/estados-unidos-player-36.jpg"
+    },
+    {
+      "id": 261,
+      "team": "Paraguai",
+      "title": "Paraguai",
+      "code": "PAR 1",
+      "image": "imagens/teams/paraguai-flag.svg"
+    },
+    {
+      "id": 262,
+      "title": "Roberto Fernández",
+      "team": "Paraguai",
+      "code": "PAR 2",
+      "image": "imagens/teams/paraguai-player-02.jpg"
+    },
+    {
+      "id": 263,
+      "title": "Orlando Gill",
+      "team": "Paraguai",
+      "code": "PAR 3",
+      "image": "imagens/teams/paraguai-player-03.jpg"
+    },
+    {
+      "id": 264,
+      "title": "Gustavo Gómez",
+      "team": "Paraguai",
+      "code": "PAR 4",
+      "image": "imagens/teams/paraguai-player-04.jpg"
+    },
+    {
+      "id": 265,
+      "title": "Fabián Balbuena",
+      "team": "Paraguai",
+      "code": "PAR 5",
+      "image": "imagens/teams/paraguai-player-05.jpg"
+    },
+    {
+      "id": 266,
+      "title": "Juan José Cáceres",
+      "team": "Paraguai",
+      "code": "PAR 6",
+      "image": "imagens/teams/paraguai-player-06.jpg"
+    },
+    {
+      "id": 267,
+      "title": "Omar Alderete",
+      "team": "Paraguai",
+      "code": "PAR 7",
+      "image": "imagens/teams/paraguai-player-07.jpg"
+    },
+    {
+      "id": 268,
+      "title": "Junior Alonso",
+      "team": "Paraguai",
+      "code": "PAR 8",
+      "image": "imagens/teams/paraguai-player-08.jpg"
+    },
+    {
+      "id": 269,
+      "title": "Mathías Villasanti",
+      "team": "Paraguai",
+      "code": "PAR 9",
+      "image": "imagens/teams/paraguai-player-09.jpg"
+    },
+    {
+      "id": 270,
+      "title": "Diego Gómez",
+      "team": "Paraguai",
+      "code": "PAR 10",
+      "image": "imagens/teams/paraguai-player-10.jpg"
+    },
+    {
+      "id": 271,
+      "title": "Damián Bobadilla",
+      "team": "Paraguai",
+      "code": "PAR 11",
+      "image": "imagens/teams/paraguai-player-11.jpg"
+    },
+    {
+      "id": 272,
+      "title": "Andrés Cubas",
+      "team": "Paraguai",
+      "code": "PAR 12",
+      "image": "imagens/teams/paraguai-player-12.jpg"
+    },
+    {
+      "id": 273,
+      "team": "Paraguai",
+      "title": "Foto oficial",
+      "code": "PAR 13",
+      "image": "imagens/teams/paraguai-photo.jpg"
+    },
+    {
+      "id": 274,
+      "title": "Matías Galarza",
+      "team": "Paraguai",
+      "code": "PAR 14",
+      "image": "imagens/teams/paraguai-player-14.jpg"
+    },
+    {
+      "id": 275,
+      "title": "Fonda",
+      "team": "Paraguai",
+      "code": "PAR 15",
+      "image": "imagens/teams/paraguai-player-15.jpg"
+    },
+    {
+      "id": 276,
+      "title": "Julio Enciso",
+      "team": "Paraguai",
+      "code": "PAR 16",
+      "image": "imagens/teams/paraguai-player-16.jpg"
+    },
+    {
+      "id": 277,
+      "team": "Paraguai",
+      "title": "Extra 17",
+      "code": "PAR 17",
+      "image": "imagens/teams/paraguai-player-17.jpg"
+    },
+    {
+      "id": 278,
+      "team": "Paraguai",
+      "title": "Extra 18",
+      "code": "PAR 18",
+      "image": "imagens/teams/paraguai-player-18.jpg"
+    },
+    {
+      "id": 279,
+      "team": "Austrália",
+      "title": "Austrália",
+      "code": "AUS 1",
+      "image": "imagens/teams/australia-flag.svg"
+    },
+    {
+      "id": 280,
+      "title": "Mathew Ryan",
+      "team": "Austrália",
+      "code": "AUS 2",
+      "image": "imagens/teams/australia-player-02.jpg"
+    },
+    {
+      "id": 281,
+      "title": "Joe Gauci",
+      "team": "Austrália",
+      "code": "AUS 3",
+      "image": "imagens/teams/australia-player-03.jpg"
+    },
+    {
+      "id": 282,
+      "title": "Harry Souttar",
+      "team": "Austrália",
+      "code": "AUS 4",
+      "image": "imagens/teams/australia-player-04.jpg"
+    },
+    {
+      "id": 283,
+      "title": "Alessandro Circati",
+      "team": "Austrália",
+      "code": "AUS 5",
+      "image": "imagens/teams/australia-player-05.jpg"
+    },
+    {
+      "id": 284,
+      "title": "Jordan Bos",
+      "team": "Austrália",
+      "code": "AUS 6",
+      "image": "imagens/teams/australia-player-06.jpg"
+    },
+    {
+      "id": 285,
+      "title": "Aziz Behich",
+      "team": "Austrália",
+      "code": "AUS 7",
+      "image": "imagens/teams/australia-player-07.jpg"
+    },
+    {
+      "id": 286,
+      "title": "Cameron Burgess",
+      "team": "Austrália",
+      "code": "AUS 8",
+      "image": "imagens/teams/australia-player-08.jpg"
+    },
+    {
+      "id": 287,
+      "title": "Lewis Miller",
+      "team": "Austrália",
+      "code": "AUS 9",
+      "image": "imagens/teams/australia-player-09.jpg"
+    },
+    {
+      "id": 288,
+      "title": "Milos Degenek",
+      "team": "Austrália",
+      "code": "AUS 10",
+      "image": "imagens/teams/australia-player-10.jpg"
+    },
+    {
+      "id": 289,
+      "title": "Jackson Irvine",
+      "team": "Austrália",
+      "code": "AUS 11",
+      "image": "imagens/teams/australia-player-11.jpg"
+    },
+    {
+      "id": 290,
+      "title": "Riley McGree",
+      "team": "Austrália",
+      "code": "AUS 12",
+      "image": "imagens/teams/australia-player-12.jpg"
+    },
+    {
+      "id": 291,
+      "team": "Austrália",
+      "title": "Foto oficial",
+      "code": "AUS 13",
+      "image": "imagens/teams/australia-photo.jpg"
+    },
+    {
+      "id": 292,
+      "title": "Aiden O'Neill",
+      "team": "Austrália",
+      "code": "AUS 14",
+      "image": "imagens/teams/australia-player-14.jpg"
+    },
+    {
+      "id": 293,
+      "title": "Connor Metcalfe",
+      "team": "Austrália",
+      "code": "AUS 15",
+      "image": "imagens/teams/australia-player-15.jpg"
+    },
+    {
+      "id": 294,
+      "title": "Patrick Yazbek",
+      "team": "Austrália",
+      "code": "AUS 16",
+      "image": "imagens/teams/australia-player-16.jpg"
+    },
+    {
+      "id": 295,
+      "title": "Craig Goodwin",
+      "team": "Austrália",
+      "code": "AUS 17",
+      "image": "imagens/teams/australia-player-17.jpg"
+    },
+    {
+      "id": 296,
+      "title": "Kusini Yengi",
+      "team": "Austrália",
+      "code": "AUS 18",
+      "image": "imagens/teams/australia-player-18.jpg"
+    },
+    {
+      "id": 297,
+      "title": "Nestory Irankunda",
+      "team": "Austrália",
+      "code": "AUS 19",
+      "image": "imagens/teams/australia-player-35.jpg"
+    },
+    {
+      "id": 298,
+      "title": "Mohamed Touré",
+      "team": "Austrália",
+      "code": "AUS 20",
+      "image": "imagens/teams/australia-player-36.jpg"
+    },
+    {
+      "id": 299,
+      "team": "Turquia",
+      "title": "Turquia",
+      "code": "TUR 1",
+      "image": "imagens/teams/turquia-flag.svg"
+    },
+    {
+      "id": 300,
+      "title": "Ugurcan Cakir",
+      "team": "Turquia",
+      "code": "TUR 2",
+      "image": "imagens/teams/turquia-player-02.jpg"
+    },
+    {
+      "id": 301,
+      "title": "Mert Muldur",
+      "team": "Turquia",
+      "code": "TUR 3",
+      "image": "imagens/teams/turquia-player-03.jpg"
+    },
+    {
+      "id": 302,
+      "title": "Zeki Celik",
+      "team": "Turquia",
+      "code": "TUR 4",
+      "image": "imagens/teams/turquia-player-04.jpg"
+    },
+    {
+      "id": 303,
+      "title": "Abdulkerim Bardakci",
+      "team": "Turquia",
+      "code": "TUR 5",
+      "image": "imagens/teams/turquia-player-05.jpg"
+    },
+    {
+      "id": 304,
+      "title": "Caglar Soyunku",
+      "team": "Turquia",
+      "code": "TUR 6",
+      "image": "imagens/teams/turquia-player-06.jpg"
+    },
+    {
+      "id": 305,
+      "title": "Merih Demiral",
+      "team": "Turquia",
+      "code": "TUR 7",
+      "image": "imagens/teams/turquia-player-07.jpg"
+    },
+    {
+      "id": 306,
+      "title": "Ferdi Kadioglu",
+      "team": "Turquia",
+      "code": "TUR 8",
+      "image": "imagens/teams/turquia-player-08.jpg"
+    },
+    {
+      "id": 307,
+      "title": "Kaan Ayhan",
+      "team": "Turquia",
+      "code": "TUR 9",
+      "image": "imagens/teams/turquia-player-09.jpg"
+    },
+    {
+      "id": 308,
+      "title": "Ismail Yuksek",
+      "team": "Turquia",
+      "code": "TUR 10",
+      "image": "imagens/teams/turquia-player-10.jpg"
+    },
+    {
+      "id": 309,
+      "title": "Hakan Calhanoglu",
+      "team": "Turquia",
+      "code": "TUR 11",
+      "image": "imagens/teams/turquia-player-11.jpg"
+    },
+    {
+      "id": 310,
+      "title": "Orkun Kokcu",
+      "team": "Turquia",
+      "code": "TUR 12",
+      "image": "imagens/teams/turquia-player-12.jpg"
+    },
+    {
+      "id": 311,
+      "team": "Turquia",
+      "title": "Foto oficial",
+      "code": "TUR 13",
+      "image": "imagens/teams/turquia-photo.jpg"
+    },
+    {
+      "id": 312,
+      "title": "Arda Güler",
+      "team": "Turquia",
+      "code": "TUR 14",
+      "image": "imagens/teams/turquia-player-14.jpg"
+    },
+    {
+      "id": 313,
+      "title": "Irfan Can Kahvecu",
+      "team": "Turquia",
+      "code": "TUR 15",
+      "image": "imagens/teams/turquia-player-15.jpg"
+    },
+    {
+      "id": 314,
+      "title": "Yunus Akgun",
+      "team": "Turquia",
+      "code": "TUR 16",
+      "image": "imagens/teams/turquia-player-16.jpg"
+    },
+    {
+      "id": 315,
+      "title": "Can Uzun",
+      "team": "Turquia",
+      "code": "TUR 17",
+      "image": "imagens/teams/turquia-player-17.jpg"
+    },
+    {
+      "id": 316,
+      "title": "Baris Alper Yilmaz",
+      "team": "Turquia",
+      "code": "TUR 18",
+      "image": "imagens/teams/turquia-player-18.jpg"
+    },
+    {
+      "id": 317,
+      "title": "Kerem Akturkoglu",
+      "team": "Turquia",
+      "code": "TUR 19",
+      "image": "imagens/teams/turquia-player-35.jpg"
+    },
+    {
+      "id": 318,
+      "title": "Kenan Yildiz",
+      "team": "Turquia",
+      "code": "TUR 20",
+      "image": "imagens/teams/turquia-player-36.jpg"
+    },
+    {
+      "id": 319,
+      "team": "Alemanha",
+      "title": "Alemanha",
+      "code": "GER 1",
+      "image": "imagens/teams/alemanha-flag.svg"
+    },
+    {
+      "id": 320,
+      "title": "Marc-André ter Stegen",
+      "team": "Alemanha",
+      "code": "GER 2",
+      "image": "imagens/teams/alemanha-player-02.jpg"
+    },
+    {
+      "id": 321,
+      "title": "Jonathan Tah",
+      "team": "Alemanha",
+      "code": "GER 3",
+      "image": "imagens/teams/alemanha-player-03.jpg"
+    },
+    {
+      "id": 322,
+      "title": "David Raum",
+      "team": "Alemanha",
+      "code": "GER 4",
+      "image": "imagens/teams/alemanha-player-04.jpg"
+    },
+    {
+      "id": 323,
+      "title": "Nico Schlotterbeck",
+      "team": "Alemanha",
+      "code": "GER 5",
+      "image": "imagens/teams/alemanha-player-05.jpg"
+    },
+    {
+      "id": 324,
+      "title": "Antonio Rüdiger",
+      "team": "Alemanha",
+      "code": "GER 6",
+      "image": "imagens/teams/alemanha-player-06.jpg"
+    },
+    {
+      "id": 325,
+      "title": "Waldemar Anton",
+      "team": "Alemanha",
+      "code": "GER 7",
+      "image": "imagens/teams/alemanha-player-07.jpg"
+    },
+    {
+      "id": 326,
+      "title": "Ridle Baku",
+      "team": "Alemanha",
+      "code": "GER 8",
+      "image": "imagens/teams/alemanha-player-08.jpg"
+    },
+    {
+      "id": 327,
+      "title": "Maximilian Mittelstädt",
+      "team": "Alemanha",
+      "code": "GER 9",
+      "image": "imagens/teams/alemanha-player-09.jpg"
+    },
+    {
+      "id": 328,
+      "title": "Joshua Kimmich",
+      "team": "Alemanha",
+      "code": "GER 10",
+      "image": "imagens/teams/alemanha-player-10.jpg"
+    },
+    {
+      "id": 329,
+      "title": "Florian Wirtz",
+      "team": "Alemanha",
+      "code": "GER 11",
+      "image": "imagens/teams/alemanha-player-11.jpg"
+    },
+    {
+      "id": 330,
+      "title": "Felix Nmecha",
+      "team": "Alemanha",
+      "code": "GER 12",
+      "image": "imagens/teams/alemanha-player-12.jpg"
+    },
+    {
+      "id": 331,
+      "team": "Alemanha",
+      "title": "Foto oficial",
+      "code": "GER 13",
+      "image": "imagens/teams/alemanha-photo.jpg"
+    },
+    {
+      "id": 332,
+      "title": "Leon Goretzka",
+      "team": "Alemanha",
+      "code": "GER 14",
+      "image": "imagens/teams/alemanha-player-14.jpg"
+    },
+    {
+      "id": 333,
+      "title": "Jamal Musiala",
+      "team": "Alemanha",
+      "code": "GER 15",
+      "image": "imagens/teams/alemanha-player-15.jpg"
+    },
+    {
+      "id": 334,
+      "title": "Serge Gnabry",
+      "team": "Alemanha",
+      "code": "GER 16",
+      "image": "imagens/teams/alemanha-player-16.jpg"
+    },
+    {
+      "id": 335,
+      "title": "Kai Havertz",
+      "team": "Alemanha",
+      "code": "GER 17",
+      "image": "imagens/teams/alemanha-player-17.jpg"
+    },
+    {
+      "id": 336,
+      "title": "Leroy Sané",
+      "team": "Alemanha",
+      "code": "GER 18",
+      "image": "imagens/teams/alemanha-player-18.jpg"
+    },
+    {
+      "id": 337,
+      "title": "Karim Adeyemi",
+      "team": "Alemanha",
+      "code": "GER 19",
+      "image": "imagens/teams/alemanha-player-35.jpg"
+    },
+    {
+      "id": 338,
+      "title": "Nick Woltemade",
+      "team": "Alemanha",
+      "code": "GER 20",
+      "image": "imagens/teams/alemanha-player-36.jpg"
+    },
+    {
+      "id": 339,
+      "team": "Curaçao",
+      "title": "Curaçao",
+      "code": "CUW 1",
+      "image": "imagens/teams/curacao-flag.svg"
+    },
+    {
+      "id": 340,
+      "title": "Eloy Room",
+      "team": "Curaçao",
+      "code": "CUW 2",
+      "image": "imagens/teams/curacao-player-02.jpg"
+    },
+    {
+      "id": 341,
+      "title": "Armando Obispo",
+      "team": "Curaçao",
+      "code": "CUW 3",
+      "image": "imagens/teams/curacao-player-03.jpg"
+    },
+    {
+      "id": 342,
+      "title": "Sherel Floranus",
+      "team": "Curaçao",
+      "code": "CUW 4",
+      "image": "imagens/teams/curacao-player-04.jpg"
+    },
+    {
+      "id": 343,
+      "title": "Jurien Gaari",
+      "team": "Curaçao",
+      "code": "CUW 5",
+      "image": "imagens/teams/curacao-player-05.jpg"
+    },
+    {
+      "id": 344,
+      "title": "Joshua Brenet",
+      "team": "Curaçao",
+      "code": "CUW 6",
+      "image": "imagens/teams/curacao-player-06.jpg"
+    },
+    {
+      "id": 345,
+      "title": "Roshon Van Eijma",
+      "team": "Curaçao",
+      "code": "CUW 7",
+      "image": "imagens/teams/curacao-player-07.jpg"
+    },
+    {
+      "id": 346,
+      "title": "Shurandy Sambo",
+      "team": "Curaçao",
+      "code": "CUW 8",
+      "image": "imagens/teams/curacao-player-08.jpg"
+    },
+    {
+      "id": 347,
+      "title": "Livano Comenencia",
+      "team": "Curaçao",
+      "code": "CUW 9",
+      "image": "imagens/teams/curacao-player-09.jpg"
+    },
+    {
+      "id": 348,
+      "title": "Godfried Roemeratoe",
+      "team": "Curaçao",
+      "code": "CUW 10",
+      "image": "imagens/teams/curacao-player-10.jpg"
+    },
+    {
+      "id": 349,
+      "title": "Juninho Bacuna",
+      "team": "Curaçao",
+      "code": "CUW 11",
+      "image": "imagens/teams/curacao-player-11.jpg"
+    },
+    {
+      "id": 350,
+      "title": "Leandro Bacuna",
+      "team": "Curaçao",
+      "code": "CUW 12",
+      "image": "imagens/teams/curacao-player-12.jpg"
+    },
+    {
+      "id": 351,
+      "team": "Curaçao",
+      "title": "Foto oficial",
+      "code": "CUW 13",
+      "image": "imagens/teams/curacao-photo.jpg"
+    },
+    {
+      "id": 352,
+      "title": "Tahith Chong",
+      "team": "Curaçao",
+      "code": "CUW 14",
+      "image": "imagens/teams/curacao-player-14.jpg"
+    },
+    {
+      "id": 353,
+      "title": "Kenji Gorré",
+      "team": "Curaçao",
+      "code": "CUW 15",
+      "image": "imagens/teams/curacao-player-15.jpg"
+    },
+    {
+      "id": 354,
+      "title": "Jearl Margaritha",
+      "team": "Curaçao",
+      "code": "CUW 16",
+      "image": "imagens/teams/curacao-player-16.jpg"
+    },
+    {
+      "id": 355,
+      "title": "Jurgen Locadia",
+      "team": "Curaçao",
+      "code": "CUW 17",
+      "image": "imagens/teams/curacao-player-17.jpg"
+    },
+    {
+      "id": 356,
+      "title": "Jeremy Antonisse",
+      "team": "Curaçao",
+      "code": "CUW 18",
+      "image": "imagens/teams/curacao-player-18.jpg"
+    },
+    {
+      "id": 357,
+      "title": "Gervane Kastaneer",
+      "team": "Curaçao",
+      "code": "CUW 19",
+      "image": "imagens/teams/curacao-player-35.jpg"
+    },
+    {
+      "id": 358,
+      "title": "Sontje Hansen",
+      "team": "Curaçao",
+      "code": "CUW 20",
+      "image": "imagens/teams/curacao-player-36.jpg"
+    },
+    {
+      "id": 359,
+      "team": "Costa do Marfim",
+      "title": "Costa do Marfim",
+      "code": "CIV 1",
+      "image": "imagens/teams/costa-do-marfim-flag.svg"
+    },
+    {
+      "id": 360,
+      "title": "Yahia Fofana",
+      "team": "Costa do Marfim",
+      "code": "CIV 2",
+      "image": "imagens/teams/costa-do-marfim-player-02.jpg"
+    },
+    {
+      "id": 361,
+      "title": "Ghislain Konan",
+      "team": "Costa do Marfim",
+      "code": "CIV 3",
+      "image": "imagens/teams/costa-do-marfim-player-03.jpg"
+    },
+    {
+      "id": 362,
+      "title": "Wilfried Singo",
+      "team": "Costa do Marfim",
+      "code": "CIV 4",
+      "image": "imagens/teams/costa-do-marfim-player-04.jpg"
+    },
+    {
+      "id": 363,
+      "title": "Odilon Kossounou",
+      "team": "Costa do Marfim",
+      "code": "CIV 5",
+      "image": "imagens/teams/costa-do-marfim-player-05.jpg"
+    },
+    {
+      "id": 364,
+      "title": "Evan Ndicka",
+      "team": "Costa do Marfim",
+      "code": "CIV 6",
+      "image": "imagens/teams/costa-do-marfim-player-06.jpg"
+    },
+    {
+      "id": 365,
+      "title": "Willy Boly",
+      "team": "Costa do Marfim",
+      "code": "CIV 7",
+      "image": "imagens/teams/costa-do-marfim-player-07.jpg"
+    },
+    {
+      "id": 366,
+      "title": "Emmanuel Agbadou",
+      "team": "Costa do Marfim",
+      "code": "CIV 8",
+      "image": "imagens/teams/costa-do-marfim-player-08.jpg"
+    },
+    {
+      "id": 367,
+      "title": "Ousmane Diomande",
+      "team": "Costa do Marfim",
+      "code": "CIV 9",
+      "image": "imagens/teams/costa-do-marfim-player-09.jpg"
+    },
+    {
+      "id": 368,
+      "title": "Franck Kessié",
+      "team": "Costa do Marfim",
+      "code": "CIV 10",
+      "image": "imagens/teams/costa-do-marfim-player-10.jpg"
+    },
+    {
+      "id": 369,
+      "title": "Seko Fofana",
+      "team": "Costa do Marfim",
+      "code": "CIV 11",
+      "image": "imagens/teams/costa-do-marfim-player-11.jpg"
+    },
+    {
+      "id": 370,
+      "title": "Ibrahim Sangaré",
+      "team": "Costa do Marfim",
+      "code": "CIV 12",
+      "image": "imagens/teams/costa-do-marfim-player-12.jpg"
+    },
+    {
+      "id": 371,
+      "team": "Costa do Marfim",
+      "title": "Foto oficial",
+      "code": "CIV 13",
+      "image": "imagens/teams/costa-do-marfim-photo.jpg"
+    },
+    {
+      "id": 372,
+      "title": "Jean-Philippe Gbamin",
+      "team": "Costa do Marfim",
+      "code": "CIV 14",
+      "image": "imagens/teams/costa-do-marfim-player-14.jpg"
+    },
+    {
+      "id": 373,
+      "title": "Amad Diallo",
+      "team": "Costa do Marfim",
+      "code": "CIV 15",
+      "image": "imagens/teams/costa-do-marfim-player-15.jpg"
+    },
+    {
+      "id": 374,
+      "title": "Sébastien Haller",
+      "team": "Costa do Marfim",
+      "code": "CIV 16",
+      "image": "imagens/teams/costa-do-marfim-player-16.jpg"
+    },
+    {
+      "id": 375,
+      "title": "Simon Adingra",
+      "team": "Costa do Marfim",
+      "code": "CIV 17",
+      "image": "imagens/teams/costa-do-marfim-player-17.jpg"
+    },
+    {
+      "id": 376,
+      "title": "Yan Diomande",
+      "team": "Costa do Marfim",
+      "code": "CIV 18",
+      "image": "imagens/teams/costa-do-marfim-player-18.jpg"
+    },
+    {
+      "id": 377,
+      "title": "Evann Guessand",
+      "team": "Costa do Marfim",
+      "code": "CIV 19",
+      "image": "imagens/teams/costa-do-marfim-player-35.jpg"
+    },
+    {
+      "id": 378,
+      "title": "Oumar Diakité",
+      "team": "Costa do Marfim",
+      "code": "CIV 20",
+      "image": "imagens/teams/costa-do-marfim-player-36.jpg"
+    },
+    {
+      "id": 379,
+      "team": "Equador",
+      "title": "Equador",
+      "code": "ECU 1",
+      "image": "imagens/teams/equador-flag.svg"
+    },
+    {
+      "id": 380,
+      "title": "Hernán Galíndez",
+      "team": "Equador",
+      "code": "ECU 2",
+      "image": "imagens/teams/equador-player-02.jpg"
+    },
+    {
+      "id": 381,
+      "title": "Gonzalo Valle",
+      "team": "Equador",
+      "code": "ECU 3",
+      "image": "imagens/teams/equador-player-03.jpg"
+    },
+    {
+      "id": 382,
+      "title": "Piero Hincapié",
+      "team": "Equador",
+      "code": "ECU 4",
+      "image": "imagens/teams/equador-player-04.jpg"
+    },
+    {
+      "id": 383,
+      "title": "Pervis Estupiñán",
+      "team": "Equador",
+      "code": "ECU 5",
+      "image": "imagens/teams/equador-player-05.jpg"
+    },
+    {
+      "id": 384,
+      "title": "Willian Pacho",
+      "team": "Equador",
+      "code": "ECU 6",
+      "image": "imagens/teams/equador-player-06.jpg"
+    },
+    {
+      "id": 385,
+      "title": "Ángelo Preciado",
+      "team": "Equador",
+      "code": "ECU 7",
+      "image": "imagens/teams/equador-player-07.jpg"
+    },
+    {
+      "id": 386,
+      "title": "Joel Ordóñez",
+      "team": "Equador",
+      "code": "ECU 8",
+      "image": "imagens/teams/equador-player-08.jpg"
+    },
+    {
+      "id": 387,
+      "title": "Moisés Caicedo",
+      "team": "Equador",
+      "code": "ECU 9",
+      "image": "imagens/teams/equador-player-09.jpg"
+    },
+    {
+      "id": 388,
+      "title": "Alan Franco",
+      "team": "Equador",
+      "code": "ECU 10",
+      "image": "imagens/teams/equador-player-10.jpg"
+    },
+    {
+      "id": 389,
+      "title": "Kendry Páez",
+      "team": "Equador",
+      "code": "ECU 11",
+      "image": "imagens/teams/equador-player-11.jpg"
+    },
+    {
+      "id": 390,
+      "title": "Pedro Vite",
+      "team": "Equador",
+      "code": "ECU 12",
+      "image": "imagens/teams/equador-player-12.jpg"
+    },
+    {
+      "id": 391,
+      "team": "Equador",
+      "title": "Foto oficial",
+      "code": "ECU 13",
+      "image": "imagens/teams/equador-photo.jpg"
+    },
+    {
+      "id": 392,
+      "title": "John Veboah",
+      "team": "Equador",
+      "code": "ECU 14",
+      "image": "imagens/teams/equador-player-14.jpg"
+    },
+    {
+      "id": 393,
+      "title": "Leonardo Campana",
+      "team": "Equador",
+      "code": "ECU 15",
+      "image": "imagens/teams/equador-player-15.jpg"
+    },
+    {
+      "id": 394,
+      "title": "Gonzalo Plata",
+      "team": "Equador",
+      "code": "ECU 16",
+      "image": "imagens/teams/equador-player-16.jpg"
+    },
+    {
+      "id": 395,
+      "title": "Nilson Angulo",
+      "team": "Equador",
+      "code": "ECU 17",
+      "image": "imagens/teams/equador-player-17.jpg"
+    },
+    {
+      "id": 396,
+      "title": "Alan Minda",
+      "team": "Equador",
+      "code": "ECU 18",
+      "image": "imagens/teams/equador-player-18.jpg"
+    },
+    {
+      "id": 397,
+      "title": "Kevin Rodríguez",
+      "team": "Equador",
+      "code": "ECU 19",
+      "image": "imagens/teams/equador-player-35.jpg"
+    },
+    {
+      "id": 398,
+      "title": "Enner Valencia",
+      "team": "Equador",
+      "code": "ECU 20",
+      "image": "imagens/teams/equador-player-36.jpg"
+    },
+    {
+      "id": 399,
+      "team": "Holanda",
+      "title": "Holanda",
+      "code": "NED 1",
+      "image": "imagens/teams/holanda-flag.svg"
+    },
+    {
+      "id": 400,
+      "title": "Bart Verbruggen",
+      "team": "Holanda",
+      "code": "NED 2",
+      "image": "imagens/teams/holanda-player-02.jpg"
+    },
+    {
+      "id": 401,
+      "title": "Virgil van Dijk",
+      "team": "Holanda",
+      "code": "NED 3",
+      "image": "imagens/teams/holanda-player-03.jpg"
+    },
+    {
+      "id": 402,
+      "title": "Micky van de Ven",
+      "team": "Holanda",
+      "code": "NED 4",
+      "image": "imagens/teams/holanda-player-04.jpg"
+    },
+    {
+      "id": 403,
+      "title": "Jurriën Timber",
+      "team": "Holanda",
+      "code": "NED 5",
+      "image": "imagens/teams/holanda-player-05.jpg"
+    },
+    {
+      "id": 404,
+      "title": "Denzel Dumfries",
+      "team": "Holanda",
+      "code": "NED 6",
+      "image": "imagens/teams/holanda-player-06.jpg"
+    },
+    {
+      "id": 405,
+      "title": "Nathan Aké",
+      "team": "Holanda",
+      "code": "NED 7",
+      "image": "imagens/teams/holanda-player-07.jpg"
+    },
+    {
+      "id": 406,
+      "title": "Jeremie Frimpong",
+      "team": "Holanda",
+      "code": "NED 8",
+      "image": "imagens/teams/holanda-player-08.jpg"
+    },
+    {
+      "id": 407,
+      "title": "Jan Paul van Hecke",
+      "team": "Holanda",
+      "code": "NED 9",
+      "image": "imagens/teams/holanda-player-09.jpg"
+    },
+    {
+      "id": 408,
+      "title": "Tijjani Reijnders",
+      "team": "Holanda",
+      "code": "NED 10",
+      "image": "imagens/teams/holanda-player-10.jpg"
+    },
+    {
+      "id": 409,
+      "title": "Ryan Gravenberch",
+      "team": "Holanda",
+      "code": "NED 11",
+      "image": "imagens/teams/holanda-player-11.jpg"
+    },
+    {
+      "id": 410,
+      "title": "Teun Koopmeiners",
+      "team": "Holanda",
+      "code": "NED 12",
+      "image": "imagens/teams/holanda-player-12.jpg"
+    },
+    {
+      "id": 411,
+      "team": "Holanda",
+      "title": "Foto oficial",
+      "code": "NED 13",
+      "image": "imagens/teams/holanda-photo.jpg"
+    },
+    {
+      "id": 412,
+      "title": "Frenkie de Jong",
+      "team": "Holanda",
+      "code": "NED 14",
+      "image": "imagens/teams/holanda-player-14.jpg"
+    },
+    {
+      "id": 413,
+      "title": "Xavi Simons",
+      "team": "Holanda",
+      "code": "NED 15",
+      "image": "imagens/teams/holanda-player-15.jpg"
+    },
+    {
+      "id": 414,
+      "title": "Justin Kluivert",
+      "team": "Holanda",
+      "code": "NED 16",
+      "image": "imagens/teams/holanda-player-16.jpg"
+    },
+    {
+      "id": 415,
+      "title": "Memphis Depay",
+      "team": "Holanda",
+      "code": "NED 17",
+      "image": "imagens/teams/holanda-player-17.jpg"
+    },
+    {
+      "id": 416,
+      "title": "Donyell Malen",
+      "team": "Holanda",
+      "code": "NED 18",
+      "image": "imagens/teams/holanda-player-18.jpg"
+    },
+    {
+      "id": 417,
+      "title": "Wout Weghorst",
+      "team": "Holanda",
+      "code": "NED 19",
+      "image": "imagens/teams/holanda-player-35.jpg"
+    },
+    {
+      "id": 418,
+      "title": "Cody Gakpo",
+      "team": "Holanda",
+      "code": "NED 20",
+      "image": "imagens/teams/holanda-player-36.jpg"
+    },
+    {
+      "id": 419,
+      "team": "Japão",
+      "title": "Japão",
+      "code": "JPN 1",
+      "image": "imagens/teams/japao-flag.svg"
+    },
+    {
+      "id": 420,
+      "title": "Zion Suzuki",
+      "team": "Japão",
+      "code": "JPN 2",
+      "image": "imagens/teams/japao-player-02.jpg"
+    },
+    {
+      "id": 421,
+      "title": "Henry Heroki Mochizuki",
+      "team": "Japão",
+      "code": "JPN 3",
+      "image": "imagens/teams/japao-player-03.jpg"
+    },
+    {
+      "id": 422,
+      "title": "Ayumu Seko",
+      "team": "Japão",
+      "code": "JPN 4",
+      "image": "imagens/teams/japao-player-04.jpg"
+    },
+    {
+      "id": 423,
+      "title": "Junnosuke Suzuki",
+      "team": "Japão",
+      "code": "JPN 5",
+      "image": "imagens/teams/japao-player-05.jpg"
+    },
+    {
+      "id": 424,
+      "title": "Shogo Taniguchi",
+      "team": "Japão",
+      "code": "JPN 6",
+      "image": "imagens/teams/japao-player-06.jpg"
+    },
+    {
+      "id": 425,
+      "title": "Tsuyoshi Watanabe",
+      "team": "Japão",
+      "code": "JPN 7",
+      "image": "imagens/teams/japao-player-07.jpg"
+    },
+    {
+      "id": 426,
+      "title": "Kaishu Sano",
+      "team": "Japão",
+      "code": "JPN 8",
+      "image": "imagens/teams/japao-player-08.jpg"
+    },
+    {
+      "id": 427,
+      "title": "Yuki Soma",
+      "team": "Japão",
+      "code": "JPN 9",
+      "image": "imagens/teams/japao-player-09.jpg"
+    },
+    {
+      "id": 428,
+      "title": "Ao Tanaka",
+      "team": "Japão",
+      "code": "JPN 10",
+      "image": "imagens/teams/japao-player-10.jpg"
+    },
+    {
+      "id": 429,
+      "title": "Daichi Kamada",
+      "team": "Japão",
+      "code": "JPN 11",
+      "image": "imagens/teams/japao-player-11.jpg"
+    },
+    {
+      "id": 430,
+      "title": "Takefusa Kubo",
+      "team": "Japão",
+      "code": "JPN 12",
+      "image": "imagens/teams/japao-player-12.jpg"
+    },
+    {
+      "id": 431,
+      "team": "Japão",
+      "title": "Foto oficial",
+      "code": "JPN 13",
+      "image": "imagens/teams/japao-photo.jpg"
+    },
+    {
+      "id": 432,
+      "title": "Ritsu Doan",
+      "team": "Japão",
+      "code": "JPN 14",
+      "image": "imagens/teams/japao-player-14.jpg"
+    },
+    {
+      "id": 433,
+      "title": "Keito Nakamura",
+      "team": "Japão",
+      "code": "JPN 15",
+      "image": "imagens/teams/japao-player-15.jpg"
+    },
+    {
+      "id": 434,
+      "title": "Takumi Minamino",
+      "team": "Japão",
+      "code": "JPN 16",
+      "image": "imagens/teams/japao-player-16.jpg"
+    },
+    {
+      "id": 435,
+      "title": "Shuto Machino",
+      "team": "Japão",
+      "code": "JPN 17",
+      "image": "imagens/teams/japao-player-17.jpg"
+    },
+    {
+      "id": 436,
+      "title": "Junya Ito",
+      "team": "Japão",
+      "code": "JPN 18",
+      "image": "imagens/teams/japao-player-18.jpg"
+    },
+    {
+      "id": 437,
+      "title": "Koki Ogawa",
+      "team": "Japão",
+      "code": "JPN 19",
+      "image": "imagens/teams/japao-player-35.jpg"
+    },
+    {
+      "id": 438,
+      "title": "Ayase Ueda",
+      "team": "Japão",
+      "code": "JPN 20",
+      "image": "imagens/teams/japao-player-36.jpg"
+    },
+    {
+      "id": 439,
+      "team": "Suécia",
+      "title": "Suécia",
+      "code": "SWE 1",
+      "image": "imagens/teams/suecia-flag.svg"
+    },
+    {
+      "id": 440,
+      "title": "Victor Johansson",
+      "team": "Suécia",
+      "code": "SWE 2",
+      "image": "imagens/teams/suecia-player-02.jpg"
+    },
+    {
+      "id": 441,
+      "title": "Isak Hien",
+      "team": "Suécia",
+      "code": "SWE 3",
+      "image": "imagens/teams/suecia-player-03.jpg"
+    },
+    {
+      "id": 442,
+      "title": "Gabriel Gudmundsson",
+      "team": "Suécia",
+      "code": "SWE 4",
+      "image": "imagens/teams/suecia-player-04.jpg"
+    },
+    {
+      "id": 443,
+      "title": "Emil Holm",
+      "team": "Suécia",
+      "code": "SWE 5",
+      "image": "imagens/teams/suecia-player-05.jpg"
+    },
+    {
+      "id": 444,
+      "title": "Victor Nilsson Lindelöf",
+      "team": "Suécia",
+      "code": "SWE 6",
+      "image": "imagens/teams/suecia-player-06.jpg"
+    },
+    {
+      "id": 445,
+      "title": "Gustaf Lagerbielke",
+      "team": "Suécia",
+      "code": "SWE 7",
+      "image": "imagens/teams/suecia-player-07.jpg"
+    },
+    {
+      "id": 446,
+      "title": "Lucas Bergvall",
+      "team": "Suécia",
+      "code": "SWE 8",
+      "image": "imagens/teams/suecia-player-08.jpg"
+    },
+    {
+      "id": 447,
+      "title": "Hugo Larsson",
+      "team": "Suécia",
+      "code": "SWE 9",
+      "image": "imagens/teams/suecia-player-09.jpg"
+    },
+    {
+      "id": 448,
+      "title": "Jesper Karlström",
+      "team": "Suécia",
+      "code": "SWE 10",
+      "image": "imagens/teams/suecia-player-10.jpg"
+    },
+    {
+      "id": 449,
+      "title": "Yasin Ayari",
+      "team": "Suécia",
+      "code": "SWE 11",
+      "image": "imagens/teams/suecia-player-11.jpg"
+    },
+    {
+      "id": 450,
+      "title": "Mattias Svanberg",
+      "team": "Suécia",
+      "code": "SWE 12",
+      "image": "imagens/teams/suecia-player-12.jpg"
+    },
+    {
+      "id": 451,
+      "team": "Suécia",
+      "title": "Foto oficial",
+      "code": "SWE 13",
+      "image": "imagens/teams/suecia-photo.jpg"
+    },
+    {
+      "id": 452,
+      "title": "Daniel Svensson",
+      "team": "Suécia",
+      "code": "SWE 14",
+      "image": "imagens/teams/suecia-player-14.jpg"
+    },
+    {
+      "id": 453,
+      "title": "Ken Sema",
+      "team": "Suécia",
+      "code": "SWE 15",
+      "image": "imagens/teams/suecia-player-15.jpg"
+    },
+    {
+      "id": 454,
+      "title": "Roony Bardghji",
+      "team": "Suécia",
+      "code": "SWE 16",
+      "image": "imagens/teams/suecia-player-16.jpg"
+    },
+    {
+      "id": 455,
+      "title": "Dejan Kulusevski",
+      "team": "Suécia",
+      "code": "SWE 17",
+      "image": "imagens/teams/suecia-player-17.jpg"
+    },
+    {
+      "id": 456,
+      "title": "Anthony Elanga",
+      "team": "Suécia",
+      "code": "SWE 18",
+      "image": "imagens/teams/suecia-player-18.jpg"
+    },
+    {
+      "id": 457,
+      "title": "Alexander Isak",
+      "team": "Suécia",
+      "code": "SWE 19",
+      "image": "imagens/teams/suecia-player-35.jpg"
+    },
+    {
+      "id": 458,
+      "title": "Viktor Gyökeres",
+      "team": "Suécia",
+      "code": "SWE 20",
+      "image": "imagens/teams/suecia-player-36.jpg"
+    },
+    {
+      "id": 459,
+      "team": "Tunísia",
+      "title": "Tunísia",
+      "code": "TUN 1",
+      "image": "imagens/teams/tunisia-flag.svg"
+    },
+    {
+      "id": 460,
+      "title": "Bechir Ben Said",
+      "team": "Tunísia",
+      "code": "TUN 2",
+      "image": "imagens/teams/tunisia-player-02.jpg"
+    },
+    {
+      "id": 461,
+      "title": "Aymen Dahmen",
+      "team": "Tunísia",
+      "code": "TUN 3",
+      "image": "imagens/teams/tunisia-player-03.jpg"
+    },
+    {
+      "id": 462,
+      "title": "Van Valery",
+      "team": "Tunísia",
+      "code": "TUN 4",
+      "image": "imagens/teams/tunisia-player-04.jpg"
+    },
+    {
+      "id": 463,
+      "title": "Montassar Talbi",
+      "team": "Tunísia",
+      "code": "TUN 5",
+      "image": "imagens/teams/tunisia-player-05.jpg"
+    },
+    {
+      "id": 464,
+      "title": "Yassine Meriah",
+      "team": "Tunísia",
+      "code": "TUN 6",
+      "image": "imagens/teams/tunisia-player-06.jpg"
+    },
+    {
+      "id": 465,
+      "title": "Ali Abdi",
+      "team": "Tunísia",
+      "code": "TUN 7",
+      "image": "imagens/teams/tunisia-player-07.jpg"
+    },
+    {
+      "id": 466,
+      "title": "Dylan Bronn",
+      "team": "Tunísia",
+      "code": "TUN 8",
+      "image": "imagens/teams/tunisia-player-08.jpg"
+    },
+    {
+      "id": 467,
+      "title": "Ellyes Skhiri",
+      "team": "Tunísia",
+      "code": "TUN 9",
+      "image": "imagens/teams/tunisia-player-09.jpg"
+    },
+    {
+      "id": 468,
+      "title": "Aissa Laidouni",
+      "team": "Tunísia",
+      "code": "TUN 10",
+      "image": "imagens/teams/tunisia-player-10.jpg"
+    },
+    {
+      "id": 469,
+      "title": "Ferjani Sassi",
+      "team": "Tunísia",
+      "code": "TUN 11",
+      "image": "imagens/teams/tunisia-player-11.jpg"
+    },
+    {
+      "id": 470,
+      "title": "Mohamed Ali Ben Romdhane",
+      "team": "Tunísia",
+      "code": "TUN 12",
+      "image": "imagens/teams/tunisia-player-12.jpg"
+    },
+    {
+      "id": 471,
+      "team": "Tunísia",
+      "title": "Foto oficial",
+      "code": "TUN 13",
+      "image": "imagens/teams/tunisia-photo.jpg"
+    },
+    {
+      "id": 472,
+      "title": "Hannibal Mejbri",
+      "team": "Tunísia",
+      "code": "TUN 14",
+      "image": "imagens/teams/tunisia-player-14.jpg"
+    },
+    {
+      "id": 473,
+      "title": "Elias Achouri",
+      "team": "Tunísia",
+      "code": "TUN 15",
+      "image": "imagens/teams/tunisia-player-15.jpg"
+    },
+    {
+      "id": 474,
+      "title": "Elias Saad",
+      "team": "Tunísia",
+      "code": "TUN 16",
+      "image": "imagens/teams/tunisia-player-16.jpg"
+    },
+    {
+      "id": 475,
+      "title": "Hazem Mastouri",
+      "team": "Tunísia",
+      "code": "TUN 17",
+      "image": "imagens/teams/tunisia-player-17.jpg"
+    },
+    {
+      "id": 476,
+      "title": "Ismael Gharbi",
+      "team": "Tunísia",
+      "code": "TUN 18",
+      "image": "imagens/teams/tunisia-player-18.jpg"
+    },
+    {
+      "id": 477,
+      "title": "Sayfallah Ltaief",
+      "team": "Tunísia",
+      "code": "TUN 19",
+      "image": "imagens/teams/tunisia-player-35.jpg"
+    },
+    {
+      "id": 478,
+      "title": "Naim Sliti",
+      "team": "Tunísia",
+      "code": "TUN 20",
+      "image": "imagens/teams/tunisia-player-36.jpg"
+    },
+    {
+      "id": 479,
+      "team": "Bélgica",
+      "title": "Bélgica",
+      "code": "BEL 1",
+      "image": "imagens/teams/belgica-flag.svg"
+    },
+    {
+      "id": 480,
+      "title": "Thibaut Courtois",
+      "team": "Bélgica",
+      "code": "BEL 2",
+      "image": "imagens/teams/belgica-player-02.jpg"
+    },
+    {
+      "id": 481,
+      "title": "Arthur Theate",
+      "team": "Bélgica",
+      "code": "BEL 3",
+      "image": "imagens/teams/belgica-player-03.jpg"
+    },
+    {
+      "id": 482,
+      "title": "Timothy Castagne",
+      "team": "Bélgica",
+      "code": "BEL 4",
+      "image": "imagens/teams/belgica-player-04.jpg"
+    },
+    {
+      "id": 483,
+      "title": "Zeno Debast",
+      "team": "Bélgica",
+      "code": "BEL 5",
+      "image": "imagens/teams/belgica-player-05.jpg"
+    },
+    {
+      "id": 484,
+      "title": "Brandon Mechele",
+      "team": "Bélgica",
+      "code": "BEL 6",
+      "image": "imagens/teams/belgica-player-06.jpg"
+    },
+    {
+      "id": 485,
+      "title": "Maxim De Cuyper",
+      "team": "Bélgica",
+      "code": "BEL 7",
+      "image": "imagens/teams/belgica-player-07.jpg"
+    },
+    {
+      "id": 486,
+      "title": "Thomas Meunier",
+      "team": "Bélgica",
+      "code": "BEL 8",
+      "image": "imagens/teams/belgica-player-08.jpg"
+    },
+    {
+      "id": 487,
+      "title": "Youri Tielemans",
+      "team": "Bélgica",
+      "code": "BEL 9",
+      "image": "imagens/teams/belgica-player-09.jpg"
+    },
+    {
+      "id": 488,
+      "title": "Amadou Onana",
+      "team": "Bélgica",
+      "code": "BEL 10",
+      "image": "imagens/teams/belgica-player-10.jpg"
+    },
+    {
+      "id": 489,
+      "title": "Nicolas Raskin",
+      "team": "Bélgica",
+      "code": "BEL 11",
+      "image": "imagens/teams/belgica-player-11.jpg"
+    },
+    {
+      "id": 490,
+      "title": "Alexis Saelemaekers",
+      "team": "Bélgica",
+      "code": "BEL 12",
+      "image": "imagens/teams/belgica-player-12.jpg"
+    },
+    {
+      "id": 491,
+      "team": "Bélgica",
+      "title": "Foto oficial",
+      "code": "BEL 13",
+      "image": "imagens/teams/belgica-photo.jpg"
+    },
+    {
+      "id": 492,
+      "title": "Hans Vanaken",
+      "team": "Bélgica",
+      "code": "BEL 14",
+      "image": "imagens/teams/belgica-player-14.jpg"
+    },
+    {
+      "id": 493,
+      "title": "Kevin De Bruyne",
+      "team": "Bélgica",
+      "code": "BEL 15",
+      "image": "imagens/teams/belgica-player-15.jpg"
+    },
+    {
+      "id": 494,
+      "title": "Jérémy Doku",
+      "team": "Bélgica",
+      "code": "BEL 16",
+      "image": "imagens/teams/belgica-player-16.jpg"
+    },
+    {
+      "id": 495,
+      "title": "Charles De Ketelaere",
+      "team": "Bélgica",
+      "code": "BEL 17",
+      "image": "imagens/teams/belgica-player-17.jpg"
+    },
+    {
+      "id": 496,
+      "title": "Leandro Trossard",
+      "team": "Bélgica",
+      "code": "BEL 18",
+      "image": "imagens/teams/belgica-player-18.jpg"
+    },
+    {
+      "id": 497,
+      "title": "Loïs Openda",
+      "team": "Bélgica",
+      "code": "BEL 19",
+      "image": "imagens/teams/belgica-player-35.jpg"
+    },
+    {
+      "id": 498,
+      "title": "Romelu Lukaku",
+      "team": "Bélgica",
+      "code": "BEL 20",
+      "image": "imagens/teams/belgica-player-36.jpg"
+    },
+    {
+      "id": 499,
+      "team": "Egito",
+      "title": "Egito",
+      "code": "EGY 1",
+      "image": "imagens/teams/egito-flag.svg"
+    },
+    {
+      "id": 500,
+      "title": "Mohamed El Shenawy",
+      "team": "Egito",
+      "code": "EGY 2",
+      "image": "imagens/teams/egito-player-02.jpg"
+    },
+    {
+      "id": 501,
+      "title": "Mohamed Hany",
+      "team": "Egito",
+      "code": "EGY 3",
+      "image": "imagens/teams/egito-player-03.jpg"
+    },
+    {
+      "id": 502,
+      "title": "Mohamed Hamdy",
+      "team": "Egito",
+      "code": "EGY 4",
+      "image": "imagens/teams/egito-player-04.jpg"
+    },
+    {
+      "id": 503,
+      "title": "Yasser Ibrahim",
+      "team": "Egito",
+      "code": "EGY 5",
+      "image": "imagens/teams/egito-player-05.jpg"
+    },
+    {
+      "id": 504,
+      "title": "Khaled Sobhi",
+      "team": "Egito",
+      "code": "EGY 6",
+      "image": "imagens/teams/egito-player-06.jpg"
+    },
+    {
+      "id": 505,
+      "title": "Ramy Rabia",
+      "team": "Egito",
+      "code": "EGY 7",
+      "image": "imagens/teams/egito-player-07.jpg"
+    },
+    {
+      "id": 506,
+      "title": "Hossam Abdelmaguid",
+      "team": "Egito",
+      "code": "EGY 8",
+      "image": "imagens/teams/egito-player-08.jpg"
+    },
+    {
+      "id": 507,
+      "title": "Ahmed Fatouh",
+      "team": "Egito",
+      "code": "EGY 9",
+      "image": "imagens/teams/egito-player-09.jpg"
+    },
+    {
+      "id": 508,
+      "title": "Marwan Attia",
+      "team": "Egito",
+      "code": "EGY 10",
+      "image": "imagens/teams/egito-player-10.jpg"
+    },
+    {
+      "id": 509,
+      "title": "Zizo",
+      "team": "Egito",
+      "code": "EGY 11",
+      "image": "imagens/teams/egito-player-11.jpg"
+    },
+    {
+      "id": 510,
+      "title": "Hamdy Fathy",
+      "team": "Egito",
+      "code": "EGY 12",
+      "image": "imagens/teams/egito-player-12.jpg"
+    },
+    {
+      "id": 511,
+      "team": "Egito",
+      "title": "Foto oficial",
+      "code": "EGY 13",
+      "image": "imagens/teams/egito-photo.jpg"
+    },
+    {
+      "id": 512,
+      "title": "Mohamed Lasheen",
+      "team": "Egito",
+      "code": "EGY 14",
+      "image": "imagens/teams/egito-player-14.jpg"
+    },
+    {
+      "id": 513,
+      "title": "Emam Ashour",
+      "team": "Egito",
+      "code": "EGY 15",
+      "image": "imagens/teams/egito-player-15.jpg"
+    },
+    {
+      "id": 514,
+      "title": "Osama Faisal",
+      "team": "Egito",
+      "code": "EGY 16",
+      "image": "imagens/teams/egito-player-16.jpg"
+    },
+    {
+      "id": 515,
+      "title": "Mohamed Salah",
+      "team": "Egito",
+      "code": "EGY 17",
+      "image": "imagens/teams/egito-player-17.jpg"
+    },
+    {
+      "id": 516,
+      "title": "Mostafa Mohamed",
+      "team": "Egito",
+      "code": "EGY 18",
+      "image": "imagens/teams/egito-player-18.jpg"
+    },
+    {
+      "id": 517,
+      "title": "Trezeguet",
+      "team": "Egito",
+      "code": "EGY 19",
+      "image": "imagens/teams/egito-player-35.jpg"
+    },
+    {
+      "id": 518,
+      "title": "Omar Marmoush",
+      "team": "Egito",
+      "code": "EGY 20",
+      "image": "imagens/teams/egito-player-36.jpg"
+    },
+    {
+      "id": 519,
+      "team": "Irã",
+      "title": "Irã",
+      "code": "IRN 1",
+      "image": "imagens/teams/ira-flag.svg"
+    },
+    {
+      "id": 520,
+      "title": "Alireza Beiranvand",
+      "team": "Irã",
+      "code": "IRN 2",
+      "image": "imagens/teams/ira-player-02.jpg"
+    },
+    {
+      "id": 521,
+      "title": "Morteza Pouraliganji",
+      "team": "Irã",
+      "code": "IRN 3",
+      "image": "imagens/teams/ira-player-03.jpg"
+    },
+    {
+      "id": 522,
+      "title": "Ehsan Hajsafi",
+      "team": "Irã",
+      "code": "IRN 4",
+      "image": "imagens/teams/ira-player-04.jpg"
+    },
+    {
+      "id": 523,
+      "title": "Milad Mohammadi",
+      "team": "Irã",
+      "code": "IRN 5",
+      "image": "imagens/teams/ira-player-05.jpg"
+    },
+    {
+      "id": 524,
+      "title": "Shoja Khalilzadeh",
+      "team": "Irã",
+      "code": "IRN 6",
+      "image": "imagens/teams/ira-player-06.jpg"
+    },
+    {
+      "id": 525,
+      "title": "Ramin Rezaeian",
+      "team": "Irã",
+      "code": "IRN 7",
+      "image": "imagens/teams/ira-player-07.jpg"
+    },
+    {
+      "id": 526,
+      "title": "Hossein Kanaani",
+      "team": "Irã",
+      "code": "IRN 8",
+      "image": "imagens/teams/ira-player-08.jpg"
+    },
+    {
+      "id": 527,
+      "title": "Sadegh Moharrami",
+      "team": "Irã",
+      "code": "IRN 9",
+      "image": "imagens/teams/ira-player-09.jpg"
+    },
+    {
+      "id": 528,
+      "title": "Saleh Hardani",
+      "team": "Irã",
+      "code": "IRN 10",
+      "image": "imagens/teams/ira-player-10.jpg"
+    },
+    {
+      "id": 529,
+      "title": "Saeed Ezatolahi",
+      "team": "Irã",
+      "code": "IRN 11",
+      "image": "imagens/teams/ira-player-11.jpg"
+    },
+    {
+      "id": 530,
+      "title": "Saman Ghoddos",
+      "team": "Irã",
+      "code": "IRN 12",
+      "image": "imagens/teams/ira-player-12.jpg"
+    },
+    {
+      "id": 531,
+      "team": "Irã",
+      "title": "Foto oficial",
+      "code": "IRN 13",
+      "image": "imagens/teams/ira-photo.jpg"
+    },
+    {
+      "id": 532,
+      "title": "Omid Noorafkan",
+      "team": "Irã",
+      "code": "IRN 14",
+      "image": "imagens/teams/ira-player-14.jpg"
+    },
+    {
+      "id": 533,
+      "title": "Roozbeh Cheshmi",
+      "team": "Irã",
+      "code": "IRN 15",
+      "image": "imagens/teams/ira-player-15.jpg"
+    },
+    {
+      "id": 534,
+      "title": "Mohammad Mohebi",
+      "team": "Irã",
+      "code": "IRN 16",
+      "image": "imagens/teams/ira-player-16.jpg"
+    },
+    {
+      "id": 535,
+      "title": "Sardar Azmoun",
+      "team": "Irã",
+      "code": "IRN 17",
+      "image": "imagens/teams/ira-player-17.jpg"
+    },
+    {
+      "id": 536,
+      "title": "Mehdi Taremi",
+      "team": "Irã",
+      "code": "IRN 18",
+      "image": "imagens/teams/ira-player-18.jpg"
+    },
+    {
+      "id": 537,
+      "title": "Alireza Jahanbakhsh",
+      "team": "Irã",
+      "code": "IRN 19",
+      "image": "imagens/teams/ira-player-35.jpg"
+    },
+    {
+      "id": 538,
+      "title": "Ali Gholizadeh",
+      "team": "Irã",
+      "code": "IRN 20",
+      "image": "imagens/teams/ira-player-36.jpg"
+    },
+    {
+      "id": 539,
+      "team": "Nova Zelândia",
+      "title": "Nova Zelândia",
+      "code": "NZL 1",
+      "image": "imagens/teams/nova-zelandia-flag.svg"
+    },
+    {
+      "id": 540,
+      "title": "Max Crocombe-Payne",
+      "team": "Nova Zelândia",
+      "code": "NZL 2",
+      "image": "imagens/teams/nova-zelandia-player-02.jpg"
+    },
+    {
+      "id": 541,
+      "title": "Alex Paulsen",
+      "team": "Nova Zelândia",
+      "code": "NZL 3",
+      "image": "imagens/teams/nova-zelandia-player-03.jpg"
+    },
+    {
+      "id": 542,
+      "title": "Michael Boxall",
+      "team": "Nova Zelândia",
+      "code": "NZL 4",
+      "image": "imagens/teams/nova-zelandia-player-04.jpg"
+    },
+    {
+      "id": 543,
+      "title": "Liberato Cacace",
+      "team": "Nova Zelândia",
+      "code": "NZL 5",
+      "image": "imagens/teams/nova-zelandia-player-05.jpg"
+    },
+    {
+      "id": 544,
+      "title": "Tim Payne",
+      "team": "Nova Zelândia",
+      "code": "NZL 6",
+      "image": "imagens/teams/nova-zelandia-player-06.jpg"
+    },
+    {
+      "id": 545,
+      "title": "Tyler Bindon",
+      "team": "Nova Zelândia",
+      "code": "NZL 7",
+      "image": "imagens/teams/nova-zelandia-player-07.jpg"
+    },
+    {
+      "id": 546,
+      "title": "Francis de Vries",
+      "team": "Nova Zelândia",
+      "code": "NZL 8",
+      "image": "imagens/teams/nova-zelandia-player-08.jpg"
+    },
+    {
+      "id": 547,
+      "title": "Finn Surman",
+      "team": "Nova Zelândia",
+      "code": "NZL 9",
+      "image": "imagens/teams/nova-zelandia-player-09.jpg"
+    },
+    {
+      "id": 548,
+      "title": "Joe Bell",
+      "team": "Nova Zelândia",
+      "code": "NZL 10",
+      "image": "imagens/teams/nova-zelandia-player-10.jpg"
+    },
+    {
+      "id": 549,
+      "title": "Sarpreet Singh",
+      "team": "Nova Zelândia",
+      "code": "NZL 11",
+      "image": "imagens/teams/nova-zelandia-player-11.jpg"
+    },
+    {
+      "id": 550,
+      "title": "Ryan Thomas",
+      "team": "Nova Zelândia",
+      "code": "NZL 12",
+      "image": "imagens/teams/nova-zelandia-player-12.jpg"
+    },
+    {
+      "id": 551,
+      "team": "Nova Zelândia",
+      "title": "Foto oficial",
+      "code": "NZL 13",
+      "image": "imagens/teams/nova-zelandia-photo.jpg"
+    },
+    {
+      "id": 552,
+      "title": "Matthew Garbett",
+      "team": "Nova Zelândia",
+      "code": "NZL 14",
+      "image": "imagens/teams/nova-zelandia-player-14.jpg"
+    },
+    {
+      "id": 553,
+      "title": "Marko Stamenić",
+      "team": "Nova Zelândia",
+      "code": "NZL 15",
+      "image": "imagens/teams/nova-zelandia-player-15.jpg"
+    },
+    {
+      "id": 554,
+      "title": "Ben Old",
+      "team": "Nova Zelândia",
+      "code": "NZL 16",
+      "image": "imagens/teams/nova-zelandia-player-16.jpg"
+    },
+    {
+      "id": 555,
+      "title": "Chris Wood",
+      "team": "Nova Zelândia",
+      "code": "NZL 17",
+      "image": "imagens/teams/nova-zelandia-player-17.jpg"
+    },
+    {
+      "id": 556,
+      "title": "Elijah Just",
+      "team": "Nova Zelândia",
+      "code": "NZL 18",
+      "image": "imagens/teams/nova-zelandia-player-18.jpg"
+    },
+    {
+      "id": 557,
+      "title": "Callum McCowatt",
+      "team": "Nova Zelândia",
+      "code": "NZL 19",
+      "image": "imagens/teams/nova-zelandia-player-35.jpg"
+    },
+    {
+      "id": 558,
+      "title": "Kosta Barbarouses",
+      "team": "Nova Zelândia",
+      "code": "NZL 20",
+      "image": "imagens/teams/nova-zelandia-player-36.jpg"
+    },
+    {
+      "id": 559,
+      "team": "Espanha",
+      "title": "Espanha",
+      "code": "ESP 1",
+      "image": "imagens/teams/espanha-flag.svg"
+    },
+    {
+      "id": 560,
+      "title": "Unai Simón",
+      "team": "Espanha",
+      "code": "ESP 2",
+      "image": "imagens/teams/espanha-player-02.jpg"
+    },
+    {
+      "id": 561,
+      "title": "Robin Le Normand",
+      "team": "Espanha",
+      "code": "ESP 3",
+      "image": "imagens/teams/espanha-player-03.jpg"
+    },
+    {
+      "id": 562,
+      "title": "Aymeric Laporte",
+      "team": "Espanha",
+      "code": "ESP 4",
+      "image": "imagens/teams/espanha-player-04.jpg"
+    },
+    {
+      "id": 563,
+      "title": "Dean Huijsen",
+      "team": "Espanha",
+      "code": "ESP 5",
+      "image": "imagens/teams/espanha-player-05.jpg"
+    },
+    {
+      "id": 564,
+      "title": "Pedro Porro",
+      "team": "Espanha",
+      "code": "ESP 6",
+      "image": "imagens/teams/espanha-player-06.jpg"
+    },
+    {
+      "id": 565,
+      "title": "Dani Carvajal",
+      "team": "Espanha",
+      "code": "ESP 7",
+      "image": "imagens/teams/espanha-player-07.jpg"
+    },
+    {
+      "id": 566,
+      "title": "Marc Cucurella",
+      "team": "Espanha",
+      "code": "ESP 8",
+      "image": "imagens/teams/espanha-player-08.jpg"
+    },
+    {
+      "id": 567,
+      "title": "Martín Zubimendi",
+      "team": "Espanha",
+      "code": "ESP 9",
+      "image": "imagens/teams/espanha-player-09.jpg"
+    },
+    {
+      "id": 568,
+      "title": "Rodri",
+      "team": "Espanha",
+      "code": "ESP 10",
+      "image": "imagens/teams/espanha-player-10.jpg"
+    },
+    {
+      "id": 569,
+      "title": "Pedri",
+      "team": "Espanha",
+      "code": "ESP 11",
+      "image": "imagens/teams/espanha-player-11.jpg"
+    },
+    {
+      "id": 570,
+      "title": "Fabián Ruiz",
+      "team": "Espanha",
+      "code": "ESP 12",
+      "image": "imagens/teams/espanha-player-12.jpg"
+    },
+    {
+      "id": 571,
+      "team": "Espanha",
+      "title": "Foto oficial",
+      "code": "ESP 13",
+      "image": "imagens/teams/espanha-photo.jpg"
+    },
+    {
+      "id": 572,
+      "title": "Mikel Merino",
+      "team": "Espanha",
+      "code": "ESP 14",
+      "image": "imagens/teams/espanha-player-14.jpg"
+    },
+    {
+      "id": 573,
+      "title": "Lamine Yamal",
+      "team": "Espanha",
+      "code": "ESP 15",
+      "image": "imagens/teams/espanha-player-15.jpg"
+    },
+    {
+      "id": 574,
+      "title": "Dani Olmo",
+      "team": "Espanha",
+      "code": "ESP 16",
+      "image": "imagens/teams/espanha-player-16.jpg"
+    },
+    {
+      "id": 575,
+      "title": "Nico Williams",
+      "team": "Espanha",
+      "code": "ESP 17",
+      "image": "imagens/teams/espanha-player-17.jpg"
+    },
+    {
+      "id": 576,
+      "title": "Ferran Torres",
+      "team": "Espanha",
+      "code": "ESP 18",
+      "image": "imagens/teams/espanha-player-18.jpg"
+    },
+    {
+      "id": 577,
+      "title": "Álvaro Morata",
+      "team": "Espanha",
+      "code": "ESP 19",
+      "image": "imagens/teams/espanha-player-35.jpg"
+    },
+    {
+      "id": 578,
+      "title": "Mikel Oyarzabal",
+      "team": "Espanha",
+      "code": "ESP 20",
+      "image": "imagens/teams/espanha-player-36.jpg"
+    },
+    {
+      "id": 579,
+      "team": "Cabo Verde",
+      "title": "Cabo Verde",
+      "code": "CPV 1",
+      "image": "imagens/teams/cabo-verde-flag.svg"
+    },
+    {
+      "id": 580,
+      "title": "Vozinha",
+      "team": "Cabo Verde",
+      "code": "CPV 2",
+      "image": "imagens/teams/cabo-verde-player-02.jpg"
+    },
+    {
+      "id": 581,
+      "title": "Logan Costa",
+      "team": "Cabo Verde",
+      "code": "CPV 3",
+      "image": "imagens/teams/cabo-verde-player-03.jpg"
+    },
+    {
+      "id": 582,
+      "title": "Pico",
+      "team": "Cabo Verde",
+      "code": "CPV 4",
+      "image": "imagens/teams/cabo-verde-player-04.jpg"
+    },
+    {
+      "id": 583,
+      "title": "Diney",
+      "team": "Cabo Verde",
+      "code": "CPV 5",
+      "image": "imagens/teams/cabo-verde-player-05.jpg"
+    },
+    {
+      "id": 584,
+      "title": "Steven Moreira",
+      "team": "Cabo Verde",
+      "code": "CPV 6",
+      "image": "imagens/teams/cabo-verde-player-06.jpg"
+    },
+    {
+      "id": 585,
+      "title": "Wagner Pina",
+      "team": "Cabo Verde",
+      "code": "CPV 7",
+      "image": "imagens/teams/cabo-verde-player-07.jpg"
+    },
+    {
+      "id": 586,
+      "title": "João Paulo",
+      "team": "Cabo Verde",
+      "code": "CPV 8",
+      "image": "imagens/teams/cabo-verde-player-08.jpg"
+    },
+    {
+      "id": 587,
+      "title": "Yannick Semedo",
+      "team": "Cabo Verde",
+      "code": "CPV 9",
+      "image": "imagens/teams/cabo-verde-player-09.jpg"
+    },
+    {
+      "id": 588,
+      "title": "Kevin Pina",
+      "team": "Cabo Verde",
+      "code": "CPV 10",
+      "image": "imagens/teams/cabo-verde-player-10.jpg"
+    },
+    {
+      "id": 589,
+      "title": "Patrick Andrade",
+      "team": "Cabo Verde",
+      "code": "CPV 11",
+      "image": "imagens/teams/cabo-verde-player-11.jpg"
+    },
+    {
+      "id": 590,
+      "title": "Jamiro Monteiro",
+      "team": "Cabo Verde",
+      "code": "CPV 12",
+      "image": "imagens/teams/cabo-verde-player-12.jpg"
+    },
+    {
+      "id": 591,
+      "team": "Cabo Verde",
+      "title": "Foto oficial",
+      "code": "CPV 13",
+      "image": "imagens/teams/cabo-verde-photo.jpg"
+    },
+    {
+      "id": 592,
+      "title": "Deroy Duarte",
+      "team": "Cabo Verde",
+      "code": "CPV 14",
+      "image": "imagens/teams/cabo-verde-player-14.jpg"
+    },
+    {
+      "id": 593,
+      "title": "Garry Rodrigues",
+      "team": "Cabo Verde",
+      "code": "CPV 15",
+      "image": "imagens/teams/cabo-verde-player-15.jpg"
+    },
+    {
+      "id": 594,
+      "title": "Jovane Cabral",
+      "team": "Cabo Verde",
+      "code": "CPV 16",
+      "image": "imagens/teams/cabo-verde-player-16.jpg"
+    },
+    {
+      "id": 595,
+      "title": "Ryan Mendes",
+      "team": "Cabo Verde",
+      "code": "CPV 17",
+      "image": "imagens/teams/cabo-verde-player-17.jpg"
+    },
+    {
+      "id": 596,
+      "title": "Dailon Livramento",
+      "team": "Cabo Verde",
+      "code": "CPV 18",
+      "image": "imagens/teams/cabo-verde-player-18.jpg"
+    },
+    {
+      "id": 597,
+      "title": "Willy Semedo",
+      "team": "Cabo Verde",
+      "code": "CPV 19",
+      "image": "imagens/teams/cabo-verde-player-35.jpg"
+    },
+    {
+      "id": 598,
+      "title": "Bebé",
+      "team": "Cabo Verde",
+      "code": "CPV 20",
+      "image": "imagens/teams/cabo-verde-player-36.jpg"
+    },
+    {
+      "id": 599,
+      "team": "Arábia Saudita",
+      "title": "Arábia Saudita",
+      "code": "KSA 1",
+      "image": "imagens/teams/arabia-saudita-flag.svg"
+    },
+    {
+      "id": 600,
+      "title": "Nawaf Alaqidi",
+      "team": "Arábia Saudita",
+      "code": "KSA 2",
+      "image": "imagens/teams/arabia-saudita-player-02.jpg"
+    },
+    {
+      "id": 601,
+      "title": "Abdulrahman Al-Sanbi",
+      "team": "Arábia Saudita",
+      "code": "KSA 3",
+      "image": "imagens/teams/arabia-saudita-player-03.jpg"
+    },
+    {
+      "id": 602,
+      "title": "Saud Abdulhamid",
+      "team": "Arábia Saudita",
+      "code": "KSA 4",
+      "image": "imagens/teams/arabia-saudita-player-04.jpg"
+    },
+    {
+      "id": 603,
+      "title": "Nawaf Boushal",
+      "team": "Arábia Saudita",
+      "code": "KSA 5",
+      "image": "imagens/teams/arabia-saudita-player-05.jpg"
+    },
+    {
+      "id": 604,
+      "title": "Jihad Thakri",
+      "team": "Arábia Saudita",
+      "code": "KSA 6",
+      "image": "imagens/teams/arabia-saudita-player-06.jpg"
+    },
+    {
+      "id": 605,
+      "title": "Moteb Al-Harbi",
+      "team": "Arábia Saudita",
+      "code": "KSA 7",
+      "image": "imagens/teams/arabia-saudita-player-07.jpg"
+    },
+    {
+      "id": 606,
+      "title": "Hassan Altambakti",
+      "team": "Arábia Saudita",
+      "code": "KSA 8",
+      "image": "imagens/teams/arabia-saudita-player-08.jpg"
+    },
+    {
+      "id": 607,
+      "title": "Musab Aljuwayr",
+      "team": "Arábia Saudita",
+      "code": "KSA 9",
+      "image": "imagens/teams/arabia-saudita-player-09.jpg"
+    },
+    {
+      "id": 608,
+      "title": "Ziyad Aljohani",
+      "team": "Arábia Saudita",
+      "code": "KSA 10",
+      "image": "imagens/teams/arabia-saudita-player-10.jpg"
+    },
+    {
+      "id": 609,
+      "title": "Abdullah Alkhaibari",
+      "team": "Arábia Saudita",
+      "code": "KSA 11",
+      "image": "imagens/teams/arabia-saudita-player-11.jpg"
+    },
+    {
+      "id": 610,
+      "title": "Nasser Aldawsari",
+      "team": "Arábia Saudita",
+      "code": "KSA 12",
+      "image": "imagens/teams/arabia-saudita-player-12.jpg"
+    },
+    {
+      "id": 611,
+      "team": "Arábia Saudita",
+      "title": "Foto oficial",
+      "code": "KSA 13",
+      "image": "imagens/teams/arabia-saudita-photo.jpg"
+    },
+    {
+      "id": 612,
+      "title": "Saleh Abu Alshamat",
+      "team": "Arábia Saudita",
+      "code": "KSA 14",
+      "image": "imagens/teams/arabia-saudita-player-14.jpg"
+    },
+    {
+      "id": 613,
+      "title": "Marwan Alsahafi",
+      "team": "Arábia Saudita",
+      "code": "KSA 15",
+      "image": "imagens/teams/arabia-saudita-player-15.jpg"
+    },
+    {
+      "id": 614,
+      "title": "Salem Aldawsari",
+      "team": "Arábia Saudita",
+      "code": "KSA 16",
+      "image": "imagens/teams/arabia-saudita-player-16.jpg"
+    },
+    {
+      "id": 615,
+      "title": "Abdulrahman Al-Aboud",
+      "team": "Arábia Saudita",
+      "code": "KSA 17",
+      "image": "imagens/teams/arabia-saudita-player-17.jpg"
+    },
+    {
+      "id": 616,
+      "title": "Feras Albrikan",
+      "team": "Arábia Saudita",
+      "code": "KSA 18",
+      "image": "imagens/teams/arabia-saudita-player-18.jpg"
+    },
+    {
+      "id": 617,
+      "title": "Saleh Alshehri",
+      "team": "Arábia Saudita",
+      "code": "KSA 19",
+      "image": "imagens/teams/arabia-saudita-player-35.jpg"
+    },
+    {
+      "id": 618,
+      "title": "Abdullah Al-Hamdan",
+      "team": "Arábia Saudita",
+      "code": "KSA 20",
+      "image": "imagens/teams/arabia-saudita-player-36.jpg"
+    },
+    {
+      "id": 619,
+      "team": "Uruguai",
+      "title": "Uruguai",
+      "code": "URU 1",
+      "image": "imagens/teams/uruguai-flag.svg"
+    },
+    {
+      "id": 620,
+      "title": "Sergio Rochet",
+      "team": "Uruguai",
+      "code": "URU 2",
+      "image": "imagens/teams/uruguai-player-02.jpg"
+    },
+    {
+      "id": 621,
+      "title": "Santiago Mele",
+      "team": "Uruguai",
+      "code": "URU 3",
+      "image": "imagens/teams/uruguai-player-03.jpg"
+    },
+    {
+      "id": 622,
+      "title": "Ronald Araujo",
+      "team": "Uruguai",
+      "code": "URU 4",
+      "image": "imagens/teams/uruguai-player-04.jpg"
+    },
+    {
+      "id": 623,
+      "title": "José María Giménez",
+      "team": "Uruguai",
+      "code": "URU 5",
+      "image": "imagens/teams/uruguai-player-05.jpg"
+    },
+    {
+      "id": 624,
+      "title": "Sebastian Caceres",
+      "team": "Uruguai",
+      "code": "URU 6",
+      "image": "imagens/teams/uruguai-player-06.jpg"
+    },
+    {
+      "id": 625,
+      "title": "Mathias Olivera",
+      "team": "Uruguai",
+      "code": "URU 7",
+      "image": "imagens/teams/uruguai-player-07.jpg"
+    },
+    {
+      "id": 626,
+      "title": "Guillermo Varela",
+      "team": "Uruguai",
+      "code": "URU 8",
+      "image": "imagens/teams/uruguai-player-08.jpg"
+    },
+    {
+      "id": 627,
+      "title": "Nahitan Nandez",
+      "team": "Uruguai",
+      "code": "URU 9",
+      "image": "imagens/teams/uruguai-player-09.jpg"
+    },
+    {
+      "id": 628,
+      "title": "Federico Valverde",
+      "team": "Uruguai",
+      "code": "URU 10",
+      "image": "imagens/teams/uruguai-player-10.jpg"
+    },
+    {
+      "id": 629,
+      "title": "Giorgian De Arrascaeta",
+      "team": "Uruguai",
+      "code": "URU 11",
+      "image": "imagens/teams/uruguai-player-11.jpg"
+    },
+    {
+      "id": 630,
+      "title": "Rodrigo Bentancur",
+      "team": "Uruguai",
+      "code": "URU 12",
+      "image": "imagens/teams/uruguai-player-12.jpg"
+    },
+    {
+      "id": 631,
+      "team": "Uruguai",
+      "title": "Foto oficial",
+      "code": "URU 13",
+      "image": "imagens/teams/uruguai-photo.jpg"
+    },
+    {
+      "id": 632,
+      "title": "Manuel Ugarte",
+      "team": "Uruguai",
+      "code": "URU 14",
+      "image": "imagens/teams/uruguai-player-14.jpg"
+    },
+    {
+      "id": 633,
+      "title": "Nicolás de la Cruz",
+      "team": "Uruguai",
+      "code": "URU 15",
+      "image": "imagens/teams/uruguai-player-15.jpg"
+    },
+    {
+      "id": 634,
+      "title": "Max Araujo",
+      "team": "Uruguai",
+      "code": "URU 16",
+      "image": "imagens/teams/uruguai-player-16.jpg"
+    },
+    {
+      "id": 635,
+      "title": "Darwin Núñez",
+      "team": "Uruguai",
+      "code": "URU 17",
+      "image": "imagens/teams/uruguai-player-17.jpg"
+    },
+    {
+      "id": 636,
+      "title": "Federico Viñas",
+      "team": "Uruguai",
+      "code": "URU 18",
+      "image": "imagens/teams/uruguai-player-18.jpg"
+    },
+    {
+      "id": 637,
+      "title": "Rodrigo Aguirre",
+      "team": "Uruguai",
+      "code": "URU 19",
+      "image": "imagens/teams/uruguai-player-35.jpg"
+    },
+    {
+      "id": 638,
+      "title": "Facundo Pellistri",
+      "team": "Uruguai",
+      "code": "URU 20",
+      "image": "imagens/teams/uruguai-player-36.jpg"
+    },
+    {
+      "id": 639,
+      "team": "França",
+      "title": "França",
+      "code": "FRA 1",
+      "image": "imagens/teams/franca-flag.svg"
+    },
+    {
+      "id": 640,
+      "title": "Mike Maignan",
+      "team": "França",
+      "code": "FRA 2",
+      "image": "imagens/teams/franca-player-02.jpg"
+    },
+    {
+      "id": 641,
+      "title": "Theo Hernández",
+      "team": "França",
+      "code": "FRA 3",
+      "image": "imagens/teams/franca-player-03.jpg"
+    },
+    {
+      "id": 642,
+      "title": "William Saliba",
+      "team": "França",
+      "code": "FRA 4",
+      "image": "imagens/teams/franca-player-04.jpg"
+    },
+    {
+      "id": 643,
+      "title": "Jules Koundé",
+      "team": "França",
+      "code": "FRA 5",
+      "image": "imagens/teams/franca-player-05.jpg"
+    },
+    {
+      "id": 644,
+      "title": "Ibrahima Konaté",
+      "team": "França",
+      "code": "FRA 6",
+      "image": "imagens/teams/franca-player-06.jpg"
+    },
+    {
+      "id": 645,
+      "title": "Dayot Upamecano",
+      "team": "França",
+      "code": "FRA 7",
+      "image": "imagens/teams/franca-player-07.jpg"
+    },
+    {
+      "id": 646,
+      "title": "Lucas Digne",
+      "team": "França",
+      "code": "FRA 8",
+      "image": "imagens/teams/franca-player-08.jpg"
+    },
+    {
+      "id": 647,
+      "title": "Aurélien Tchouaméni",
+      "team": "França",
+      "code": "FRA 9",
+      "image": "imagens/teams/franca-player-09.jpg"
+    },
+    {
+      "id": 648,
+      "title": "Eduardo Camavinga",
+      "team": "França",
+      "code": "FRA 10",
+      "image": "imagens/teams/franca-player-10.jpg"
+    },
+    {
+      "id": 649,
+      "title": "Manu Koné",
+      "team": "França",
+      "code": "FRA 11",
+      "image": "imagens/teams/franca-player-11.jpg"
+    },
+    {
+      "id": 650,
+      "title": "Adrien Rabiot",
+      "team": "França",
+      "code": "FRA 12",
+      "image": "imagens/teams/franca-player-12.jpg"
+    },
+    {
+      "id": 651,
+      "team": "França",
+      "title": "Foto oficial",
+      "code": "FRA 13",
+      "image": "imagens/teams/franca-photo.jpg"
+    },
+    {
+      "id": 652,
+      "title": "Michael Olise",
+      "team": "França",
+      "code": "FRA 14",
+      "image": "imagens/teams/franca-player-14.jpg"
+    },
+    {
+      "id": 653,
+      "title": "Ousmane Dembélé",
+      "team": "França",
+      "code": "FRA 15",
+      "image": "imagens/teams/franca-player-15.jpg"
+    },
+    {
+      "id": 654,
+      "title": "Bradley Barcola",
+      "team": "França",
+      "code": "FRA 16",
+      "image": "imagens/teams/franca-player-16.jpg"
+    },
+    {
+      "id": 655,
+      "title": "Désiré Doué",
+      "team": "França",
+      "code": "FRA 17",
+      "image": "imagens/teams/franca-player-17.jpg"
+    },
+    {
+      "id": 656,
+      "title": "Kingsley Coman",
+      "team": "França",
+      "code": "FRA 18",
+      "image": "imagens/teams/franca-player-18.jpg"
+    },
+    {
+      "id": 657,
+      "title": "Hugo Ekitike",
+      "team": "França",
+      "code": "FRA 19",
+      "image": "imagens/teams/franca-player-35.jpg"
+    },
+    {
+      "id": 658,
+      "title": "Kylian Mbappé",
+      "team": "França",
+      "code": "FRA 20",
+      "image": "imagens/teams/franca-player-36.jpg"
+    },
+    {
+      "id": 659,
+      "team": "Senegal",
+      "title": "Senegal",
+      "code": "SEN 1",
+      "image": "imagens/teams/senegal-flag.svg"
+    },
+    {
+      "id": 660,
+      "title": "Eduardo Mendy",
+      "team": "Senegal",
+      "code": "SEN 2",
+      "image": "imagens/teams/senegal-player-02.jpg"
+    },
+    {
+      "id": 661,
+      "title": "Yehvann Diouf",
+      "team": "Senegal",
+      "code": "SEN 3",
+      "image": "imagens/teams/senegal-player-03.jpg"
+    },
+    {
+      "id": 662,
+      "title": "Moussa Niakhaté",
+      "team": "Senegal",
+      "code": "SEN 4",
+      "image": "imagens/teams/senegal-player-04.jpg"
+    },
+    {
+      "id": 663,
+      "title": "Abdoulaye Seck",
+      "team": "Senegal",
+      "code": "SEN 5",
+      "image": "imagens/teams/senegal-player-05.jpg"
+    },
+    {
+      "id": 664,
+      "title": "Ismail Jakobs",
+      "team": "Senegal",
+      "code": "SEN 6",
+      "image": "imagens/teams/senegal-player-06.jpg"
+    },
+    {
+      "id": 665,
+      "title": "El Hadji Malick Diouf",
+      "team": "Senegal",
+      "code": "SEN 7",
+      "image": "imagens/teams/senegal-player-07.jpg"
+    },
+    {
+      "id": 666,
+      "title": "Kalidou Koulibaly",
+      "team": "Senegal",
+      "code": "SEN 8",
+      "image": "imagens/teams/senegal-player-08.jpg"
+    },
+    {
+      "id": 667,
+      "title": "Idrissa Gana Gueye",
+      "team": "Senegal",
+      "code": "SEN 9",
+      "image": "imagens/teams/senegal-player-09.jpg"
+    },
+    {
+      "id": 668,
+      "title": "Pape Matar Sarr",
+      "team": "Senegal",
+      "code": "SEN 10",
+      "image": "imagens/teams/senegal-player-10.jpg"
+    },
+    {
+      "id": 669,
+      "title": "Pape Gueye",
+      "team": "Senegal",
+      "code": "SEN 11",
+      "image": "imagens/teams/senegal-player-11.jpg"
+    },
+    {
+      "id": 670,
+      "title": "Habib Diarra",
+      "team": "Senegal",
+      "code": "SEN 12",
+      "image": "imagens/teams/senegal-player-12.jpg"
+    },
+    {
+      "id": 671,
+      "team": "Senegal",
+      "title": "Foto oficial",
+      "code": "SEN 13",
+      "image": "imagens/teams/senegal-photo.jpg"
+    },
+    {
+      "id": 672,
+      "title": "Lamine Camara",
+      "team": "Senegal",
+      "code": "SEN 14",
+      "image": "imagens/teams/senegal-player-14.jpg"
+    },
+    {
+      "id": 673,
+      "title": "Sadio Mane",
+      "team": "Senegal",
+      "code": "SEN 15",
+      "image": "imagens/teams/senegal-player-15.jpg"
+    },
+    {
+      "id": 674,
+      "title": "Ismaïla Sarr",
+      "team": "Senegal",
+      "code": "SEN 16",
+      "image": "imagens/teams/senegal-player-16.jpg"
+    },
+    {
+      "id": 675,
+      "title": "Boulaye Dia",
+      "team": "Senegal",
+      "code": "SEN 17",
+      "image": "imagens/teams/senegal-player-17.jpg"
+    },
+    {
+      "id": 676,
+      "title": "Iliman Ndiaye",
+      "team": "Senegal",
+      "code": "SEN 18",
+      "image": "imagens/teams/senegal-player-18.jpg"
+    },
+    {
+      "id": 677,
+      "title": "Nicolas Jackson",
+      "team": "Senegal",
+      "code": "SEN 19",
+      "image": "imagens/teams/senegal-player-35.jpg"
+    },
+    {
+      "id": 678,
+      "title": "Krepin Diatta",
+      "team": "Senegal",
+      "code": "SEN 20",
+      "image": "imagens/teams/senegal-player-36.jpg"
+    },
+    {
+      "id": 679,
+      "team": "Iraque",
+      "title": "Iraque",
+      "code": "IRQ 1",
+      "image": "imagens/teams/iraque-flag.svg"
+    },
+    {
+      "id": 680,
+      "title": "Jalal Hassan",
+      "team": "Iraque",
+      "code": "IRQ 2",
+      "image": "imagens/teams/iraque-player-02.jpg"
+    },
+    {
+      "id": 681,
+      "title": "Rebin Sulaka",
+      "team": "Iraque",
+      "code": "IRQ 3",
+      "image": "imagens/teams/iraque-player-03.jpg"
+    },
+    {
+      "id": 682,
+      "title": "Hussein Ali",
+      "team": "Iraque",
+      "code": "IRQ 4",
+      "image": "imagens/teams/iraque-player-04.jpg"
+    },
+    {
+      "id": 683,
+      "title": "Akam Hashem",
+      "team": "Iraque",
+      "code": "IRQ 5",
+      "image": "imagens/teams/iraque-player-05.jpg"
+    },
+    {
+      "id": 684,
+      "title": "Merchas Doski",
+      "team": "Iraque",
+      "code": "IRQ 6",
+      "image": "imagens/teams/iraque-player-06.jpg"
+    },
+    {
+      "id": 685,
+      "title": "Zaid Tahseen",
+      "team": "Iraque",
+      "code": "IRQ 7",
+      "image": "imagens/teams/iraque-player-07.jpg"
+    },
+    {
+      "id": 686,
+      "title": "Manaf Younis",
+      "team": "Iraque",
+      "code": "IRQ 8",
+      "image": "imagens/teams/iraque-player-08.jpg"
+    },
+    {
+      "id": 687,
+      "title": "Zidane Iqbal",
+      "team": "Iraque",
+      "code": "IRQ 9",
+      "image": "imagens/teams/iraque-player-09.jpg"
+    },
+    {
+      "id": 688,
+      "title": "Amir Al-Ammari",
+      "team": "Iraque",
+      "code": "IRQ 10",
+      "image": "imagens/teams/iraque-player-10.jpg"
+    },
+    {
+      "id": 689,
+      "title": "Ibrahim Bayesh",
+      "team": "Iraque",
+      "code": "IRQ 11",
+      "image": "imagens/teams/iraque-player-11.jpg"
+    },
+    {
+      "id": 690,
+      "title": "Ali Jasim",
+      "team": "Iraque",
+      "code": "IRQ 12",
+      "image": "imagens/teams/iraque-player-12.jpg"
+    },
+    {
+      "id": 691,
+      "team": "Iraque",
+      "title": "Foto oficial",
+      "code": "IRQ 13",
+      "image": "imagens/teams/iraque-photo.jpg"
+    },
+    {
+      "id": 692,
+      "title": "Youssef Amyn",
+      "team": "Iraque",
+      "code": "IRQ 14",
+      "image": "imagens/teams/iraque-player-14.jpg"
+    },
+    {
+      "id": 693,
+      "title": "Aimar Sher",
+      "team": "Iraque",
+      "code": "IRQ 15",
+      "image": "imagens/teams/iraque-player-15.jpg"
+    },
+    {
+      "id": 694,
+      "title": "Marko Farji",
+      "team": "Iraque",
+      "code": "IRQ 16",
+      "image": "imagens/teams/iraque-player-16.jpg"
+    },
+    {
+      "id": 695,
+      "title": "Osama Rashid",
+      "team": "Iraque",
+      "code": "IRQ 17",
+      "image": "imagens/teams/iraque-player-17.jpg"
+    },
+    {
+      "id": 696,
+      "title": "Ali Al-Hamadi",
+      "team": "Iraque",
+      "code": "IRQ 18",
+      "image": "imagens/teams/iraque-player-18.jpg"
+    },
+    {
+      "id": 697,
+      "title": "Aymen Hussein",
+      "team": "Iraque",
+      "code": "IRQ 19",
+      "image": "imagens/teams/iraque-player-35.jpg"
+    },
+    {
+      "id": 698,
+      "title": "Mohanad Ali",
+      "team": "Iraque",
+      "code": "IRQ 20",
+      "image": "imagens/teams/iraque-player-36.jpg"
+    },
+    {
+      "id": 699,
+      "team": "Noruega",
+      "title": "Noruega",
+      "code": "NOR 1",
+      "image": "imagens/teams/noruega-flag.svg"
+    },
+    {
+      "id": 700,
+      "title": "Ørjan Nyland",
+      "team": "Noruega",
+      "code": "NOR 2",
+      "image": "imagens/teams/noruega-player-02.jpg"
+    },
+    {
+      "id": 701,
+      "title": "Julian Ryerson",
+      "team": "Noruega",
+      "code": "NOR 3",
+      "image": "imagens/teams/noruega-player-03.jpg"
+    },
+    {
+      "id": 702,
+      "title": "Leo Østigård",
+      "team": "Noruega",
+      "code": "NOR 4",
+      "image": "imagens/teams/noruega-player-04.jpg"
+    },
+    {
+      "id": 703,
+      "title": "Kristoffer Ajer",
+      "team": "Noruega",
+      "code": "NOR 5",
+      "image": "imagens/teams/noruega-player-05.jpg"
+    },
+    {
+      "id": 704,
+      "title": "Marcus Holmgren Pedersen",
+      "team": "Noruega",
+      "code": "NOR 6",
+      "image": "imagens/teams/noruega-player-06.jpg"
+    },
+    {
+      "id": 705,
+      "title": "David Møller Wolfe",
+      "team": "Noruega",
+      "code": "NOR 7",
+      "image": "imagens/teams/noruega-player-07.jpg"
+    },
+    {
+      "id": 706,
+      "title": "Torbjørn Heggem",
+      "team": "Noruega",
+      "code": "NOR 8",
+      "image": "imagens/teams/noruega-player-08.jpg"
+    },
+    {
+      "id": 707,
+      "title": "Morten Thorsby",
+      "team": "Noruega",
+      "code": "NOR 9",
+      "image": "imagens/teams/noruega-player-09.jpg"
+    },
+    {
+      "id": 708,
+      "title": "Martin Ødegaard",
+      "team": "Noruega",
+      "code": "NOR 10",
+      "image": "imagens/teams/noruega-player-10.jpg"
+    },
+    {
+      "id": 709,
+      "title": "Sander Berge",
+      "team": "Noruega",
+      "code": "NOR 11",
+      "image": "imagens/teams/noruega-player-11.jpg"
+    },
+    {
+      "id": 710,
+      "title": "Andreas Schjelderup",
+      "team": "Noruega",
+      "code": "NOR 12",
+      "image": "imagens/teams/noruega-player-12.jpg"
+    },
+    {
+      "id": 711,
+      "team": "Noruega",
+      "title": "Foto oficial",
+      "code": "NOR 13",
+      "image": "imagens/teams/noruega-photo.jpg"
+    },
+    {
+      "id": 712,
+      "title": "Patrick Berg",
+      "team": "Noruega",
+      "code": "NOR 14",
+      "image": "imagens/teams/noruega-player-14.jpg"
+    },
+    {
+      "id": 713,
+      "title": "Erling Haaland",
+      "team": "Noruega",
+      "code": "NOR 15",
+      "image": "imagens/teams/noruega-player-15.jpg"
+    },
+    {
+      "id": 714,
+      "title": "Alexander Sórloth",
+      "team": "Noruega",
+      "code": "NOR 16",
+      "image": "imagens/teams/noruega-player-16.jpg"
+    },
+    {
+      "id": 715,
+      "title": "Aron Dønnum",
+      "team": "Noruega",
+      "code": "NOR 17",
+      "image": "imagens/teams/noruega-player-17.jpg"
+    },
+    {
+      "id": 716,
+      "title": "Jørgen Strand Larsen",
+      "team": "Noruega",
+      "code": "NOR 18",
+      "image": "imagens/teams/noruega-player-18.jpg"
+    },
+    {
+      "id": 717,
+      "title": "Antonio Nusa",
+      "team": "Noruega",
+      "code": "NOR 19",
+      "image": "imagens/teams/noruega-player-35.jpg"
+    },
+    {
+      "id": 718,
+      "title": "Oscar Bobb",
+      "team": "Noruega",
+      "code": "NOR 20",
+      "image": "imagens/teams/noruega-player-36.jpg"
+    },
+    {
+      "id": 719,
+      "team": "Argentina",
+      "title": "Argentina",
+      "code": "ARG 1",
+      "image": "imagens/teams/argentina-flag.svg"
+    },
+    {
+      "id": 720,
+      "title": "Emiliano Martínez",
+      "team": "Argentina",
+      "code": "ARG 2",
+      "image": "imagens/teams/argentina-player-02.jpg"
+    },
+    {
+      "id": 721,
+      "title": "Nahuel Molina",
+      "team": "Argentina",
+      "code": "ARG 3",
+      "image": "imagens/teams/argentina-player-03.jpg"
+    },
+    {
+      "id": 722,
+      "title": "Cristian Romero",
+      "team": "Argentina",
+      "code": "ARG 4",
+      "image": "imagens/teams/argentina-player-04.jpg"
+    },
+    {
+      "id": 723,
+      "title": "Nicolás Otamendi",
+      "team": "Argentina",
+      "code": "ARG 5",
+      "image": "imagens/teams/argentina-player-05.jpg"
+    },
+    {
+      "id": 724,
+      "title": "Nicolás Tagliafico",
+      "team": "Argentina",
+      "code": "ARG 6",
+      "image": "imagens/teams/argentina-player-06.jpg"
+    },
+    {
+      "id": 725,
+      "title": "Leonardo Balerdi",
+      "team": "Argentina",
+      "code": "ARG 7",
+      "image": "imagens/teams/argentina-player-07.jpg"
+    },
+    {
+      "id": 726,
+      "title": "Enzo Fernández",
+      "team": "Argentina",
+      "code": "ARG 8",
+      "image": "imagens/teams/argentina-player-08.jpg"
+    },
+    {
+      "id": 727,
+      "title": "Alexis Mac Allister",
+      "team": "Argentina",
+      "code": "ARG 9",
+      "image": "imagens/teams/argentina-player-09.jpg"
+    },
+    {
+      "id": 728,
+      "title": "Rodrigo De Paul",
+      "team": "Argentina",
+      "code": "ARG 10",
+      "image": "imagens/teams/argentina-player-10.jpg"
+    },
+    {
+      "id": 729,
+      "title": "Exequiel Palacios",
+      "team": "Argentina",
+      "code": "ARG 11",
+      "image": "imagens/teams/argentina-player-11.jpg"
+    },
+    {
+      "id": 730,
+      "title": "Leandro Paredes",
+      "team": "Argentina",
+      "code": "ARG 12",
+      "image": "imagens/teams/argentina-player-12.jpg"
+    },
+    {
+      "id": 731,
+      "team": "Argentina",
+      "title": "Foto oficial",
+      "code": "ARG 13",
+      "image": "imagens/teams/argentina-photo.jpg"
+    },
+    {
+      "id": 732,
+      "title": "Nico Paz",
+      "team": "Argentina",
+      "code": "ARG 14",
+      "image": "imagens/teams/argentina-player-14.jpg"
+    },
+    {
+      "id": 733,
+      "title": "Franco Mastantuono",
+      "team": "Argentina",
+      "code": "ARG 15",
+      "image": "imagens/teams/argentina-player-15.jpg"
+    },
+    {
+      "id": 734,
+      "title": "Nico González",
+      "team": "Argentina",
+      "code": "ARG 16",
+      "image": "imagens/teams/argentina-player-16.jpg"
+    },
+    {
+      "id": 735,
+      "title": "Lionel Messi",
+      "team": "Argentina",
+      "code": "ARG 17",
+      "image": "imagens/teams/argentina-player-17.jpg"
+    },
+    {
+      "id": 736,
+      "title": "Lautaro Martínez",
+      "team": "Argentina",
+      "code": "ARG 18",
+      "image": "imagens/teams/argentina-player-18.jpg"
+    },
+    {
+      "id": 737,
+      "title": "Julián Álvarez",
+      "team": "Argentina",
+      "code": "ARG 19",
+      "image": "imagens/teams/argentina-player-35.jpg"
+    },
+    {
+      "id": 738,
+      "title": "Giuliano Simeone",
+      "team": "Argentina",
+      "code": "ARG 20",
+      "image": "imagens/teams/argentina-player-36.jpg"
+    },
+    {
+      "id": 739,
+      "team": "Argélia",
+      "title": "Argélia",
+      "code": "ALG 1",
+      "image": "imagens/teams/argelia-flag.svg"
+    },
+    {
+      "id": 740,
+      "title": "Alexis Guendouz",
+      "team": "Argélia",
+      "code": "ALG 2",
+      "image": "imagens/teams/argelia-player-02.jpg"
+    },
+    {
+      "id": 741,
+      "title": "Ramy Bensebaini",
+      "team": "Argélia",
+      "code": "ALG 3",
+      "image": "imagens/teams/argelia-player-03.jpg"
+    },
+    {
+      "id": 742,
+      "title": "Youcef Atal",
+      "team": "Argélia",
+      "code": "ALG 4",
+      "image": "imagens/teams/argelia-player-04.jpg"
+    },
+    {
+      "id": 743,
+      "title": "Rayan Aït-Nouri",
+      "team": "Argélia",
+      "code": "ALG 5",
+      "image": "imagens/teams/argelia-player-05.jpg"
+    },
+    {
+      "id": 744,
+      "title": "Mohamed Amine Tougai",
+      "team": "Argélia",
+      "code": "ALG 6",
+      "image": "imagens/teams/argelia-player-06.jpg"
+    },
+    {
+      "id": 745,
+      "title": "Aïssa Mandi",
+      "team": "Argélia",
+      "code": "ALG 7",
+      "image": "imagens/teams/argelia-player-07.jpg"
+    },
+    {
+      "id": 746,
+      "title": "Ismael Bennacer",
+      "team": "Argélia",
+      "code": "ALG 8",
+      "image": "imagens/teams/argelia-player-08.jpg"
+    },
+    {
+      "id": 747,
+      "title": "Houssem Aouar",
+      "team": "Argélia",
+      "code": "ALG 9",
+      "image": "imagens/teams/argelia-player-09.jpg"
+    },
+    {
+      "id": 748,
+      "title": "Hicham Boudaoui",
+      "team": "Argélia",
+      "code": "ALG 10",
+      "image": "imagens/teams/argelia-player-10.jpg"
+    },
+    {
+      "id": 749,
+      "title": "Ramiz Zerrouki",
+      "team": "Argélia",
+      "code": "ALG 11",
+      "image": "imagens/teams/argelia-player-11.jpg"
+    },
+    {
+      "id": 750,
+      "title": "Nabil Bentaleb",
+      "team": "Argélia",
+      "code": "ALG 12",
+      "image": "imagens/teams/argelia-player-12.jpg"
+    },
+    {
+      "id": 751,
+      "team": "Argélia",
+      "title": "Foto oficial",
+      "code": "ALG 13",
+      "image": "imagens/teams/argelia-photo.jpg"
+    },
+    {
+      "id": 752,
+      "title": "Farés Chaibi",
+      "team": "Argélia",
+      "code": "ALG 14",
+      "image": "imagens/teams/argelia-player-14.jpg"
+    },
+    {
+      "id": 753,
+      "title": "Riyad Mahrez",
+      "team": "Argélia",
+      "code": "ALG 15",
+      "image": "imagens/teams/argelia-player-15.jpg"
+    },
+    {
+      "id": 754,
+      "title": "Said Benrahma",
+      "team": "Argélia",
+      "code": "ALG 16",
+      "image": "imagens/teams/argelia-player-16.jpg"
+    },
+    {
+      "id": 755,
+      "title": "Anis Hadj Moussa",
+      "team": "Argélia",
+      "code": "ALG 17",
+      "image": "imagens/teams/argelia-player-17.jpg"
+    },
+    {
+      "id": 756,
+      "title": "Amine Gouiri",
+      "team": "Argélia",
+      "code": "ALG 18",
+      "image": "imagens/teams/argelia-player-18.jpg"
+    },
+    {
+      "id": 757,
+      "title": "Baghdad Bounedjah",
+      "team": "Argélia",
+      "code": "ALG 19",
+      "image": "imagens/teams/argelia-player-35.jpg"
+    },
+    {
+      "id": 758,
+      "title": "Mohammed Amoura",
+      "team": "Argélia",
+      "code": "ALG 20",
+      "image": "imagens/teams/argelia-player-36.jpg"
+    },
+    {
+      "id": 759,
+      "team": "Áustria",
+      "title": "Áustria",
+      "code": "AUT 1",
+      "image": "imagens/teams/austria-flag.svg"
+    },
+    {
+      "id": 760,
+      "title": "Alexander Schlager",
+      "team": "Áustria",
+      "code": "AUT 2",
+      "image": "imagens/teams/austria-player-02.jpg"
+    },
+    {
+      "id": 761,
+      "title": "Patrick Pentz",
+      "team": "Áustria",
+      "code": "AUT 3",
+      "image": "imagens/teams/austria-player-03.jpg"
+    },
+    {
+      "id": 762,
+      "title": "David Alaba",
+      "team": "Áustria",
+      "code": "AUT 4",
+      "image": "imagens/teams/austria-player-04.jpg"
+    },
+    {
+      "id": 763,
+      "title": "Kevin Danso",
+      "team": "Áustria",
+      "code": "AUT 5",
+      "image": "imagens/teams/austria-player-05.jpg"
+    },
+    {
+      "id": 764,
+      "title": "Philipp Lienhart",
+      "team": "Áustria",
+      "code": "AUT 6",
+      "image": "imagens/teams/austria-player-06.jpg"
+    },
+    {
+      "id": 765,
+      "title": "Stefan Posch",
+      "team": "Áustria",
+      "code": "AUT 7",
+      "image": "imagens/teams/austria-player-07.jpg"
+    },
+    {
+      "id": 766,
+      "title": "Phillipp Mwene",
+      "team": "Áustria",
+      "code": "AUT 8",
+      "image": "imagens/teams/austria-player-08.jpg"
+    },
+    {
+      "id": 767,
+      "title": "Alexander Prass",
+      "team": "Áustria",
+      "code": "AUT 9",
+      "image": "imagens/teams/austria-player-09.jpg"
+    },
+    {
+      "id": 768,
+      "title": "Xaver Schlager",
+      "team": "Áustria",
+      "code": "AUT 10",
+      "image": "imagens/teams/austria-player-10.jpg"
+    },
+    {
+      "id": 769,
+      "title": "Marcel Sabitzer",
+      "team": "Áustria",
+      "code": "AUT 11",
+      "image": "imagens/teams/austria-player-11.jpg"
+    },
+    {
+      "id": 770,
+      "title": "Konrad Laimer",
+      "team": "Áustria",
+      "code": "AUT 12",
+      "image": "imagens/teams/austria-player-12.jpg"
+    },
+    {
+      "id": 771,
+      "team": "Áustria",
+      "title": "Foto oficial",
+      "code": "AUT 13",
+      "image": "imagens/teams/austria-photo.jpg"
+    },
+    {
+      "id": 772,
+      "title": "Florian Grillitsch",
+      "team": "Áustria",
+      "code": "AUT 14",
+      "image": "imagens/teams/austria-player-14.jpg"
+    },
+    {
+      "id": 773,
+      "title": "Nicolas Seiwald",
+      "team": "Áustria",
+      "code": "AUT 15",
+      "image": "imagens/teams/austria-player-15.jpg"
+    },
+    {
+      "id": 774,
+      "title": "Romano Schmid",
+      "team": "Áustria",
+      "code": "AUT 16",
+      "image": "imagens/teams/austria-player-16.jpg"
+    },
+    {
+      "id": 775,
+      "title": "Patrick Wimmer",
+      "team": "Áustria",
+      "code": "AUT 17",
+      "image": "imagens/teams/austria-player-17.jpg"
+    },
+    {
+      "id": 776,
+      "title": "Christoph Baumgartner",
+      "team": "Áustria",
+      "code": "AUT 18",
+      "image": "imagens/teams/austria-player-18.jpg"
+    },
+    {
+      "id": 777,
+      "title": "Michael Gregoritsch",
+      "team": "Áustria",
+      "code": "AUT 19",
+      "image": "imagens/teams/austria-player-35.jpg"
+    },
+    {
+      "id": 778,
+      "title": "Marko Arnautović",
+      "team": "Áustria",
+      "code": "AUT 20",
+      "image": "imagens/teams/austria-player-36.jpg"
+    },
+    {
+      "id": 779,
+      "team": "Jordânia",
+      "title": "Jordânia",
+      "code": "JOR 1",
+      "image": "imagens/teams/jordania-flag.svg"
+    },
+    {
+      "id": 780,
+      "title": "Yazeed Abulaila",
+      "team": "Jordânia",
+      "code": "JOR 2",
+      "image": "imagens/teams/jordania-player-02.jpg"
+    },
+    {
+      "id": 781,
+      "title": "Ihsan Haddad",
+      "team": "Jordânia",
+      "code": "JOR 3",
+      "image": "imagens/teams/jordania-player-03.jpg"
+    },
+    {
+      "id": 782,
+      "title": "Mohammad Abu Hashish",
+      "team": "Jordânia",
+      "code": "JOR 4",
+      "image": "imagens/teams/jordania-player-04.jpg"
+    },
+    {
+      "id": 783,
+      "title": "Yazan Al-Arab",
+      "team": "Jordânia",
+      "code": "JOR 5",
+      "image": "imagens/teams/jordania-player-05.jpg"
+    },
+    {
+      "id": 784,
+      "title": "Abdallah Nasib",
+      "team": "Jordânia",
+      "code": "JOR 6",
+      "image": "imagens/teams/jordania-player-06.jpg"
+    },
+    {
+      "id": 785,
+      "title": "Saleem Obaid",
+      "team": "Jordânia",
+      "code": "JOR 7",
+      "image": "imagens/teams/jordania-player-07.jpg"
+    },
+    {
+      "id": 786,
+      "title": "Mohammad Abualnadi",
+      "team": "Jordânia",
+      "code": "JOR 8",
+      "image": "imagens/teams/jordania-player-08.jpg"
+    },
+    {
+      "id": 787,
+      "title": "Ibrahim Saadeh",
+      "team": "Jordânia",
+      "code": "JOR 9",
+      "image": "imagens/teams/jordania-player-09.jpg"
+    },
+    {
+      "id": 788,
+      "title": "Nizar Al-Rashdan",
+      "team": "Jordânia",
+      "code": "JOR 10",
+      "image": "imagens/teams/jordania-player-10.jpg"
+    },
+    {
+      "id": 789,
+      "title": "Noor Al-Rawabdeh",
+      "team": "Jordânia",
+      "code": "JOR 11",
+      "image": "imagens/teams/jordania-player-11.jpg"
+    },
+    {
+      "id": 790,
+      "title": "Mohannad Abu Taha",
+      "team": "Jordânia",
+      "code": "JOR 12",
+      "image": "imagens/teams/jordania-player-12.jpg"
+    },
+    {
+      "id": 791,
+      "team": "Jordânia",
+      "title": "Foto oficial",
+      "code": "JOR 13",
+      "image": "imagens/teams/jordania-photo.jpg"
+    },
+    {
+      "id": 792,
+      "title": "Amer Jamous",
+      "team": "Jordânia",
+      "code": "JOR 14",
+      "image": "imagens/teams/jordania-player-14.jpg"
+    },
+    {
+      "id": 793,
+      "title": "Musa Al-Taamari",
+      "team": "Jordânia",
+      "code": "JOR 15",
+      "image": "imagens/teams/jordania-player-15.jpg"
+    },
+    {
+      "id": 794,
+      "title": "Yazan Al-Naimat",
+      "team": "Jordânia",
+      "code": "JOR 16",
+      "image": "imagens/teams/jordania-player-16.jpg"
+    },
+    {
+      "id": 795,
+      "title": "Mahmoud Al-Mardi",
+      "team": "Jordânia",
+      "code": "JOR 17",
+      "image": "imagens/teams/jordania-player-17.jpg"
+    },
+    {
+      "id": 796,
+      "title": "Ali Olwan",
+      "team": "Jordânia",
+      "code": "JOR 18",
+      "image": "imagens/teams/jordania-player-18.jpg"
+    },
+    {
+      "id": 797,
+      "title": "Mohammad Abu Zrayq",
+      "team": "Jordânia",
+      "code": "JOR 19",
+      "image": "imagens/teams/jordania-player-35.jpg"
+    },
+    {
+      "id": 798,
+      "title": "Ibrahim Sabra",
+      "team": "Jordânia",
+      "code": "JOR 20",
+      "image": "imagens/teams/jordania-player-36.jpg"
+    },
+    {
+      "id": 799,
+      "team": "Portugal",
+      "title": "Portugal",
+      "code": "POR 1",
+      "image": "imagens/teams/portugal-flag.svg"
+    },
+    {
+      "id": 800,
+      "title": "Diogo Costa",
+      "team": "Portugal",
+      "code": "POR 2",
+      "image": "imagens/teams/portugal-player-02.jpg"
+    },
+    {
+      "id": 801,
+      "title": "Jose Sa",
+      "team": "Portugal",
+      "code": "POR 3",
+      "image": "imagens/teams/portugal-player-03.jpg"
+    },
+    {
+      "id": 802,
+      "title": "Ruben Dias",
+      "team": "Portugal",
+      "code": "POR 4",
+      "image": "imagens/teams/portugal-player-04.jpg"
+    },
+    {
+      "id": 803,
+      "title": "João Cancelo",
+      "team": "Portugal",
+      "code": "POR 5",
+      "image": "imagens/teams/portugal-player-05.jpg"
+    },
+    {
+      "id": 804,
+      "title": "Diogo Dalot",
+      "team": "Portugal",
+      "code": "POR 6",
+      "image": "imagens/teams/portugal-player-06.jpg"
+    },
+    {
+      "id": 805,
+      "title": "Nuno Mendes",
+      "team": "Portugal",
+      "code": "POR 7",
+      "image": "imagens/teams/portugal-player-07.jpg"
+    },
+    {
+      "id": 806,
+      "title": "Gonçalo Inácio",
+      "team": "Portugal",
+      "code": "POR 8",
+      "image": "imagens/teams/portugal-player-08.jpg"
+    },
+    {
+      "id": 807,
+      "title": "Bernardo Silva",
+      "team": "Portugal",
+      "code": "POR 9",
+      "image": "imagens/teams/portugal-player-09.jpg"
+    },
+    {
+      "id": 808,
+      "title": "Bruno Fernandes",
+      "team": "Portugal",
+      "code": "POR 10",
+      "image": "imagens/teams/portugal-player-10.jpg"
+    },
+    {
+      "id": 809,
+      "title": "Ruben Neves",
+      "team": "Portugal",
+      "code": "POR 11",
+      "image": "imagens/teams/portugal-player-11.jpg"
+    },
+    {
+      "id": 810,
+      "title": "Vitinha",
+      "team": "Portugal",
+      "code": "POR 12",
+      "image": "imagens/teams/portugal-player-12.jpg"
+    },
+    {
+      "id": 811,
+      "team": "Portugal",
+      "title": "Foto oficial",
+      "code": "POR 13",
+      "image": "imagens/teams/portugal-photo.jpg"
+    },
+    {
+      "id": 812,
+      "title": "João Neves",
+      "team": "Portugal",
+      "code": "POR 14",
+      "image": "imagens/teams/portugal-player-14.jpg"
+    },
+    {
+      "id": 813,
+      "title": "Cristiano Ronaldo",
+      "team": "Portugal",
+      "code": "POR 15",
+      "image": "imagens/teams/portugal-player-15.jpg"
+    },
+    {
+      "id": 814,
+      "title": "Francisco Trincão",
+      "team": "Portugal",
+      "code": "POR 16",
+      "image": "imagens/teams/portugal-player-16.jpg"
+    },
+    {
+      "id": 815,
+      "title": "João Felix",
+      "team": "Portugal",
+      "code": "POR 17",
+      "image": "imagens/teams/portugal-player-17.jpg"
+    },
+    {
+      "id": 816,
+      "title": "Gonçalo Ramos",
+      "team": "Portugal",
+      "code": "POR 18",
+      "image": "imagens/teams/portugal-player-18.jpg"
+    },
+    {
+      "id": 817,
+      "title": "Pedro Neto",
+      "team": "Portugal",
+      "code": "POR 19",
+      "image": "imagens/teams/portugal-player-35.jpg"
+    },
+    {
+      "id": 818,
+      "title": "Rafael Leão",
+      "team": "Portugal",
+      "code": "POR 20",
+      "image": "imagens/teams/portugal-player-36.jpg"
+    },
+    {
+      "id": 819,
+      "team": "RD do Congo",
+      "title": "RD do Congo",
+      "code": "COD 1",
+      "image": "imagens/teams/rd-do-congo-flag.svg"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Lionel Mpasi",
+      "id": 820,
+      "code": "COD 2"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Aaron Wan-Bissaka",
+      "id": 821,
+      "code": "COD 3"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Axel Tuanzebe",
+      "id": 822,
+      "code": "COD 4"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Arthur Masuaku",
+      "id": 823,
+      "code": "COD 5"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Chancel Mbemba",
+      "id": 824,
+      "code": "COD 6"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Joris Kayembe",
+      "id": 825,
+      "code": "COD 7"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Charles Pickel",
+      "id": 826,
+      "code": "COD 8"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Ngal'ayel Mukau",
+      "id": 827,
+      "code": "COD 9"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Edo Kayembe",
+      "id": 828,
+      "code": "COD 10"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Samuel Moutoussamy",
+      "id": 829,
+      "code": "COD 11"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Noah Sadiki",
+      "id": 830,
+      "code": "COD 12"
+    },
+    {
+      "id": 831,
+      "team": "RD do Congo",
+      "title": "Foto oficial",
+      "code": "COD 13",
+      "image": "imagens/teams/rd-do-congo-photo.jpg"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Théo Bongonda",
+      "id": 832,
+      "code": "COD 14"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Meschack Elia",
+      "id": 833,
+      "code": "COD 15"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Yoane Wissa",
+      "id": 834,
+      "code": "COD 16"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Brian Cipenga",
+      "id": 835,
+      "code": "COD 17"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Fiston Mayele",
+      "id": 836,
+      "code": "COD 18"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Cédric Bakambu",
+      "id": 837,
+      "code": "COD 19"
+    },
+    {
+      "team": "RD do Congo",
+      "title": "Nathanaël Mbuku",
+      "id": 838,
+      "code": "COD 20"
+    },
+    {
+      "id": 839,
+      "team": "Uzbequistão",
+      "title": "Uzbequistão",
+      "code": "UZB 1",
+      "image": "imagens/teams/uzbequistao-flag.svg"
+    },
+    {
+      "id": 840,
+      "title": "Utkir Yusupov",
+      "team": "Uzbequistão",
+      "code": "UZB 2",
+      "image": "imagens/teams/uzbequistao-player-02.jpg"
+    },
+    {
+      "id": 841,
+      "title": "Farrukh Savfiev",
+      "team": "Uzbequistão",
+      "code": "UZB 3",
+      "image": "imagens/teams/uzbequistao-player-03.jpg"
+    },
+    {
+      "id": 842,
+      "title": "Sherzod Nasrullaev",
+      "team": "Uzbequistão",
+      "code": "UZB 4",
+      "image": "imagens/teams/uzbequistao-player-04.jpg"
+    },
+    {
+      "id": 843,
+      "title": "Umar Eshmurodov",
+      "team": "Uzbequistão",
+      "code": "UZB 5",
+      "image": "imagens/teams/uzbequistao-player-05.jpg"
+    },
+    {
+      "id": 844,
+      "title": "Husniddin Aliqulov",
+      "team": "Uzbequistão",
+      "code": "UZB 6",
+      "image": "imagens/teams/uzbequistao-player-06.jpg"
+    },
+    {
+      "id": 845,
+      "title": "Rustamjon Ashurmatov",
+      "team": "Uzbequistão",
+      "code": "UZB 7",
+      "image": "imagens/teams/uzbequistao-player-07.jpg"
+    },
+    {
+      "id": 846,
+      "title": "Khojiakbar Alijonov",
+      "team": "Uzbequistão",
+      "code": "UZB 8",
+      "image": "imagens/teams/uzbequistao-player-08.jpg"
+    },
+    {
+      "id": 847,
+      "title": "Abdukodir Khusanov",
+      "team": "Uzbequistão",
+      "code": "UZB 9",
+      "image": "imagens/teams/uzbequistao-player-09.jpg"
+    },
+    {
+      "id": 848,
+      "title": "Odiljon Hamrobekov",
+      "team": "Uzbequistão",
+      "code": "UZB 10",
+      "image": "imagens/teams/uzbequistao-player-10.jpg"
+    },
+    {
+      "id": 849,
+      "title": "Otabek Shukurov",
+      "team": "Uzbequistão",
+      "code": "UZB 11",
+      "image": "imagens/teams/uzbequistao-player-11.jpg"
+    },
+    {
+      "id": 850,
+      "title": "Jamshid Iskanderov",
+      "team": "Uzbequistão",
+      "code": "UZB 12",
+      "image": "imagens/teams/uzbequistao-player-12.jpg"
+    },
+    {
+      "id": 851,
+      "team": "Uzbequistão",
+      "title": "Foto oficial",
+      "code": "UZB 13",
+      "image": "imagens/teams/uzbequistao-photo.jpg"
+    },
+    {
+      "id": 852,
+      "title": "Azizbek Turgunboev",
+      "team": "Uzbequistão",
+      "code": "UZB 14",
+      "image": "imagens/teams/uzbequistao-player-14.jpg"
+    },
+    {
+      "id": 853,
+      "title": "Khojimat Erkinov",
+      "team": "Uzbequistão",
+      "code": "UZB 15",
+      "image": "imagens/teams/uzbequistao-player-15.jpg"
+    },
+    {
+      "id": 854,
+      "title": "Eldor Shomurodov",
+      "team": "Uzbequistão",
+      "code": "UZB 16",
+      "image": "imagens/teams/uzbequistao-player-16.jpg"
+    },
+    {
+      "id": 855,
+      "title": "Oston Urunov",
+      "team": "Uzbequistão",
+      "code": "UZB 17",
+      "image": "imagens/teams/uzbequistao-player-17.jpg"
+    },
+    {
+      "id": 856,
+      "title": "Jaloliddin Masharipov",
+      "team": "Uzbequistão",
+      "code": "UZB 18",
+      "image": "imagens/teams/uzbequistao-player-18.jpg"
+    },
+    {
+      "id": 857,
+      "title": "Igor Sergeev",
+      "team": "Uzbequistão",
+      "code": "UZB 19",
+      "image": "imagens/teams/uzbequistao-player-35.jpg"
+    },
+    {
+      "id": 858,
+      "title": "Abbosbek Fayzullaev",
+      "team": "Uzbequistão",
+      "code": "UZB 20",
+      "image": "imagens/teams/uzbequistao-player-36.jpg"
+    },
+    {
+      "id": 859,
+      "team": "Colômbia",
+      "title": "Colômbia",
+      "code": "COL 1",
+      "image": "imagens/teams/colombia-flag.svg"
+    },
+    {
+      "id": 860,
+      "title": "Camilo Vargas",
+      "team": "Colômbia",
+      "code": "COL 2",
+      "image": "imagens/teams/colombia-player-02.jpg"
+    },
+    {
+      "id": 861,
+      "title": "David Ospina",
+      "team": "Colômbia",
+      "code": "COL 3",
+      "image": "imagens/teams/colombia-player-03.jpg"
+    },
+    {
+      "id": 862,
+      "title": "Dávinson Sánchez",
+      "team": "Colômbia",
+      "code": "COL 4",
+      "image": "imagens/teams/colombia-player-04.jpg"
+    },
+    {
+      "id": 863,
+      "title": "Yerry Mina",
+      "team": "Colômbia",
+      "code": "COL 5",
+      "image": "imagens/teams/colombia-player-05.jpg"
+    },
+    {
+      "id": 864,
+      "title": "Daniel Muñoz",
+      "team": "Colômbia",
+      "code": "COL 6",
+      "image": "imagens/teams/colombia-player-06.jpg"
+    },
+    {
+      "id": 865,
+      "title": "Johan Mojica",
+      "team": "Colômbia",
+      "code": "COL 7",
+      "image": "imagens/teams/colombia-player-07.jpg"
+    },
+    {
+      "id": 866,
+      "title": "Jhon Lucumí",
+      "team": "Colômbia",
+      "code": "COL 8",
+      "image": "imagens/teams/colombia-player-08.jpg"
+    },
+    {
+      "id": 867,
+      "title": "Santiago Arias",
+      "team": "Colômbia",
+      "code": "COL 9",
+      "image": "imagens/teams/colombia-player-09.jpg"
+    },
+    {
+      "id": 868,
+      "title": "Jefferson Lerma",
+      "team": "Colômbia",
+      "code": "COL 10",
+      "image": "imagens/teams/colombia-player-10.jpg"
+    },
+    {
+      "id": 869,
+      "title": "Kevin Castaño",
+      "team": "Colômbia",
+      "code": "COL 11",
+      "image": "imagens/teams/colombia-player-11.jpg"
+    },
+    {
+      "id": 870,
+      "title": "Richard Ríos",
+      "team": "Colômbia",
+      "code": "COL 12",
+      "image": "imagens/teams/colombia-player-12.jpg"
+    },
+    {
+      "id": 871,
+      "team": "Colômbia",
+      "title": "Foto oficial",
+      "code": "COL 13",
+      "image": "imagens/teams/colombia-photo.jpg"
+    },
+    {
+      "id": 872,
+      "title": "James Rodríguez",
+      "team": "Colômbia",
+      "code": "COL 14",
+      "image": "imagens/teams/colombia-player-14.jpg"
+    },
+    {
+      "id": 873,
+      "title": "Juan Fernando Quintero",
+      "team": "Colômbia",
+      "code": "COL 15",
+      "image": "imagens/teams/colombia-player-15.jpg"
+    },
+    {
+      "id": 874,
+      "title": "Jorge Carrascal",
+      "team": "Colômbia",
+      "code": "COL 16",
+      "image": "imagens/teams/colombia-player-16.jpg"
+    },
+    {
+      "id": 875,
+      "title": "Jhon Arias",
+      "team": "Colômbia",
+      "code": "COL 17",
+      "image": "imagens/teams/colombia-player-17.jpg"
+    },
+    {
+      "id": 876,
+      "title": "Jhon Córdoba",
+      "team": "Colômbia",
+      "code": "COL 18",
+      "image": "imagens/teams/colombia-player-18.jpg"
+    },
+    {
+      "id": 877,
+      "title": "Luis Suárez",
+      "team": "Colômbia",
+      "code": "COL 19",
+      "image": "imagens/teams/colombia-player-35.jpg"
+    },
+    {
+      "id": 878,
+      "title": "Luis Díaz",
+      "team": "Colômbia",
+      "code": "COL 20",
+      "image": "imagens/teams/colombia-player-36.jpg"
+    },
+    {
+      "id": 879,
+      "team": "Inglaterra",
+      "title": "Inglaterra",
+      "code": "ENG 1",
+      "image": "imagens/teams/inglaterra-flag.svg"
+    },
+    {
+      "id": 880,
+      "title": "Jordan Pickford",
+      "team": "Inglaterra",
+      "code": "ENG 2",
+      "image": "imagens/teams/inglaterra-player-02.jpg"
+    },
+    {
+      "id": 881,
+      "title": "John Stones",
+      "team": "Inglaterra",
+      "code": "ENG 3",
+      "image": "imagens/teams/inglaterra-player-03.jpg"
+    },
+    {
+      "id": 882,
+      "title": "Marc Guéhi",
+      "team": "Inglaterra",
+      "code": "ENG 4",
+      "image": "imagens/teams/inglaterra-player-04.jpg"
+    },
+    {
+      "id": 883,
+      "title": "Ezri Konsa",
+      "team": "Inglaterra",
+      "code": "ENG 5",
+      "image": "imagens/teams/inglaterra-player-05.jpg"
+    },
+    {
+      "id": 884,
+      "title": "Trent Alexander-Arnold",
+      "team": "Inglaterra",
+      "code": "ENG 6",
+      "image": "imagens/teams/inglaterra-player-06.jpg"
+    },
+    {
+      "id": 885,
+      "title": "Reece James",
+      "team": "Inglaterra",
+      "code": "ENG 7",
+      "image": "imagens/teams/inglaterra-player-07.jpg"
+    },
+    {
+      "id": 886,
+      "title": "Dan Burn",
+      "team": "Inglaterra",
+      "code": "ENG 8",
+      "image": "imagens/teams/inglaterra-player-08.jpg"
+    },
+    {
+      "id": 887,
+      "title": "Jordan Henderson",
+      "team": "Inglaterra",
+      "code": "ENG 9",
+      "image": "imagens/teams/inglaterra-player-09.jpg"
+    },
+    {
+      "id": 888,
+      "title": "Declan Rice",
+      "team": "Inglaterra",
+      "code": "ENG 10",
+      "image": "imagens/teams/inglaterra-player-10.jpg"
+    },
+    {
+      "id": 889,
+      "title": "Jude Bellingham",
+      "team": "Inglaterra",
+      "code": "ENG 11",
+      "image": "imagens/teams/inglaterra-player-11.jpg"
+    },
+    {
+      "id": 890,
+      "title": "Cole Palmer",
+      "team": "Inglaterra",
+      "code": "ENG 12",
+      "image": "imagens/teams/inglaterra-player-12.jpg"
+    },
+    {
+      "id": 891,
+      "team": "Inglaterra",
+      "title": "Foto oficial",
+      "code": "ENG 13",
+      "image": "imagens/teams/inglaterra-photo.jpg"
+    },
+    {
+      "id": 892,
+      "title": "Morgan Rogers",
+      "team": "Inglaterra",
+      "code": "ENG 14",
+      "image": "imagens/teams/inglaterra-player-14.jpg"
+    },
+    {
+      "id": 893,
+      "title": "Anthony Gordon",
+      "team": "Inglaterra",
+      "code": "ENG 15",
+      "image": "imagens/teams/inglaterra-player-15.jpg"
+    },
+    {
+      "id": 894,
+      "title": "Phil Foden",
+      "team": "Inglaterra",
+      "code": "ENG 16",
+      "image": "imagens/teams/inglaterra-player-16.jpg"
+    },
+    {
+      "id": 895,
+      "title": "Bukayo Saka",
+      "team": "Inglaterra",
+      "code": "ENG 17",
+      "image": "imagens/teams/inglaterra-player-17.jpg"
+    },
+    {
+      "id": 896,
+      "title": "Harry Kane",
+      "team": "Inglaterra",
+      "code": "ENG 18",
+      "image": "imagens/teams/inglaterra-player-18.jpg"
+    },
+    {
+      "id": 897,
+      "title": "Marcus Rashford",
+      "team": "Inglaterra",
+      "code": "ENG 19",
+      "image": "imagens/teams/inglaterra-player-35.jpg"
+    },
+    {
+      "id": 898,
+      "title": "Ollie Watkins",
+      "team": "Inglaterra",
+      "code": "ENG 20",
+      "image": "imagens/teams/inglaterra-player-36.jpg"
+    },
+    {
+      "id": 899,
+      "team": "Croácia",
+      "title": "Croácia",
+      "code": "CRO 1",
+      "image": "imagens/teams/croacia-flag.svg"
+    },
+    {
+      "id": 900,
+      "title": "Dominik Livaković",
+      "team": "Croácia",
+      "code": "CRO 2",
+      "image": "imagens/teams/croacia-player-02.jpg"
+    },
+    {
+      "id": 901,
+      "title": "Duje Ćaleta-Car",
+      "team": "Croácia",
+      "code": "CRO 3",
+      "image": "imagens/teams/croacia-player-03.jpg"
+    },
+    {
+      "id": 902,
+      "title": "Joško Gvardiol",
+      "team": "Croácia",
+      "code": "CRO 4",
+      "image": "imagens/teams/croacia-player-04.jpg"
+    },
+    {
+      "id": 903,
+      "title": "Josip Stanišić",
+      "team": "Croácia",
+      "code": "CRO 5",
+      "image": "imagens/teams/croacia-player-05.jpg"
+    },
+    {
+      "id": 904,
+      "title": "Luka Vušković",
+      "team": "Croácia",
+      "code": "CRO 6",
+      "image": "imagens/teams/croacia-player-06.jpg"
+    },
+    {
+      "id": 905,
+      "title": "Josip Šutalo",
+      "team": "Croácia",
+      "code": "CRO 7",
+      "image": "imagens/teams/croacia-player-07.jpg"
+    },
+    {
+      "id": 906,
+      "title": "Kristijan Jakić",
+      "team": "Croácia",
+      "code": "CRO 8",
+      "image": "imagens/teams/croacia-player-08.jpg"
+    },
+    {
+      "id": 907,
+      "title": "Luka Modrić",
+      "team": "Croácia",
+      "code": "CRO 9",
+      "image": "imagens/teams/croacia-player-09.jpg"
+    },
+    {
+      "id": 908,
+      "title": "Mateo Kovačić",
+      "team": "Croácia",
+      "code": "CRO 10",
+      "image": "imagens/teams/croacia-player-10.jpg"
+    },
+    {
+      "id": 909,
+      "title": "Martin Baturina",
+      "team": "Croácia",
+      "code": "CRO 11",
+      "image": "imagens/teams/croacia-player-11.jpg"
+    },
+    {
+      "id": 910,
+      "title": "Lovro Majer",
+      "team": "Croácia",
+      "code": "CRO 12",
+      "image": "imagens/teams/croacia-player-12.jpg"
+    },
+    {
+      "id": 911,
+      "team": "Croácia",
+      "title": "Foto oficial",
+      "code": "CRO 13",
+      "image": "imagens/teams/croacia-photo.jpg"
+    },
+    {
+      "id": 912,
+      "title": "Mario Pašalić",
+      "team": "Croácia",
+      "code": "CRO 14",
+      "image": "imagens/teams/croacia-player-14.jpg"
+    },
+    {
+      "id": 913,
+      "title": "Petar Sučić",
+      "team": "Croácia",
+      "code": "CRO 15",
+      "image": "imagens/teams/croacia-player-15.jpg"
+    },
+    {
+      "id": 914,
+      "title": "Ivan Perišić",
+      "team": "Croácia",
+      "code": "CRO 16",
+      "image": "imagens/teams/croacia-player-16.jpg"
+    },
+    {
+      "id": 915,
+      "title": "Marco Pašalić",
+      "team": "Croácia",
+      "code": "CRO 17",
+      "image": "imagens/teams/croacia-player-17.jpg"
+    },
+    {
+      "id": 916,
+      "title": "Ante Budimir",
+      "team": "Croácia",
+      "code": "CRO 18",
+      "image": "imagens/teams/croacia-player-18.jpg"
+    },
+    {
+      "id": 917,
+      "title": "Andrej Kramarić",
+      "team": "Croácia",
+      "code": "CRO 19",
+      "image": "imagens/teams/croacia-player-35.jpg"
+    },
+    {
+      "id": 918,
+      "title": "Franjo Ivanović",
+      "team": "Croácia",
+      "code": "CRO 20",
+      "image": "imagens/teams/croacia-player-36.jpg"
+    },
+    {
+      "id": 919,
+      "team": "Gana",
+      "title": "Gana",
+      "code": "GHA 1",
+      "image": "imagens/teams/gana-flag.svg"
+    },
+    {
+      "id": 920,
+      "title": "Lawrence Ati Zigi",
+      "team": "Gana",
+      "code": "GHA 2",
+      "image": "imagens/teams/gana-player-02.jpg"
+    },
+    {
+      "id": 921,
+      "title": "Tariq Lamptey",
+      "team": "Gana",
+      "code": "GHA 3",
+      "image": "imagens/teams/gana-player-03.jpg"
+    },
+    {
+      "id": 922,
+      "title": "Mohammed Salisu",
+      "team": "Gana",
+      "code": "GHA 4",
+      "image": "imagens/teams/gana-player-04.jpg"
+    },
+    {
+      "id": 923,
+      "title": "Alidu Seidu",
+      "team": "Gana",
+      "code": "GHA 5",
+      "image": "imagens/teams/gana-player-05.jpg"
+    },
+    {
+      "id": 924,
+      "title": "Alexander Djiku",
+      "team": "Gana",
+      "code": "GHA 6",
+      "image": "imagens/teams/gana-player-06.jpg"
+    },
+    {
+      "id": 925,
+      "title": "Gideon Mensah",
+      "team": "Gana",
+      "code": "GHA 7",
+      "image": "imagens/teams/gana-player-07.jpg"
+    },
+    {
+      "id": 926,
+      "title": "Caleb Yirenkyi",
+      "team": "Gana",
+      "code": "GHA 8",
+      "image": "imagens/teams/gana-player-08.jpg"
+    },
+    {
+      "id": 927,
+      "title": "Abdul Fatawu Issahaku",
+      "team": "Gana",
+      "code": "GHA 9",
+      "image": "imagens/teams/gana-player-09.jpg"
+    },
+    {
+      "id": 928,
+      "title": "Thomas Partey",
+      "team": "Gana",
+      "code": "GHA 10",
+      "image": "imagens/teams/gana-player-10.jpg"
+    },
+    {
+      "id": 929,
+      "title": "Salis Abdul Samed",
+      "team": "Gana",
+      "code": "GHA 11",
+      "image": "imagens/teams/gana-player-11.jpg"
+    },
+    {
+      "id": 930,
+      "title": "Kamaldeen Sulemana",
+      "team": "Gana",
+      "code": "GHA 12",
+      "image": "imagens/teams/gana-player-12.jpg"
+    },
+    {
+      "id": 931,
+      "team": "Gana",
+      "title": "Foto oficial",
+      "code": "GHA 13",
+      "image": "imagens/teams/gana-photo.jpg"
+    },
+    {
+      "id": 932,
+      "title": "Mohammed Kudus",
+      "team": "Gana",
+      "code": "GHA 14",
+      "image": "imagens/teams/gana-player-14.jpg"
+    },
+    {
+      "id": 933,
+      "title": "Iñaki Williams",
+      "team": "Gana",
+      "code": "GHA 15",
+      "image": "imagens/teams/gana-player-15.jpg"
+    },
+    {
+      "id": 934,
+      "title": "Jordan Ayew",
+      "team": "Gana",
+      "code": "GHA 16",
+      "image": "imagens/teams/gana-player-16.jpg"
+    },
+    {
+      "id": 935,
+      "title": "André Ayew",
+      "team": "Gana",
+      "code": "GHA 17",
+      "image": "imagens/teams/gana-player-17.jpg"
+    },
+    {
+      "id": 936,
+      "title": "Joseph Paintsil",
+      "team": "Gana",
+      "code": "GHA 18",
+      "image": "imagens/teams/gana-player-18.jpg"
+    },
+    {
+      "id": 937,
+      "title": "Osman Bukari",
+      "team": "Gana",
+      "code": "GHA 19",
+      "image": "imagens/teams/gana-player-35.jpg"
+    },
+    {
+      "id": 938,
+      "title": "Antoine Semenyo",
+      "team": "Gana",
+      "code": "GHA 20",
+      "image": "imagens/teams/gana-player-36.jpg"
+    },
+    {
+      "id": 939,
+      "team": "Panamá",
+      "title": "Panamá",
+      "code": "PAN 1",
+      "image": "imagens/teams/panama-flag.svg"
+    },
+    {
+      "id": 940,
+      "title": "Orlando Mosquera",
+      "team": "Panamá",
+      "code": "PAN 2",
+      "image": "imagens/teams/panama-player-02.jpg"
+    },
+    {
+      "id": 941,
+      "title": "Luis Mejía",
+      "team": "Panamá",
+      "code": "PAN 3",
+      "image": "imagens/teams/panama-player-03.jpg"
+    },
+    {
+      "id": 942,
+      "title": "Fidel Escobar",
+      "team": "Panamá",
+      "code": "PAN 4",
+      "image": "imagens/teams/panama-player-04.jpg"
+    },
+    {
+      "id": 943,
+      "title": "Andrés Andrade",
+      "team": "Panamá",
+      "code": "PAN 5",
+      "image": "imagens/teams/panama-player-05.jpg"
+    },
+    {
+      "id": 944,
+      "title": "Michael Amir Murillo",
+      "team": "Panamá",
+      "code": "PAN 6",
+      "image": "imagens/teams/panama-player-06.jpg"
+    },
+    {
+      "id": 945,
+      "title": "Eric Davis",
+      "team": "Panamá",
+      "code": "PAN 7",
+      "image": "imagens/teams/panama-player-07.jpg"
+    },
+    {
+      "id": 946,
+      "title": "José Córdoba",
+      "team": "Panamá",
+      "code": "PAN 8",
+      "image": "imagens/teams/panama-player-08.jpg"
+    },
+    {
+      "id": 947,
+      "title": "César Blackman",
+      "team": "Panamá",
+      "code": "PAN 9",
+      "image": "imagens/teams/panama-player-09.jpg"
+    },
+    {
+      "id": 948,
+      "title": "Cristian Martínez",
+      "team": "Panamá",
+      "code": "PAN 10",
+      "image": "imagens/teams/panama-player-10.jpg"
+    },
+    {
+      "id": 949,
+      "title": "Aníbal Godoy",
+      "team": "Panamá",
+      "code": "PAN 11",
+      "image": "imagens/teams/panama-player-11.jpg"
+    },
+    {
+      "id": 950,
+      "title": "Adalberto Carrasquilla",
+      "team": "Panamá",
+      "code": "PAN 12",
+      "image": "imagens/teams/panama-player-12.jpg"
+    },
+    {
+      "id": 951,
+      "team": "Panamá",
+      "title": "Foto oficial",
+      "code": "PAN 13",
+      "image": "imagens/teams/panama-photo.jpg"
+    },
+    {
+      "id": 952,
+      "title": "Édgar Bárcenas",
+      "team": "Panamá",
+      "code": "PAN 14",
+      "image": "imagens/teams/panama-player-14.jpg"
+    },
+    {
+      "id": 953,
+      "title": "Carlos Harvey",
+      "team": "Panamá",
+      "code": "PAN 15",
+      "image": "imagens/teams/panama-player-15.jpg"
+    },
+    {
+      "id": 954,
+      "title": "Ismael Díaz",
+      "team": "Panamá",
+      "code": "PAN 16",
+      "image": "imagens/teams/panama-player-16.jpg"
+    },
+    {
+      "id": 955,
+      "title": "José Fajardo",
+      "team": "Panamá",
+      "code": "PAN 17",
+      "image": "imagens/teams/panama-player-17.jpg"
+    },
+    {
+      "id": 956,
+      "title": "Cecilio Waterman",
+      "team": "Panamá",
+      "code": "PAN 18",
+      "image": "imagens/teams/panama-player-18.jpg"
+    },
+    {
+      "id": 957,
+      "title": "José Luis Rodríguez",
+      "team": "Panamá",
+      "code": "PAN 19",
+      "image": "imagens/teams/panama-player-35.jpg"
+    },
+    {
+      "id": 958,
+      "title": "Alberto Quintero",
+      "team": "Panamá",
+      "code": "PAN 20",
+      "image": "imagens/teams/panama-player-36.jpg"
+    }
+  ]
+}
