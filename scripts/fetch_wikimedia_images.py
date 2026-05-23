@@ -27,8 +27,8 @@ except Exception:
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'catalog.json'
-OUT_PLAYERS = ROOT / 'images' / 'players'
-OUT_FLAGS = ROOT / 'images' / 'teams'
+OUT_PLAYERS = ROOT / 'imagens' / 'players'
+OUT_FLAGS = ROOT / 'imagens' / 'teams'
 OUT_PLAYERS.mkdir(parents=True, exist_ok=True)
 OUT_FLAGS.mkdir(parents=True, exist_ok=True)
 
@@ -187,7 +187,7 @@ def main():
             out_fn = OUT_PLAYERS / f"{slug}-player-{str(idx).zfill(2)}.jpg"
             if out_fn.exists():
                 # update catalog path
-                it['image'] = str(Path('images') / 'players' / out_fn.name).replace('\\','/')
+                it['image'] = str(Path('imagens') / 'players' / out_fn.name).replace('\\','/')
                 continue
 
             # search Commons for file

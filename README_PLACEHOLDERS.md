@@ -6,7 +6,7 @@ Run the script to create placeholder images used by the app:
 python .\scripts\generate_placeholders.py
 ```
 
-Files will be created under `images/teams/` with names like:
+Files will be created under `imagens/teams/` with names like:
 - `qatar-flag.svg`
 - `qatar-logo.svg`
 - `qatar-photo.jpg`

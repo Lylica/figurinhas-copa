@@ -67,14 +67,14 @@ for team, items in by_team.items():
         if not it.get('image'):
             title = (it.get('title') or '').lower()
             if 'escudo' in title or 'logo' in title:
-                it['image'] = f"images/teams/{slug}-logo.svg"
+                it['image'] = f"imagens/teams/{slug}-logo.svg"
             elif 'foto' in title or 'photo' in title:
-                it['image'] = f"images/teams/{slug}-photo.jpg"
+                it['image'] = f"imagens/teams/{slug}-photo.jpg"
             elif 'técnico' in title or 'tecnico' in title or 'coach' in title:
-                it['image'] = f"images/teams/{slug}-coach.jpg"
+                it['image'] = f"imagens/teams/{slug}-coach.jpg"
             else:
                 # default to player image by index
-                it['image'] = f"images/teams/{slug}-player-{str(idx).zfill(2)}.jpg"
+                it['image'] = f"imagens/teams/{slug}-player-{str(idx).zfill(2)}.jpg"
 
 # write back
 OUT = IN

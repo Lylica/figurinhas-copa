@@ -4,175 +4,175 @@
     "team": "México",
     "title": "México",
     "code": "MEX 1",
-    "image": "images/teams/mexico-flag.svg"
+    "image": "imagens/teams/mexico-flag.svg"
   },
   {
     "id": 2,
     "title": "Luis Malagón",
     "team": "México",
     "code": "MEX 2",
-    "image": "images/teams/mexico-player-02.jpg"
+    "image": "imagens/teams/mexico-player-02.jpg"
   },
   {
     "id": 3,
     "title": "Johan Vásquez",
     "team": "México",
     "code": "MEX 3",
-    "image": "images/teams/mexico-player-03.jpg"
+    "image": "imagens/teams/mexico-player-03.jpg"
   },
   {
     "id": 4,
     "title": "Jorge Sánchez",
     "team": "México",
     "code": "MEX 4",
-    "image": "images/teams/mexico-player-04.jpg"
+    "image": "imagens/teams/mexico-player-04.jpg"
   },
   {
     "id": 5,
     "title": "César Montes",
     "team": "México",
     "code": "MEX 5",
-    "image": "images/teams/mexico-player-05.jpg"
+    "image": "imagens/teams/mexico-player-05.jpg"
   },
   {
     "id": 6,
     "title": "Jesús Gallardo",
     "team": "México",
     "code": "MEX 6",
-    "image": "images/teams/mexico-player-06.jpg"
+    "image": "imagens/teams/mexico-player-06.jpg"
   },
   {
     "id": 7,
     "title": "Israel Reyes",
     "team": "México",
     "code": "MEX 7",
-    "image": "images/teams/mexico-player-07.jpg"
+    "image": "imagens/teams/mexico-player-07.jpg"
   },
   {
     "id": 8,
     "title": "Diego Lainez",
     "team": "México",
     "code": "MEX 8",
-    "image": "images/teams/mexico-player-08.jpg"
+    "image": "imagens/teams/mexico-player-08.jpg"
   },
   {
     "id": 9,
     "title": "Carlos Rodríguez",
     "team": "México",
     "code": "MEX 9",
-    "image": "images/teams/mexico-player-09.jpg"
+    "image": "imagens/teams/mexico-player-09.jpg"
   },
   {
     "id": 10,
     "title": "Edson Álvarez",
     "team": "México",
     "code": "MEX 10",
-    "image": "images/teams/mexico-player-10.jpg"
+    "image": "imagens/teams/mexico-player-10.jpg"
   },
   {
     "id": 11,
     "title": "Orbelín Pineda",
     "team": "México",
     "code": "MEX 11",
-    "image": "images/teams/mexico-player-11.jpg"
+    "image": "imagens/teams/mexico-player-11.jpg"
   },
   {
     "id": 12,
     "title": "Marcel Ruiz",
     "team": "México",
     "code": "MEX 12",
-    "image": "images/teams/mexico-player-12.jpg"
+    "image": "imagens/teams/mexico-player-12.jpg"
   },
   {
     "id": 13,
     "title": "Érick Sánchez",
     "team": "México",
     "code": "MEX 14",
-    "image": "images/teams/mexico-player-14.jpg"
+    "image": "imagens/teams/mexico-player-14.jpg"
   },
   {
     "id": 14,
     "title": "Hirving Lozano",
     "team": "México",
     "code": "MEX 15",
-    "image": "images/teams/mexico-player-15.jpg"
+    "image": "imagens/teams/mexico-player-15.jpg"
   },
   {
     "id": 15,
     "title": "Santiago Giménez",
     "team": "México",
     "code": "MEX 16",
-    "image": "images/teams/mexico-player-16.jpg"
+    "image": "imagens/teams/mexico-player-16.jpg"
   },
   {
     "id": 16,
     "title": "Raúl Jiménez",
     "team": "México",
     "code": "MEX 17",
-    "image": "images/teams/mexico-player-17.jpg"
+    "image": "imagens/teams/mexico-player-17.jpg"
   },
   {
     "id": 17,
     "title": "Alexis Vega",
     "team": "México",
     "code": "MEX 18",
-    "image": "images/teams/mexico-player-18.jpg"
+    "image": "imagens/teams/mexico-player-18.jpg"
   },
   {
     "id": 18,
     "team": "México",
     "title": "Foto oficial",
     "code": "MEX 13",
-    "image": "images/teams/mexico-photo.jpg"
+    "image": "imagens/teams/mexico-photo.jpg"
   },
   {
     "id": 19,
     "title": "Roberto Alvarado",
     "team": "México",
     "code": "MEX 35",
-    "image": "images/teams/mexico-player-35.jpg"
+    "image": "imagens/teams/mexico-player-35.jpg"
   },
   {
     "id": 20,
     "title": "César Huerta",
     "team": "México",
     "code": "MEX 36",
-    "image": "images/teams/mexico-player-36.jpg"
+    "image": "imagens/teams/mexico-player-36.jpg"
   },
   {
     "id": 21,
     "team": "África do Sul",
     "title": "África do Sul",
     "code": "RSA 1",
-    "image": "images/teams/africa-do-sul-flag.svg"
+    "image": "imagens/teams/africa-do-sul-flag.svg"
   },
   {
     "id": 22,
     "title": "Ronwen Williams",
     "team": "África do Sul",
     "code": "RSA 2",
-    "image": "images/teams/africa-do-sul-player-02.jpg"
+    "image": "imagens/teams/africa-do-sul-player-02.jpg"
   },
   {
     "id": 23,
     "title": "Sipho Chaine",
     "team": "África do Sul",
     "code": "RSA 3",
-    "image": "images/teams/africa-do-sul-player-03.jpg"
+    "image": "imagens/teams/africa-do-sul-player-03.jpg"
   },
   {
     "id": 24,
     "title": "Aubrey Modiba",
     "team": "África do Sul",
     "code": "RSA 4",
-    "image": "images/teams/africa-do-sul-player-04.jpg"
+    "image": "imagens/teams/africa-do-sul-player-04.jpg"
   },
   {
     "id": 25,
     "title": "Samukele Kabini",
     "team": "África do Sul",
     "code": "RSA 5",
-    "image": "images/teams/africa-do-sul-player-05.jpg"
+    "image": "imagens/teams/africa-do-sul-player-05.jpg"
   },
   {
     "id": 26,
